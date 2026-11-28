@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Coherence may be a gene-selection, dose, or generic-stress artifact rather than treatment biology.",
-      "next_test": "Evaluate locked coherence features in an independent patient-level cohort against permutation nulls and average-effect/composition baselines.",
-      "opponent": 121,
-      "outcome": "win",
-      "reason": "State-conditioned coherence has a clearer transportable anchor, stronger evidence readiness, and a cheaper independent-cohort decision test than the more assay-dependent spatial neighborhood hypothesis.",
-      "target": 120,
-      "timestamp": "2026-11-07T00:58:05.348349+00:00"
-    },
-    {
-      "main_risk": "Coherence may replicate descriptively but fail to predict benefit or transfer across cohorts.",
-      "next_test": "Run the locked independent-cohort coherence test with patient-level validation and treatment-label nulls.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "State-conditioned coherence offers a shorter, lower-risk path to an informative result, whereas perivascular remodeling requires paired sampling, cross-site generalization, and causal perturbation evidence.",
-      "target": 120,
-      "timestamp": "2026-11-07T00:58:05.348372+00:00"
-    },
-    {
-      "main_risk": "Coherence may not capture clinically meaningful treatment benefit.",
-      "next_test": "Test locked coherence against average response and composition in an independent glioma cohort.",
-      "opponent": 15,
-      "outcome": "win",
-      "reason": "The coherence problem is more tractable and flexible, with a defined early validation path; the gastric-cancer proposal stacks uncertain spatial reproducibility, persistence measurement, and causal niche-targeting assumptions.",
-      "target": 120,
-      "timestamp": "2026-11-07T00:58:05.348382+00:00"
-    },
-    {
-      "main_risk": "The coherence measure may be reproducible without adding predictive value beyond average response and composition.",
-      "next_test": "Compare locked coherence with average-effect and composition baselines in an independent patient-level glioma cohort.",
-      "opponent": 76,
-      "outcome": "win",
-      "reason": "Coherence has a focused eight-week readout, strong leakage-aware validation design, and useful negative branches, while multimodal MASLD triage depends on a difficult fibrosis reference standard, heterogeneous acquisition, and site calibration.",
-      "target": 120,
-      "timestamp": "2026-11-07T00:58:05.348388+00:00"
-    },
-    {
-      "main_risk": "Coherence may be mathematically stable but biologically nonspecific.",
-      "next_test": "Use an independent cohort to test coherence against treatment-label nulls and strong average-effect/composition baselines.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "State-conditioned coherence is less tied to a particular drug format or tissue assay and has a more immediate transport test; stromal architecture requires reliable spatial measurement, functional correspondence, and reduced-panel harmonization.",
-      "target": 120,
-      "timestamp": "2026-11-07T00:58:05.348395+00:00"
-    },
-    {
       "main_risk": "The perivascular transition may not reproduce across chemotherapy regimens, sites, or patients.",
       "next_test": "Run a blinded pilot multiplex-imaging study of paired baseline and early-treatment breast-cancer biopsies with patient-level held-out validation.",
       "opponent": 119,
@@ -2699,6 +2654,51 @@
       "reason": "Issue 150 has a clearer near-term path from an existing resistance observation to a treatment-relevant functional test. Issue 90 poses a potentially broader discovery question, but its six-month path combines controlled regenerative experiments, reproducible functional outcomes, donor-level transfer, and virtual-cell extrapolation.",
       "target": 150,
       "timestamp": "2026-11-28T17:38:06.451575+00:00"
+    },
+    {
+      "main_risk": "Matched, dense time-resolved measurements may not identify transferable kinetic states beyond the specific perturbations and cell context tested.",
+      "next_test": "Run the proposed dense time course for one initiation and one pause-turnover perturbation, then test replicate-aware parameter recovery and prediction on a held-out perturbation against simple baselines.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "The transcription-kinetics question targets a broadly relevant scientific limitation and has a clear held-out perturbation test; even failure can establish which kinetic states are not identifiable from these measurements. The tumor proposal is more narrowly tied to one fusion context and a biomarker-response association.",
+      "target": 152,
+      "timestamp": "2026-11-28T23:44:06.931968+00:00"
+    },
+    {
+      "main_risk": "Condensate and AURKA changes may not predict incremental dual-inhibitor benefit independently of drug exposure or nonspecific toxicity.",
+      "next_test": "In a small fusion-positive model panel, compare single and dual inhibition with early marker, target-engagement, and growth measurements, plus genetic AURKA perturbation.",
+      "opponent": 127,
+      "outcome": "win",
+      "reason": "The tumor proposal has a bounded preclinical test with single-agent, exposure, fusion-negative, and genetic controls. The kidney proposal has greater potential clinical value, but depends on reproducible measurements across urine compartments and access to a multi-site longitudinal cohort before incremental decision value can be assessed.",
+      "target": 152,
+      "timestamp": "2026-11-28T23:44:06.931985+00:00"
+    },
+    {
+      "main_risk": "The apparent tumor marker-response relationship may be specific to discovery models rather than reproducible in an independent model cohort.",
+      "next_test": "Test the prespecified AURKA/condensate marker against incremental dual-therapy benefit with matched exposure and genetic controls in the proposed small model panel.",
+      "opponent": 134,
+      "outcome": "win",
+      "reason": "The tumor proposal offers a relatively direct mechanistic experiment and an early branch point. The stroke proposal requires an independent cohort, harmonized cognitive outcomes, reproducible multimodal assays, and control of clinical exposures before its proposed decision value can be judged.",
+      "target": 152,
+      "timestamp": "2026-11-28T23:44:06.931992+00:00"
+    },
+    {
+      "main_risk": "Condensate disruption may follow cell injury rather than precede or explain the added treatment effect.",
+      "next_test": "Measure condensate state and viability at multiple early time points during controlled single- and dual-inhibitor treatment, with target-engagement and genetic AURKA controls.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The tumor proposal has a more focused biological anchor and a direct test of whether a measured state tracks added treatment benefit. The cytosolic-access proposal spans diverse peptides, cargos, and cell contexts, and cytosolic arrival alone may not establish target engagement or explain downstream response.",
+      "target": 152,
+      "timestamp": "2026-11-28T23:44:06.931998+00:00"
+    },
+    {
+      "main_risk": "The proposed macrophage transition may be explained by macrophage abundance or tumor burden rather than a reproducible treatment-linked state change.",
+      "next_test": "Run the proposed blinded paired-biopsy pilot and compare the locked transition score with composition-only baselines, while keeping all samples from each patient together.",
+      "opponent": 114,
+      "outcome": "win",
+      "reason": "The tumor proposal can test a specific mechanism with controlled treatment arms and orthogonal genetic perturbation. The macrophage proposal has greater potential clinical relevance, but depends on paired on-treatment biopsies, reproducible spatial measurements, and independent patient-level validation within the six-month horizon.",
+      "target": 152,
+      "timestamp": "2026-11-28T23:44:06.932003+00:00"
     }
   ],
   "k_factor": 24,
@@ -2824,9 +2824,9 @@
     },
     "114": {
       "draws": 0,
-      "games": 23,
-      "losses": 12,
-      "rating": 1488.89,
+      "games": 24,
+      "losses": 13,
+      "rating": 1478.12,
       "wins": 11
     },
     "115": {
@@ -2922,9 +2922,9 @@
     },
     "127": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1494.15,
+      "games": 15,
+      "losses": 8,
+      "rating": 1481.94,
       "wins": 7
     },
     "128": {
@@ -2978,9 +2978,9 @@
     },
     "134": {
       "draws": 0,
-      "games": 9,
-      "losses": 4,
-      "rating": 1509.06,
+      "games": 10,
+      "losses": 5,
+      "rating": 1496.76,
       "wins": 5
     },
     "135": {
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1510.42,
+      "games": 14,
+      "losses": 7,
+      "rating": 1498.5,
       "wins": 7
     },
     "141": {
@@ -3111,10 +3111,10 @@
     },
     "152": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1500.24,
-      "wins": 3
+      "games": 11,
+      "losses": 4,
+      "rating": 1535.31,
+      "wins": 7
     },
     "153": {
       "draws": 0,
@@ -3692,10 +3692,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 26,
+      "games": 27,
       "losses": 13,
-      "rating": 1496.4,
-      "wins": 12
+      "rating": 1508.53,
+      "wins": 13
     },
     "92": {
       "draws": 0,
