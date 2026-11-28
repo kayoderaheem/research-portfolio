@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Spatial architecture may add no information beyond target density, composition, tumor burden, and specimen quality.",
-      "next_test": "Run a patient-level, locked comparison of spatial versus composition, target-expression, and clinical baselines in an independent bispecific-treated cohort.",
-      "opponent": 57,
-      "outcome": "loss",
-      "reason": "Pre-treatment stromal architecture offers a clearer incremental-prediction problem with a cheaper early nested-model test and a path to a deployable assay; the lineage-transition project depends more heavily on scarce, well-matched longitudinal specimens and cross-patient reproducibility.",
-      "target": 113,
-      "timestamp": "2026-11-06T19:29:10.342538+00:00"
-    },
-    {
-      "main_risk": "Lineage and co-mutation context may dominate response, making target engagement insufficiently transferable.",
-      "next_test": "Measure engagement, pathway suppression, and viability across a held-out panel of mutation-defined models and genetic backgrounds.",
-      "opponent": 55,
-      "outcome": "loss",
-      "reason": "Mutation-specific target engagement has broader reusable value and a focused early assay can distinguish whether biochemical engagement tracks pathway suppression and viability before committing to resistance evolution; the lineage project has a more demanding longitudinal sampling chain.",
-      "target": 113,
-      "timestamp": "2026-11-06T19:29:10.342559+00:00"
-    },
-    {
-      "main_risk": "Tunnel IL-17A and retinoid states may reflect disease severity or tunnel burden rather than treatment-relevant biology.",
-      "next_test": "Apply a locked tunnel-state classifier to independent pretreatment biopsies and compare calibrated patient-level prediction against clinical, burden, and composition baselines.",
-      "opponent": 9,
-      "outcome": "loss",
-      "reason": "The hidradenitis project has a more bounded biological unit, more accessible early reproducibility testing, and useful outcomes even if the universal spatial predictor fails; the EGFR project requires difficult matched residual and progression samples and assumes a shared trajectory across heterogeneous patients.",
-      "target": 113,
-      "timestamp": "2026-11-06T19:29:10.342568+00:00"
-    },
-    {
-      "main_risk": "The apparent EGFR transition may be sampling, purity, treatment-interval, or patient-specific genomic variation rather than a shared trajectory.",
-      "next_test": "Build patient-level transition maps from matched pretreatment and residual samples and test locked prediction of later resistance in held-out patients.",
-      "opponent": 18,
-      "outcome": "win",
-      "reason": "The EGFR project is anchored to a clinically consequential, already observed longitudinal phenomenon and directly tests reproducibility across patients; the cholangiocarcinoma project is more exposed to cell-line adaptation, anatomical-site confounding, and difficult cross-site harmonization.",
-      "target": 113,
-      "timestamp": "2026-11-06T19:29:10.342574+00:00"
-    },
-    {
-      "main_risk": "ATP, GTP, membrane potential, and mitochondrial stress may be too correlated for the proposed causal mechanism to be identifiable.",
-      "next_test": "Run an independent time-resolved perturbation and rescue matrix, withholding rescue conditions from fitting, and test mediator-specific predictions against simple measured-metabolite baselines.",
-      "opponent": 93,
-      "outcome": "loss",
-      "reason": "Mechanism-identifiable virtual cells provide broader technology value and have a relatively cheap, controlled rescue experiment with strong falsifiable branches; the EGFR project requires costly longitudinal clinical specimens before its central claim can be assessed.",
-      "target": 113,
-      "timestamp": "2026-11-06T19:29:10.342580+00:00"
-    },
-    {
       "main_risk": "Coherence may be a gene-selection, dose, or generic-stress artifact rather than treatment biology.",
       "next_test": "Evaluate locked coherence features in an independent patient-level cohort against permutation nulls and average-effect/composition baselines.",
       "opponent": 121,
@@ -2699,6 +2654,51 @@
       "reason": "The HEV–TLS proposal has potentially important tissue biology, but its predictive claim depends on linked treatment-response cohorts and reproducible spatial measurements across platforms. The PDX proposal has a more direct early test against established endpoints using a reportedly available resource.",
       "target": 153,
       "timestamp": "2026-11-28T07:58:20.049852+00:00"
+    },
+    {
+      "main_risk": "RAS-altered models may not show a reproducible combination benefit beyond differences in baseline sensitivity.",
+      "next_test": "Run a blinded dose-response pilot in independent RAS-altered and RAS-wild-type resistant models, with matched controls and ERK pharmacodynamics.",
+      "opponent": 61,
+      "outcome": "win",
+      "reason": "Issue 150 offers a focused functional test in independent resistant models, with a plausible treatment implication and a short path to a decision. Issue 61 depends on spatial assay reproducibility and a sufficiently sized patient cohort, and its prediction of response may not establish treatment-specific benefit.",
+      "target": 150,
+      "timestamp": "2026-11-28T17:38:06.451539+00:00"
+    },
+    {
+      "main_risk": "The apparent RAS-linked benefit may be context-specific or reflect baseline drug sensitivity rather than acquired RAS dependence.",
+      "next_test": "Compare BRAF inhibition with and without RAS inhibition in independently derived resistant models stratified by acquired RAS status, measuring dose response and ERK suppression.",
+      "opponent": 121,
+      "outcome": "win",
+      "reason": "Issue 150 has a more direct evidence-to-experiment path: it tests a specific resistance marker against a functional drug response. Issue 121 requires spatially resolved patient samples and must show added value beyond clinical and composition baselines; the proposal does not establish that the required cohort is available.",
+      "target": 150,
+      "timestamp": "2026-11-28T17:38:06.451559+00:00"
+    },
+    {
+      "main_risk": "Issue 150 may fail to replicate across independent models, limiting the marker's usefulness.",
+      "next_test": "Test the combination in a small, blinded set of independent resistant models with acquired RAS alterations and matched RAS-wild-type controls.",
+      "opponent": 147,
+      "outcome": "win",
+      "reason": "Issue 150 is narrower and has a more concrete early readout in a defined disease and resistance setting. Issue 147 could yield a broadly useful capability, but prospective claims about withheld constituents require substantial new screening and validation, with no specific data or access advantage given.",
+      "target": 150,
+      "timestamp": "2026-11-28T17:38:06.451566+00:00"
+    },
+    {
+      "main_risk": "RAS status may not consistently identify models that benefit from adding RAS inhibition.",
+      "next_test": "Run the prespecified model-level dose-response and ERK-pharmacodynamic comparison across acquired-RAS and RAS-wild-type resistant models.",
+      "opponent": 60,
+      "outcome": "win",
+      "reason": "Issue 150 is a more tractable six-month investment: its central claim can be tested with controlled functional experiments. Issue 60 has meaningful clinical potential, but depends on reproducible spatial measurements, an independent cohort, and proof that topology adds information beyond clinical and composition baselines.",
+      "target": 150,
+      "timestamp": "2026-11-28T17:38:06.451570+00:00"
+    },
+    {
+      "main_risk": "Issue 150's combination benefit may be limited to particular models or driven by factors other than acquired RAS status.",
+      "next_test": "Use a blinded pilot across independent resistant models to test whether acquired RAS status predicts added benefit from RAS inhibition, with ERK suppression as an orthogonal readout.",
+      "opponent": 90,
+      "outcome": "win",
+      "reason": "Issue 150 has a clearer near-term path from an existing resistance observation to a treatment-relevant functional test. Issue 90 poses a potentially broader discovery question, but its six-month path combines controlled regenerative experiments, reproducible functional outcomes, donor-level transfer, and virtual-cell extrapolation.",
+      "target": 150,
+      "timestamp": "2026-11-28T17:38:06.451575+00:00"
     }
   ],
   "k_factor": 24,
@@ -2880,9 +2880,9 @@
     },
     "121": {
       "draws": 0,
-      "games": 11,
-      "losses": 3,
-      "rating": 1558.41,
+      "games": 12,
+      "losses": 4,
+      "rating": 1546.76,
       "wins": 8
     },
     "122": {
@@ -3069,9 +3069,9 @@
     },
     "147": {
       "draws": 0,
-      "games": 10,
-      "losses": 2,
-      "rating": 1565.13,
+      "games": 11,
+      "losses": 3,
+      "rating": 1553.65,
       "wins": 8
     },
     "148": {
@@ -3097,10 +3097,10 @@
     },
     "150": {
       "draws": 0,
-      "games": 5,
+      "games": 10,
       "losses": 0,
-      "rating": 1556.59,
-      "wins": 5
+      "rating": 1612.36,
+      "wins": 10
     },
     "151": {
       "draws": 0,
@@ -3454,16 +3454,16 @@
     },
     "60": {
       "draws": 0,
-      "games": 18,
-      "losses": 7,
-      "rating": 1547.8,
+      "games": 19,
+      "losses": 8,
+      "rating": 1537.31,
       "wins": 11
     },
     "61": {
       "draws": 0,
-      "games": 19,
-      "losses": 7,
-      "rating": 1557.81,
+      "games": 20,
+      "losses": 8,
+      "rating": 1545.77,
       "wins": 12
     },
     "62": {
@@ -3685,9 +3685,9 @@
     },
     "90": {
       "draws": 1,
-      "games": 17,
-      "losses": 6,
-      "rating": 1546.97,
+      "games": 18,
+      "losses": 7,
+      "rating": 1536.86,
       "wins": 10
     },
     "91": {
