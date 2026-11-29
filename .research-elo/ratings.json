@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The perivascular transition may not reproduce across chemotherapy regimens, sites, or patients.",
-      "next_test": "Run a blinded pilot multiplex-imaging study of paired baseline and early-treatment breast-cancer biopsies with patient-level held-out validation.",
-      "opponent": 119,
-      "outcome": "win",
-      "reason": "Issue 122 has a clearer mechanistic anchor, a cheaper paired-biopsy test, and more informative outcomes if the universal transition fails; issue 119 depends on scarce, heterogeneous virotherapy cohorts and several spatial modalities.",
-      "target": 122,
-      "timestamp": "2026-11-07T10:22:40.141288+00:00"
-    },
-    {
-      "main_risk": "Spatial relationships may add no predictive information beyond ER/AR activity, proliferation, immune abundance, and clinical covariates.",
-      "next_test": "Test locked pretreatment spatial features in a patient-level held-out aromatase-inhibitor cohort against composition and clinical baselines.",
-      "opponent": 121,
-      "outcome": "loss",
-      "reason": "Issue 121 is better supported by an existing longitudinal endocrine-response resource and offers a lower-cost retrospective test, while issue 122 requires high-risk temporal and mechanistic validation before its value is clear.",
-      "target": 122,
-      "timestamp": "2026-11-07T10:22:40.141305+00:00"
-    },
-    {
-      "main_risk": "Matched human tissue may not establish that the spatial transition is reproducible or clinically predictive.",
-      "next_test": "Evaluate the prespecified transition in paired biopsies from a pilot cohort, using clinical and composition-only models as locked baselines.",
-      "opponent": 99,
-      "outcome": "win",
-      "reason": "Issue 122 offers a focused biological question with an actionable early assay, whereas issue 99 has major causal-confounding, treatment-shift, safety, and clinical-utility assumptions and could produce mainly a benchmark without validated treatment benefit.",
-      "target": 122,
-      "timestamp": "2026-11-07T10:22:40.141313+00:00"
-    },
-    {
-      "main_risk": "The reported perivascular remodeling may be model-specific rather than a reproducible human chemotherapy response.",
-      "next_test": "Profile paired baseline and early-treatment breast-cancer biopsies and test incremental prediction beyond inflammation and composition.",
-      "opponent": 18,
-      "outcome": "win",
-      "reason": "Issue 122 has a more developed translational mechanism and likely broader assay and cohort feasibility; issue 18 extrapolates substantially from resistant cell lines and must disentangle anatomy, culture adaptation, and spatial biology across a difficult disease context.",
-      "target": 122,
-      "timestamp": "2026-11-07T10:22:40.141318+00:00"
-    },
-    {
-      "main_risk": "Perivascular macrophage-CAF-T-cell remodeling may not generalize across patients or chemotherapy regimens.",
-      "next_test": "Use paired human biopsies and blinded multiplex imaging to test whether the locked perivascular signature predicts response beyond composition and clinical covariates.",
-      "opponent": 13,
-      "outcome": "win",
-      "reason": "Issue 122 fixes the therapy and biological mechanism more clearly and has a simpler earliest test; issue 13 combines an underspecified therapy class with spatial profiling, longitudinal sampling, and tumoroid fidelity assumptions.",
-      "target": 122,
-      "timestamp": "2026-11-07T10:22:40.141323+00:00"
-    },
-    {
       "main_risk": "Issue 121 may find that spatial features add no information beyond composition, ER/AR biology, and clinical covariates.",
       "next_test": "Run a locked patient-level pilot comparing spatial features against composition-plus-clinical baselines, including section-level reproducibility.",
       "opponent": 57,
@@ -2699,6 +2654,51 @@
       "reason": "The tumor proposal can test a specific mechanism with controlled treatment arms and orthogonal genetic perturbation. The macrophage proposal has greater potential clinical relevance, but depends on paired on-treatment biopsies, reproducible spatial measurements, and independent patient-level validation within the six-month horizon.",
       "target": 152,
       "timestamp": "2026-11-28T23:44:06.932003+00:00"
+    },
+    {
+      "main_risk": "PAK1 loss may affect untreated growth rather than drug response.",
+      "next_test": "In a few independent models, compare pre-treatment and during-treatment PAK1 perturbation with matched untreated and drug-only controls and confirmed target engagement.",
+      "opponent": 131,
+      "outcome": "win",
+      "reason": "The PAK1 question is a more contained six-month investment: a controlled timing comparison can distinguish treatment-specific sensitization from general fitness effects. The tarsal-tunnel study has clearer clinical use, but depends on a difficult independent reference standard and external clinical validation.",
+      "target": 151,
+      "timestamp": "2026-11-29T07:38:28.508634+00:00"
+    },
+    {
+      "main_risk": "The PAK1 treatment interaction may disappear across independent models or be explained by baseline fitness.",
+      "next_test": "Run the matched timing and treatment comparison in a small set of independent models before expanding perturbation methods or cohorts.",
+      "opponent": 108,
+      "outcome": "win",
+      "reason": "PAK1 offers a focused, early-readout test of a resistance mechanism. The CD44v9 proposal has greater potential impact, but causal interpretation depends on several linked assumptions about state measurement, perturbation specificity, donor variation, and optional co-culture effects.",
+      "target": 151,
+      "timestamp": "2026-11-29T07:38:28.508654+00:00"
+    },
+    {
+      "main_risk": "PAK1 perturbation may not produce a treatment-specific effect beyond baseline growth impairment.",
+      "next_test": "Verify timed target engagement and compare drug response with and without PAK1 loss, including untreated controls, in independent models.",
+      "opponent": 145,
+      "outcome": "win",
+      "reason": "The PAK1 project asks a direct biological question with a straightforward experimental contrast. The ARG2 proposal couples a complex factorial CAR-T experiment to a virtual-cell model and claims about held-out prediction, making success depend on multiple high-risk assumptions and a credible modeling advantage not established in the text.",
+      "target": 151,
+      "timestamp": "2026-11-29T07:38:28.508660+00:00"
+    },
+    {
+      "main_risk": "PAK1 loss may impair baseline fitness without specifically increasing drug sensitivity.",
+      "next_test": "Compare pre-treatment versus during-treatment PAK1 perturbation with untreated and drug-only controls in independent models.",
+      "opponent": 78,
+      "outcome": "loss",
+      "reason": "Airway risk stratification has broader potential clinical value, but its proposed multimodal scope relies on endpoint adjudication, ultrasound reproducibility, data access, and cross-site validation. The PAK1 question is narrower and has a cheaper early branch test, making it the stronger current six-month investment on the evidence given.",
+      "target": 151,
+      "timestamp": "2026-11-29T07:38:28.508665+00:00"
+    },
+    {
+      "main_risk": "The PAK1 effect may not replicate across independent cancer models.",
+      "next_test": "Test the prespecified treatment-by-timing contrast in a small independent model set, separating untreated growth effects from drug sensitization.",
+      "opponent": 136,
+      "outcome": "win",
+      "reason": "The retinal project could affect prevention decisions at scale, but requires linked incident outcomes, appropriate imaging, and external validation; the proposal does not establish access to these data. PAK1 has a more direct, near-term experiment with an explicit stop condition, despite its narrower impact.",
+      "target": 151,
+      "timestamp": "2026-11-29T07:38:28.508688+00:00"
     }
   ],
   "k_factor": 24,
@@ -2775,9 +2775,9 @@
     },
     "108": {
       "draws": 0,
-      "games": 10,
-      "losses": 3,
-      "rating": 1544.01,
+      "games": 11,
+      "losses": 4,
+      "rating": 1532.41,
       "wins": 7
     },
     "109": {
@@ -2957,9 +2957,9 @@
     },
     "131": {
       "draws": 0,
-      "games": 8,
-      "losses": 2,
-      "rating": 1543.83,
+      "games": 9,
+      "losses": 3,
+      "rating": 1531.83,
       "wins": 6
     },
     "132": {
@@ -2992,9 +2992,9 @@
     },
     "136": {
       "draws": 0,
-      "games": 10,
-      "losses": 3,
-      "rating": 1544.24,
+      "games": 11,
+      "losses": 4,
+      "rating": 1532.97,
       "wins": 7
     },
     "137": {
@@ -3055,9 +3055,9 @@
     },
     "145": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1543.34,
+      "games": 13,
+      "losses": 5,
+      "rating": 1532.17,
       "wins": 8
     },
     "146": {
@@ -3104,10 +3104,10 @@
     },
     "151": {
       "draws": 0,
-      "games": 6,
-      "losses": 1,
-      "rating": 1543.74,
-      "wins": 5
+      "games": 11,
+      "losses": 2,
+      "rating": 1576.6,
+      "wins": 9
     },
     "152": {
       "draws": 0,
@@ -3587,10 +3587,10 @@
     },
     "78": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 8,
-      "rating": 1544.22,
-      "wins": 12
+      "rating": 1557.4,
+      "wins": 13
     },
     "79": {
       "draws": 0,
