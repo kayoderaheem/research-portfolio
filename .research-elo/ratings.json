@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Issue 121 may find that spatial features add no information beyond composition, ER/AR biology, and clinical covariates.",
-      "next_test": "Run a locked patient-level pilot comparing spatial features against composition-plus-clinical baselines, including section-level reproducibility.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "Issue 121 has a tighter patient-level question, clearer treatment and endpoint, stronger stated resource, and a cheaper incremental-value test. Issue 57 depends more heavily on transferring organoid architecture findings to heterogeneous patient tissue and leaves the target and disease context floating.",
-      "target": 121,
-      "timestamp": "2026-11-07T17:45:58.484077+00:00"
-    },
-    {
-      "main_risk": "Issue 121 may lack sufficient independent, high-quality pretreatment tissue and response data for transportable validation.",
-      "next_test": "Test the locked spatial hypothesis in an available patient-level cohort against clinical, molecular, and composition baselines.",
-      "opponent": 76,
-      "outcome": "win",
-      "reason": "Issue 121 is more focused and decision-ready, with a defined therapy, response setting, and early retrospective test. Issue 76 has broader clinical reach but requires a reliable fibrosis endpoint, extensive multimodal harmonization, equitable acquisition, and external site validation.",
-      "target": 121,
-      "timestamp": "2026-11-07T17:45:58.484097+00:00"
-    },
-    {
-      "main_risk": "Issue 121 may be only a non-causal proxy for tumor composition or disease severity and fail external replication.",
-      "next_test": "Measure pretreatment spatial features in a pilot cohort and test held-out patient-level prediction beyond ER/AR, proliferation, immune composition, and clinical covariates.",
-      "opponent": 15,
-      "outcome": "win",
-      "reason": "Issue 121 offers a comparatively tractable predictive study with a clear incremental-value question and early stop rule. Issue 15 is more novel but requires several linked assumptions about niche reproducibility, treatment persistence, causality, and selective BCL2/BMP intervention in diffuse gastric cancer.",
-      "target": 121,
-      "timestamp": "2026-11-07T17:45:58.484105+00:00"
-    },
-    {
-      "main_risk": "Issue 121 may show a statistically detectable spatial association without clinically meaningful calibration or decision value.",
-      "next_test": "Perform a retrospective patient-level comparison of spatially augmented and composition-plus-clinical models with locked calibration and decision metrics.",
-      "opponent": 1,
-      "outcome": "win",
-      "reason": "Issue 121 has a cheaper and earlier discriminating test and does not require proving that a complex ex vivo workflow changes treatment decisions. Issue 1 has potentially greater clinical impact, but organoid establishment, turnaround, pharmacologic fidelity, and prospective utility form a long high-risk chain.",
-      "target": 121,
-      "timestamp": "2026-11-07T17:45:58.484110+00:00"
-    },
-    {
-      "main_risk": "Issue 121 may be limited by assay reproducibility and insufficient independent endocrine-treatment cohorts.",
-      "next_test": "Evaluate pretreatment spatial reproducibility and incremental held-out prediction in a patient cohort before pursuing mechanistic experiments.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "Issue 121 addresses a clinically relevant patient-level response problem with an explicit external-validation path, whereas Issue 65 is anchored to a murine fibrosis model and must establish that molecular state reversal reflects meaningful tissue repair and generalizes beyond that model.",
-      "target": 121,
-      "timestamp": "2026-11-07T17:45:58.484114+00:00"
-    },
-    {
       "main_risk": "Coherence may be a gene-selection or generic-stress artifact rather than a treatment-specific biological signal.",
       "next_test": "Apply a locked coherence definition to an independent treated glioma cohort and compare held-out prediction against average-effect and composition baselines.",
       "opponent": 121,
@@ -2699,6 +2654,51 @@
       "reason": "The retinal project could affect prevention decisions at scale, but requires linked incident outcomes, appropriate imaging, and external validation; the proposal does not establish access to these data. PAK1 has a more direct, near-term experiment with an explicit stop condition, despite its narrower impact.",
       "target": 151,
       "timestamp": "2026-11-29T07:38:28.508688+00:00"
+    },
+    {
+      "main_risk": "An independent TNBC cohort with pretreatment spatial data and patient-level checkpoint outcomes may not be available.",
+      "next_test": "Audit eligible cohort size and outcome completeness, then test whether the spatial score is reproducible and adds value over expression and CD8-abundance baselines in a small patient-level pilot.",
+      "opponent": 61,
+      "outcome": "loss",
+      "reason": "The spatial TNBC question has clearer potential patient value and a biological rationale; the PDX proposal’s comparison to terminal response is less clearly decision-relevant because that endpoint is also the outcome being predicted.",
+      "target": 153,
+      "timestamp": "2026-11-29T17:57:02.484929+00:00"
+    },
+    {
+      "main_risk": "There may not be enough independent PDX models and studies for leakage-resistant external validation.",
+      "next_test": "Audit curve availability, model and study counts, and response-label consistency before fitting a grouped early-landmark baseline comparison.",
+      "opponent": 39,
+      "outcome": "win",
+      "reason": "The PDX trajectory question has a narrower, faster-to-test scope. The composition-counterfactual proposal depends on reliable state definitions, adequate replicate perturbations, and genuine generalization to unseen targets and contexts.",
+      "target": 153,
+      "timestamp": "2026-11-29T17:57:02.484955+00:00"
+    },
+    {
+      "main_risk": "PDX curves and response labels may not be comparable across studies well enough for external validation.",
+      "next_test": "Audit eligible studies and labels, then compare prespecified early-trajectory features with baseline-growth predictors using model- and study-held-out evaluation.",
+      "opponent": 132,
+      "outcome": "win",
+      "reason": "The ICD proposal has greater potential clinical impact, but depends on a multi-site cohort with enough adjudicated events and on separating arrhythmia risk from ICD treatment-selection effects. The PDX question offers a more bounded early test, though its translational value is lower.",
+      "target": 153,
+      "timestamp": "2026-11-29T17:57:02.484964+00:00"
+    },
+    {
+      "main_risk": "The required pretreatment cohort may not have enough patient-level response data and spatially resolved ER/AR and immune measurements.",
+      "next_test": "Check cohort completeness and assay compatibility, then assess patient-level incremental value over clinical and composition baselines in a small blinded pilot.",
+      "opponent": 121,
+      "outcome": "loss",
+      "reason": "The endocrine-response question links spatial context to a clinically relevant treatment response and has a clearer biological discovery angle than predicting a PDX terminal endpoint from earlier measurements.",
+      "target": 153,
+      "timestamp": "2026-11-29T17:57:02.484971+00:00"
+    },
+    {
+      "main_risk": "A five-minute warning of BIS below 40 may not correspond to a clinically actionable intervention.",
+      "next_test": "Have clinicians specify a plausible response and alarm-cost threshold, then test net benefit and calibration on a patient- and site-held-out cohort.",
+      "opponent": 84,
+      "outcome": "loss",
+      "reason": "The anesthesia proposal has an existing modeling context and a focused, relatively quick test of whether added signals change warning decisions beyond BIS. Its decision-utility framing is more direct than the PDX project’s indirect preclinical technology value.",
+      "target": 153,
+      "timestamp": "2026-11-29T17:57:02.484978+00:00"
     }
   ],
   "k_factor": 24,
@@ -2880,10 +2880,10 @@
     },
     "121": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 4,
-      "rating": 1546.76,
-      "wins": 8
+      "rating": 1559.12,
+      "wins": 9
     },
     "122": {
       "draws": 0,
@@ -2964,9 +2964,9 @@
     },
     "132": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1542.79,
+      "games": 13,
+      "losses": 5,
+      "rating": 1530.87,
       "wins": 8
     },
     "133": {
@@ -3118,10 +3118,10 @@
     },
     "153": {
       "draws": 0,
-      "games": 6,
-      "losses": 1,
-      "rating": 1544.77,
-      "wins": 5
+      "games": 11,
+      "losses": 4,
+      "rating": 1532.62,
+      "wins": 7
     },
     "17": {
       "draws": 0,
@@ -3286,9 +3286,9 @@
     },
     "39": {
       "draws": 0,
-      "games": 30,
-      "losses": 13,
-      "rating": 1543.07,
+      "games": 31,
+      "losses": 14,
+      "rating": 1530.72,
       "wins": 17
     },
     "4": {
@@ -3461,10 +3461,10 @@
     },
     "61": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 8,
-      "rating": 1545.77,
-      "wins": 12
+      "rating": 1557.74,
+      "wins": 13
     },
     "62": {
       "draws": 0,
@@ -3636,10 +3636,10 @@
     },
     "84": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 7,
-      "rating": 1542.15,
-      "wins": 11
+      "rating": 1554.24,
+      "wins": 12
     },
     "85": {
       "draws": 0,
