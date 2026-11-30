@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Coherence may be a gene-selection or generic-stress artifact rather than a treatment-specific biological signal.",
-      "next_test": "Apply a locked coherence definition to an independent treated glioma cohort and compare held-out prediction against average-effect and composition baselines.",
-      "opponent": 121,
-      "outcome": "loss",
-      "reason": "Glioma coherence has a clearer patient-level anchor, cheaper independent-cohort test, stronger leakage controls, and more informative stop or pivot branches than the higher-cost, assay-dependent spatial study.",
-      "target": 120,
-      "timestamp": "2026-11-07T21:57:11.033260+00:00"
-    },
-    {
-      "main_risk": "The glioma coherence measure may not predict clinically meaningful benefit despite reproducing response geometry.",
-      "next_test": "Run the locked patient-level glioma replication against treatment-label nulls and strong average-effect baselines.",
-      "opponent": 78,
-      "outcome": "win",
-      "reason": "Glioma coherence is more tractable and has an earlier decisive test, while airway stratification requires difficult endpoint adjudication, operator-dependent ultrasound, prospective workflow feasibility, and multicenter transport validation.",
-      "target": 120,
-      "timestamp": "2026-11-07T21:57:11.033278+00:00"
-    },
-    {
-      "main_risk": "Independent glioma cohorts with matched treatment, controls, state annotations, and outcomes may be insufficient or unavailable.",
-      "next_test": "Test coherence prospectively locked on an independent glioma dataset before investing in broader transport analyses.",
-      "opponent": 73,
-      "outcome": "win",
-      "reason": "The glioma project offers a more differentiated discovery problem, stronger early validation path, and useful negative outcomes; PCOS triage risks label leakage, redundancy with established diagnostic criteria, cohort-specific missingness, and modest novelty.",
-      "target": 120,
-      "timestamp": "2026-11-07T21:57:11.033286+00:00"
-    },
-    {
-      "main_risk": "Coherence may fail to transfer across glioma assays or cohorts.",
-      "next_test": "Perform an independent, locked-gene-space, patient-level glioma replication with treatment-label permutations.",
-      "opponent": 31,
-      "outcome": "win",
-      "reason": "Glioma coherence has a simpler scientific and technical chain, faster readout, and clearer exploratory stop criteria; corneal imaging faces circular reference-standard risk, device and reader variability, and lengthy site calibration.",
-      "target": 120,
-      "timestamp": "2026-11-07T21:57:11.033291+00:00"
-    },
-    {
-      "main_risk": "The coherence metric may be descriptive rather than predictive of benefit or escape risk.",
-      "next_test": "Compare locked coherence with average response and composition baselines in an independent glioma cohort using patient-level validation.",
-      "opponent": 71,
-      "outcome": "win",
-      "reason": "Glioma coherence provides a more focused six-month project with an inexpensive early branch point, whereas the dermatomyositis ILD study combines serial sampling, treatment-confounding, molecular assay harmonization, dynamic modeling, and site shift.",
-      "target": 120,
-      "timestamp": "2026-11-07T21:57:11.033296+00:00"
-    },
-    {
       "main_risk": "The spatial cGAS-STING and fibrosis score may be assay-dependent or merely encode tumor burden and disease severity.",
       "next_test": "Evaluate a locked topology score in a held-out pilot against clinical, composition-only, and shuffled-topology baselines with calibration and subgroup checks.",
       "opponent": 60,
@@ -2699,6 +2654,51 @@
       "reason": "The anesthesia proposal has an existing modeling context and a focused, relatively quick test of whether added signals change warning decisions beyond BIS. Its decision-utility framing is more direct than the PDX project’s indirect preclinical technology value.",
       "target": 153,
       "timestamp": "2026-11-29T17:57:02.484978+00:00"
+    },
+    {
+      "main_risk": "Handling-induced stress may change overall viability without changing drug-sensitivity rankings.",
+      "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress, viability, and within-patient drug-rank concordance.",
+      "opponent": 156,
+      "outcome": "loss",
+      "reason": "The ischemia question tests a broadly reusable source of assay error, with a paired, early test that can directly show whether drug rankings change. The cervical-cancer project has a focused question but depends on valid tumor models and a later, confounded clinical association.",
+      "target": 154,
+      "timestamp": "2026-11-30T00:24:48.701599+00:00"
+    },
+    {
+      "main_risk": "Patient-derived models may not preserve tumor radiosensitization relevant to patients.",
+      "next_test": "Run matched-exposure radiation-only, platinum-only, and combination arms in available cervical tumor models, measuring post-treatment regrowth and repeatability.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The cervical-cancer question offers a more bounded six-month investigation: paired platinum and radiation arms can test tumor-intrinsic radiosensitization before clinical association work. The colorectal proposal depends on regimen-matched organoids, adequate external cohorts, and transport across population and assay contexts.",
+      "target": 154,
+      "timestamp": "2026-11-30T00:24:48.701624+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-arrival measurements may not predict target engagement or downstream response.",
+      "next_test": "Blind a small CPP–cargo panel and measure cytosolic arrival, membrane integrity, target engagement, and response; compare delivery-aware predictions with simple baselines.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "Cytosolic access addresses a potentially general observability problem in perturbation-response experiments, and the proposal specifies an early held-out test with membrane-damage controls. The cervical-cancer question is more clinically anchored but narrower and also relies on difficult model-to-patient alignment.",
+      "target": 154,
+      "timestamp": "2026-11-30T00:24:48.701635+00:00"
+    },
+    {
+      "main_risk": "Matched-exposure model responses may not distinguish clinically relevant radiosensitization from model-specific effects.",
+      "next_test": "Test matched platinum and radiation arms in patient-derived models, including monotherapy controls, and measure post-treatment regrowth.",
+      "opponent": 134,
+      "outcome": "loss",
+      "reason": "The cervical-cancer proposal has a clearer, experimentally testable anchor and useful outcomes even if the intrinsic radiosensitization hypothesis fails. The stroke proposal requires extensive multi-site, multimodal data and reliable external decision value beyond clinical predictors, with substantial exposure and calibration risks.",
+      "target": 154,
+      "timestamp": "2026-11-30T00:24:48.701643+00:00"
+    },
+    {
+      "main_risk": "The measured time courses may not contain enough information to identify initiation and post-initiation effects separately.",
+      "next_test": "Use a pilot dense time course for one initiation-associated and one pause-turnover perturbation, then test replicate-aware parameter recovery and held-out prediction against simple baselines.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "Kinetic identifiability has broader potential to clarify causal interpretation of transcriptional perturbations, with a defined time-resolved test and informative outcomes if the favored model fails. The cervical-cancer project is consequential but narrower and its clinical comparison is vulnerable to confounding and delayed readout.",
+      "target": 154,
+      "timestamp": "2026-11-30T00:24:48.701650+00:00"
     }
   ],
   "k_factor": 24,
@@ -2978,10 +2978,10 @@
     },
     "134": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 5,
-      "rating": 1496.76,
-      "wins": 5
+      "rating": 1509.3,
+      "wins": 6
     },
     "135": {
       "draws": 0,
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1498.5,
+      "games": 15,
+      "losses": 8,
+      "rating": 1486.57,
       "wins": 7
     },
     "141": {
@@ -3122,6 +3122,27 @@
       "losses": 4,
       "rating": 1532.62,
       "wins": 7
+    },
+    "154": {
+      "draws": 0,
+      "games": 5,
+      "losses": 3,
+      "rating": 1488.1,
+      "wins": 2
+    },
+    "155": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1487.59,
+      "wins": 0
+    },
+    "156": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.0,
+      "wins": 1
     },
     "17": {
       "draws": 0,
@@ -3692,10 +3713,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 27,
+      "games": 28,
       "losses": 13,
-      "rating": 1508.53,
-      "wins": 13
+      "rating": 1520.23,
+      "wins": 14
     },
     "92": {
       "draws": 0,
