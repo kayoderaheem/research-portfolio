@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The spatial cGAS-STING and fibrosis score may be assay-dependent or merely encode tumor burden and disease severity.",
-      "next_test": "Evaluate a locked topology score in a held-out pilot against clinical, composition-only, and shuffled-topology baselines with calibration and subgroup checks.",
-      "opponent": 60,
-      "outcome": "loss",
-      "reason": "The HCC problem has clearer clinical value, randomized-treatment context, strong patient-level validation, and a relatively direct early test of incremental spatial value beyond composition.",
-      "target": 122,
-      "timestamp": "2026-11-08T06:13:26.373875+00:00"
-    },
-    {
-      "main_risk": "Early recurrent trajectories may be culture-specific stress signals that do not predict patient resistance or actionable salvage responses.",
-      "next_test": "Run independent evolution replicates with early longitudinal sampling and test locked trajectory features in held-out replicates plus functional drug-switch confirmation.",
-      "opponent": 106,
-      "outcome": "loss",
-      "reason": "Replicate-aware resistance trajectories offer an earlier, cheaper, and more actionable test, with informative outcomes whether mechanisms prove recurrent or contingent; the perivascular project requires difficult paired human spatial cohorts and several high-risk mechanistic assumptions.",
-      "target": 122,
-      "timestamp": "2026-11-08T06:13:26.373895+00:00"
-    },
-    {
-      "main_risk": "The apparent perivascular transition may be generic inflammation, exposure, or site-specific biology rather than a reproducible mechanism.",
-      "next_test": "Profile paired baseline and early on-treatment biopsies, testing the prespecified transition beyond composition and inflammation with patient- and site-held-out validation.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "The chemotherapy project has a more concrete biological and temporal anchor than the architecture project, which leaves treatment and response endpoints underspecified; paired on-treatment tissue can directly test whether the proposed transition precedes response.",
-      "target": 122,
-      "timestamp": "2026-11-08T06:13:26.373903+00:00"
-    },
-    {
-      "main_risk": "Treatment-interaction estimates may be underpowered or confounded by assay availability, treatment selection, and heterogeneous matching rules across institutions.",
-      "next_test": "Lock a compact baseline-plus-early-response signature and test treatment interaction and calibration in a site-held-out cohort against clinical and molecular-only baselines.",
-      "opponent": 2,
-      "outcome": "loss",
-      "reason": "Molecularly matched therapy has greater credible precision-medicine impact because it targets differential benefit against a standard comparator and uses randomized treatment assignment, whereas the perivascular study is more observational and data-intensive.",
-      "target": 122,
-      "timestamp": "2026-11-08T06:13:26.373908+00:00"
-    },
-    {
-      "main_risk": "Apparent gains may reflect state-label or dataset regularities rather than genuine extrapolation to unseen perturbations and contexts.",
-      "next_test": "Blindly evaluate target- and donor-held-out perturbations against expression-first, compositional, retrieval, and null baselines with calibration and orthogonal imaging or flow validation.",
-      "opponent": 39,
-      "outcome": "loss",
-      "reason": "Composition-aware counterfactuals provide a broader reusable technology with a clear donor- and perturbation-held-out test, strong negative controls, and useful outcomes even if the preferred model or state definitions fail.",
-      "target": 122,
-      "timestamp": "2026-11-08T06:13:26.373913+00:00"
-    },
-    {
       "main_risk": "Apparent sex-specific effects may disappear after adjustment for clinical composition, treatment selection, and assay/site confounding.",
       "next_test": "Run the locked feature evaluation in two independent checkpoint-treated cohorts with patient- and site-held-out calibration and decision-curve analysis.",
       "opponent": 104,
@@ -2699,6 +2654,51 @@
       "reason": "Kinetic identifiability has broader potential to clarify causal interpretation of transcriptional perturbations, with a defined time-resolved test and informative outcomes if the favored model fails. The cervical-cancer project is consequential but narrower and its clinical comparison is vulnerable to confounding and delayed readout.",
       "target": 154,
       "timestamp": "2026-11-30T00:24:48.701650+00:00"
+    },
+    {
+      "main_risk": "Handling-induced ischemia may change stress markers without materially changing drug-response rankings.",
+      "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress markers, model success, and within-patient ranking concordance.",
+      "opponent": 134,
+      "outcome": "win",
+      "reason": "The paired handling experiment offers a direct, relatively bounded test of assay reliability and can produce useful evidence even if rankings prove robust. The stroke project has greater potential clinical reach, but depends on access to independent multimodal cohorts, harmonized outcomes, and transportable measurements.",
+      "target": 156,
+      "timestamp": "2026-11-30T13:55:00.476326+00:00"
+    },
+    {
+      "main_risk": "The measured nascent-RNA and occupancy data may not identify distinct kinetic states reliably across biological replicates.",
+      "next_test": "Run a replicate-aware, dense time course for one initiation and one pause-turnover perturbation, then test parameter recovery and held-out prediction against simple baselines.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "Kinetic identifiability is a broader discovery problem: resolving which causal transcriptional states can be inferred could inform many perturbation studies. It has a demanding experimental chain, but the proposal specifies an early held-out perturbation test and useful failure outcomes; the ischemia project is more bounded but narrower in scientific reach.",
+      "target": 156,
+      "timestamp": "2026-11-30T13:55:00.476346+00:00"
+    },
+    {
+      "main_risk": "The ischemia perturbation may not produce reproducible ranking shifts distinct from tissue damage or viability effects.",
+      "next_test": "Compare immediate, delayed, and oxygen-preserving handling in matched specimens, checking tissue integrity and whether any ranking shift replicates across patients.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "The ischemia proposal centers on a clear, paired assay-reliability question with a near-term test and does not overclaim patient treatment benefit. The melanoma project combines dose, duration, resistance context, virtual-cell extrapolation, and phenotypic prediction, leaving more linked assumptions to resolve in six months.",
+      "target": 156,
+      "timestamp": "2026-11-30T13:55:00.476354+00:00"
+    },
+    {
+      "main_risk": "Ex vivo handling may alter stress readouts but leave drug-response rankings unchanged.",
+      "next_test": "Test matched handling conditions on available patient specimens and assess ranking concordance alongside stress, viability, and model-establishment measures.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "The spatial virtual-cell proposal has potentially broad value, but its central claim requires reliable paired spatial data and generalization to both unseen perturbations and contexts; those are substantial identifiability and validation hurdles. The ischemia project offers a more contained, interpretable experiment with clear value even if the hypothesis is not supported.",
+      "target": 156,
+      "timestamp": "2026-11-30T13:55:00.476360+00:00"
+    },
+    {
+      "main_risk": "There may be no accessible independent PCOS cohort with standardized assessment and complete clinical, hormonal, and lifestyle data.",
+      "next_test": "Perform the matched handling comparison in available specimens and determine whether any ranking changes are reproducible and reduced by oxygen-preserving handling.",
+      "opponent": 73,
+      "outcome": "win",
+      "reason": "The PCOS project has clearer potential patient value, but depends on independent cohorts, label-independent diagnostic assessment, and evidence that added measurements change referral decisions across populations. The ischemia project has a more direct early experiment and a narrower claim that is easier to evaluate within six months.",
+      "target": 156,
+      "timestamp": "2026-11-30T13:55:00.476365+00:00"
     }
   ],
   "k_factor": 24,
@@ -2978,9 +2978,9 @@
     },
     "134": {
       "draws": 0,
-      "games": 11,
-      "losses": 5,
-      "rating": 1509.3,
+      "games": 12,
+      "losses": 6,
+      "rating": 1497.39,
       "wins": 6
     },
     "135": {
@@ -3083,9 +3083,9 @@
     },
     "149": {
       "draws": 0,
-      "games": 12,
-      "losses": 5,
-      "rating": 1522.93,
+      "games": 13,
+      "losses": 6,
+      "rating": 1510.55,
       "wins": 7
     },
     "15": {
@@ -3139,10 +3139,10 @@
     },
     "156": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.0,
-      "wins": 1
+      "games": 6,
+      "losses": 1,
+      "rating": 1547.68,
+      "wins": 5
     },
     "17": {
       "draws": 0,
@@ -3573,9 +3573,9 @@
     },
     "73": {
       "draws": 0,
-      "games": 18,
-      "losses": 8,
-      "rating": 1523.4,
+      "games": 19,
+      "losses": 9,
+      "rating": 1511.84,
       "wins": 10
     },
     "74": {
@@ -3678,9 +3678,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 20,
-      "losses": 9,
-      "rating": 1522.98,
+      "games": 21,
+      "losses": 10,
+      "rating": 1511.02,
       "wins": 11
     },
     "88": {
@@ -3713,10 +3713,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 28,
+      "games": 29,
       "losses": 13,
-      "rating": 1520.23,
-      "wins": 14
+      "rating": 1532.36,
+      "wins": 15
     },
     "92": {
       "draws": 0,
