@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Apparent sex-specific effects may disappear after adjustment for clinical composition, treatment selection, and assay/site confounding.",
-      "next_test": "Run the locked feature evaluation in two independent checkpoint-treated cohorts with patient- and site-held-out calibration and decision-curve analysis.",
-      "opponent": 104,
-      "outcome": "loss",
-      "reason": "Sex-stratified transportability has broader immediate value, a clearer six-month retrospective path, and an early external-cohort test; DOK3 requires several high-risk biological, spatial, and longitudinal assumptions.",
-      "target": 114,
-      "timestamp": "2026-11-08T13:36:51.167144+00:00"
-    },
-    {
-      "main_risk": "CD44v9 may mark broadly drug-tolerant surviving cells without being specifically causal or therapeutically targetable.",
-      "next_test": "Test CD44v9 perturbation plus treatment across at least six independent PDO donors, measuring both viability and post-treatment regrowth with matched controls.",
-      "opponent": 108,
-      "outcome": "loss",
-      "reason": "CD44v9 offers a focused causal question with a relatively cheap donor-level perturbation test, and informative outcomes remain possible if it proves only a marker; DOK3 requires reproducible patient transitions, spatial independence, external replication, and perturbation evidence.",
-      "target": 114,
-      "timestamp": "2026-11-08T13:36:51.167160+00:00"
-    },
-    {
-      "main_risk": "BIS below 40 may be an insufficiently actionable surrogate rather than a warning target that changes clinical decisions.",
-      "next_test": "Reanalyze cases with strict patient- and site-held-out splits, modality ablation, calibration, alarm burden, and a prespecified clinical utility analysis.",
-      "opponent": 84,
-      "outcome": "loss",
-      "reason": "The anesthesia project has a more tractable decision-oriented readout, available retrospective data, and a rapid site-held-out test of incremental value; DOK3 combines uncertain human biology, paired sampling, spatial measurement, and mechanistic validation.",
-      "target": 114,
-      "timestamp": "2026-11-08T13:36:51.167167+00:00"
-    },
-    {
-      "main_risk": "Lymphocyte dynamics may reflect infection, corticosteroids, adherence, drug exposure, or timing rather than antibody status.",
-      "next_test": "Evaluate the prespecified trajectory rule against clinical and treatment-history baselines using blinded antibody outcomes, confounder adjustment, and testing-burden decision curves.",
-      "opponent": 83,
-      "outcome": "loss",
-      "reason": "The lymphocyte trajectory problem has a low-burden measurement, a concrete confirmatory-testing action, and a relatively cheap early retrospective branch, whereas DOK3 has multiple long-readout biological dependencies.",
-      "target": 114,
-      "timestamp": "2026-11-08T13:36:51.167171+00:00"
-    },
-    {
-      "main_risk": "Ultrasound may add no robust patient-level decision value beyond standardized clinical assessment, especially across operators and devices.",
-      "next_test": "Run a blinded clinical-versus-clinical-plus-ultrasound pilot with patient/site-held-out calibration and decision-curve net benefit at a clinically defined preparation threshold.",
-      "opponent": 78,
-      "outcome": "loss",
-      "reason": "Ultrasound-enhanced airway stratification addresses a broad, clinically consequential decision and can be tested through nested models with early patient-level validation; DOK3 is more novel but substantially riskier and slower to establish.",
-      "target": 114,
-      "timestamp": "2026-11-08T13:36:51.167175+00:00"
-    },
-    {
       "main_risk": "The pediatric cohort may be too small and heterogeneous to establish transportable functional-outcome prediction.",
       "next_test": "Run the prespecified patient-level retrospective comparison of clinical, GFAP-only, MRI-only, genotype-only, and multimodal models with calibration and decision curves.",
       "opponent": 82,
@@ -2699,6 +2654,51 @@
       "reason": "The PCOS project has clearer potential patient value, but depends on independent cohorts, label-independent diagnostic assessment, and evidence that added measurements change referral decisions across populations. The ischemia project has a more direct early experiment and a narrower claim that is easier to evaluate within six months.",
       "target": 156,
       "timestamp": "2026-11-30T13:55:00.476365+00:00"
+    },
+    {
+      "main_risk": "The described PDX cohort may not be genuinely independent or sufficiently compatible for validation.",
+      "next_test": "Audit sample provenance, model identifiers, response measures, and cohort overlap before fitting any response signature.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The CD276-ADC proposal has a supplied record with bulk and single-cell data, making its central biological question more immediately testable. The dupilumab proposal has potential clinical value but depends on compatible independent patient cohorts and linked outcomes.",
+      "target": 157,
+      "timestamp": "2026-12-01T05:52:01.614765+00:00"
+    },
+    {
+      "main_risk": "Payload, tumor type, and batch may be confounded, preventing attribution of shared response biology.",
+      "next_test": "Check treatment, replicate, model, batch, and response metadata; then test a prespecified composition-only baseline against within-cell-type estimates using model-level splits.",
+      "opponent": 134,
+      "outcome": "win",
+      "reason": "The CD276-ADC question is anchored in described existing profiles and can first test whether signals reflect cell-intrinsic biology or composition. The stroke proposal needs multi-site cohorts, several molecular modalities, and standardized follow-up to establish decision value.",
+      "target": 157,
+      "timestamp": "2026-12-01T05:52:01.614789+00:00"
+    },
+    {
+      "main_risk": "The available ADC cohorts may not separate payload, tumor-model, and batch effects well enough to interpret within-cell-type associations.",
+      "next_test": "Audit the ADC cohort structure and run a model-level composition reconstruction before committing to signature discovery.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "Separating intrinsic response from composition has a plausible low-cost first readout in the described data and could yield useful mechanistic insight even if no shared program emerges. The melanoma proposal requires prospective experiments and makes the more ambitious assumption that dose, history, and resistance-context effects are identifiable and transferable.",
+      "target": 157,
+      "timestamp": "2026-12-01T05:52:01.614797+00:00"
+    },
+    {
+      "main_risk": "The ADC data may lack enough independent models and matched measurements to distinguish composition from intrinsic response.",
+      "next_test": "Verify independent biological replicates and matched bulk/single-cell measurements, then quantify whether composition alone explains the bulk changes.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "The CD276-ADC proposal can begin with existing profiles and a concrete biological comparison. The spatial virtual-cell proposal has broader technology potential, but requires new held-out perturbation/context data and assumes that localization effects are identifiable under simultaneous distribution shift.",
+      "target": 157,
+      "timestamp": "2026-12-01T05:52:01.614802+00:00"
+    },
+    {
+      "main_risk": "The PCOS reference diagnosis may incorporate candidate hormonal or reproductive predictors, making apparent incremental value difficult to interpret.",
+      "next_test": "For CD276-ADC, audit cohort independence and response metadata, then test whether any prespecified within-cell-type signal adds to a composition-only explanation.",
+      "opponent": 73,
+      "outcome": "win",
+      "reason": "The CD276-ADC proposal appears more actionable within six months because it is tied to described data and an early falsification analysis. PCOS triage has clearer direct clinical relevance, but requires independent cohorts and a diagnostic endpoint demonstrably free of predictor-label circularity.",
+      "target": 157,
+      "timestamp": "2026-12-01T05:52:01.614808+00:00"
     }
   ],
   "k_factor": 24,
@@ -2978,9 +2978,9 @@
     },
     "134": {
       "draws": 0,
-      "games": 12,
-      "losses": 6,
-      "rating": 1497.39,
+      "games": 13,
+      "losses": 7,
+      "rating": 1485.89,
       "wins": 6
     },
     "135": {
@@ -3083,9 +3083,9 @@
     },
     "149": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1510.55,
+      "games": 14,
+      "losses": 7,
+      "rating": 1499.0,
       "wins": 7
     },
     "15": {
@@ -3143,6 +3143,20 @@
       "losses": 1,
       "rating": 1547.68,
       "wins": 5
+    },
+    "157": {
+      "draws": 0,
+      "games": 5,
+      "losses": 0,
+      "rating": 1557.04,
+      "wins": 5
+    },
+    "158": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "17": {
       "draws": 0,
@@ -3573,9 +3587,9 @@
     },
     "73": {
       "draws": 0,
-      "games": 19,
-      "losses": 9,
-      "rating": 1511.84,
+      "games": 20,
+      "losses": 10,
+      "rating": 1501.02,
       "wins": 10
     },
     "74": {
@@ -3678,9 +3692,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 21,
-      "losses": 10,
-      "rating": 1511.02,
+      "games": 22,
+      "losses": 11,
+      "rating": 1499.85,
       "wins": 11
     },
     "88": {
