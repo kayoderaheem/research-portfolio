@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The pediatric cohort may be too small and heterogeneous to establish transportable functional-outcome prediction.",
-      "next_test": "Run the prespecified patient-level retrospective comparison of clinical, GFAP-only, MRI-only, genotype-only, and multimodal models with calibration and decision curves.",
-      "opponent": 82,
-      "outcome": "loss",
-      "reason": "Alexander disease has a clearer clinical anchor and a more direct decision-use case: distinguishing target engagement from meaningful functional benefit. Its retrospective multimodal test can assess incremental value before committing to broader development, whereas flux estimation in 107 depends on difficult tracer identifiability and extensive cross-site data.",
-      "target": 107,
-      "timestamp": "2026-11-08T19:44:28.870824+00:00"
-    },
-    {
-      "main_risk": "The proposed necrosis-to-adaptive-response trajectory may not reproducibly occur across patients or may be explained by tumor burden and exposure.",
-      "next_test": "Analyze paired pretreatment and early-treatment specimens, using patient-level models to compare spatial organization against myeloid abundance and tumor-burden baselines.",
-      "opponent": 64,
-      "outcome": "loss",
-      "reason": "The STING project offers a tighter mechanistic chain and a relatively cheap paired-tissue test: whether baseline myeloid spatial organization predicts an early treatment trajectory beyond abundance. It also has clear orthogonal validation and useful negative outcomes. Flux signatures in 107 face more fundamental identifiability and sampling-context risks before biological interpretation is secure.",
-      "target": 107,
-      "timestamp": "2026-11-08T19:44:28.870851+00:00"
-    },
-    {
-      "main_risk": "Flux parameters may be non-identifiable or add no information beyond abundance, exposure, and clinical covariates.",
-      "next_test": "Blindly compare exposure-normalized flux, abundance, and clinical models in paired patient-derived samples, with technical identifiability and external-site checks.",
-      "opponent": 59,
-      "outcome": "win",
-      "reason": "Flux-constrained signatures provide a more disciplined early comparison against static abundance and exposure-adjusted clinical baselines, with a broadly reusable transportability question. The spatial-access idea in 59 requires reliable identification of therapeutic cells, boundary crossing, and biologically meaningful access from limited tissue, creating a longer chain of high-risk measurements.",
-      "target": 107,
-      "timestamp": "2026-11-08T19:44:28.870862+00:00"
-    },
-    {
-      "main_risk": "Measured heterogeneity change may primarily reflect sampling variation, necrosis, purity, or assay quality rather than resistant disease.",
-      "next_test": "Test a locked early heterogeneity-change measure against repeat-resection residual disease beyond baseline HER2, stage, and tumor burden in a retrospective serial cohort.",
-      "opponent": 53,
-      "outcome": "loss",
-      "reason": "The bladder-cancer project has the strongest near-term decision relevance: an early within-patient change could alter assessment intensity during bladder-preserving therapy. Its endpoint and serial sampling are comparatively concrete, while 107 requires clinically feasible tracer measurements and generalization across institutions, regions, and platforms.",
-      "target": 107,
-      "timestamp": "2026-11-08T19:44:28.870871+00:00"
-    },
-    {
-      "main_risk": "The biomarker may reflect nonspecific treatment injury or exposure rather than a causal, inhibitor-sensitive resistance state.",
-      "next_test": "In independent donor-derived models, lock an early biomarker threshold and test prediction of regrowth plus selective benefit from DNA-damage-tolerance inhibition.",
-      "opponent": 3,
-      "outcome": "loss",
-      "reason": "DNA-damage-tolerance escape has a direct mechanistic intervention and an early functional branch: biomarker-high models should show later regrowth and selective benefit from add-on inhibition. This is feasible within six months and can distinguish biomarker failure from combination failure. Flux study 107 has broader discovery potential but depends on costly, clinically complex tracer modeling and cross-context validation.",
-      "target": 107,
-      "timestamp": "2026-11-08T19:44:28.870878+00:00"
-    },
-    {
       "main_risk": "The reference standard may be heterogeneous or circular, making apparent imaging value unreliable.",
       "next_test": "Run the predefined site-held-out comparison of clinical, neurophysiological, and imaging-enhanced models with blinded image-quality assessment.",
       "opponent": 31,
@@ -2699,6 +2654,51 @@
       "reason": "The CD276-ADC proposal appears more actionable within six months because it is tied to described data and an early falsification analysis. PCOS triage has clearer direct clinical relevance, but requires independent cohorts and a diagnostic endpoint demonstrably free of predictor-label circularity.",
       "target": 157,
       "timestamp": "2026-12-01T05:52:01.614808+00:00"
+    },
+    {
+      "main_risk": "A compatible independent dupilumab cohort may not be available.",
+      "next_test": "Audit sample-to-patient links, treatment timing, response definitions, and independent-cohort availability before modeling.",
+      "opponent": 154,
+      "outcome": "win",
+      "reason": "The dupilumab question has a clearer patient-level prediction target and a more direct path to testing incremental value. The cervical-cancer idea adds uncertain model fidelity and a later clinical association readout, making its six-month chain riskier.",
+      "target": 158,
+      "timestamp": "2026-12-02T02:53:25.655426+00:00"
+    },
+    {
+      "main_risk": "The available dupilumab samples may be too few or outcomes too inconsistent to support independent validation.",
+      "next_test": "Check patient counts, endpoint compatibility, and cohort independence in candidate dupilumab datasets.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The dupilumab project is more focused and has a simpler validation question. The organoid project depends on regimen-matched assays, clinical outcome linkage, and transport across population and protocol contexts, each of which could block interpretation.",
+      "target": 158,
+      "timestamp": "2026-12-02T02:53:25.655446+00:00"
+    },
+    {
+      "main_risk": "Measured cytosolic arrival may not predict target engagement or downstream perturbation response.",
+      "next_test": "Run a small blinded panel measuring cytosolic arrival, membrane integrity, target engagement, and response together.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a more general, mechanistically anchored problem with a short paired-measurement test and useful outcomes even if prediction fails. The dupilumab project has clinical relevance but hinges on an uncertain independent-cohort validation path.",
+      "target": 158,
+      "timestamp": "2026-12-02T02:53:25.655455+00:00"
+    },
+    {
+      "main_risk": "A compatible independent dupilumab cohort may be unavailable or underpowered.",
+      "next_test": "Audit candidate cohorts for patient-level independence, response definitions, sample availability, and follow-up.",
+      "opponent": 134,
+      "outcome": "win",
+      "reason": "The dupilumab question is narrower and can test a specific incremental signal against clinical and composition baselines. The stroke proposal requires harmonized cognitive outcomes and reproducible multi-omic measurements across sites before its decision-value claim can be assessed.",
+      "target": 158,
+      "timestamp": "2026-12-02T02:53:25.655462+00:00"
+    },
+    {
+      "main_risk": "Baseline skin-state signals may not add information beyond severity and cell composition, especially in external data.",
+      "next_test": "Check cohort and endpoint feasibility, then compare prespecified state scores with clinical-plus-composition baselines in patient-level validation.",
+      "opponent": 127,
+      "outcome": "win",
+      "reason": "The dupilumab project asks a more bounded question with one primary tissue modality and explicit clinical and composition comparators. The kidney proposal's three urine compartments, assay standardization, longitudinal outcomes, and management thresholds create a broader, higher-risk six-month effort.",
+      "target": 158,
+      "timestamp": "2026-12-02T02:53:25.655469+00:00"
     }
   ],
   "k_factor": 24,
@@ -2922,9 +2922,9 @@
     },
     "127": {
       "draws": 0,
-      "games": 15,
-      "losses": 8,
-      "rating": 1481.94,
+      "games": 16,
+      "losses": 9,
+      "rating": 1470.92,
       "wins": 7
     },
     "128": {
@@ -2978,9 +2978,9 @@
     },
     "134": {
       "draws": 0,
-      "games": 13,
-      "losses": 7,
-      "rating": 1485.89,
+      "games": 14,
+      "losses": 8,
+      "rating": 1474.33,
       "wins": 6
     },
     "135": {
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 8,
-      "rating": 1486.57,
-      "wins": 7
+      "rating": 1499.43,
+      "wins": 8
     },
     "141": {
       "draws": 1,
@@ -3125,16 +3125,16 @@
     },
     "154": {
       "draws": 0,
-      "games": 5,
-      "losses": 3,
-      "rating": 1488.1,
+      "games": 6,
+      "losses": 4,
+      "rating": 1476.1,
       "wins": 2
     },
     "155": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1487.59,
+      "games": 2,
+      "losses": 2,
+      "rating": 1476.02,
       "wins": 0
     },
     "156": {
@@ -3153,10 +3153,10 @@
     },
     "158": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
-      "wins": 0
+      "games": 6,
+      "losses": 2,
+      "rating": 1521.29,
+      "wins": 4
     },
     "17": {
       "draws": 0,
