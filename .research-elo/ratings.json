@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The reference standard may be heterogeneous or circular, making apparent imaging value unreliable.",
-      "next_test": "Run the predefined site-held-out comparison of clinical, neurophysiological, and imaging-enhanced models with blinded image-quality assessment.",
-      "opponent": 31,
-      "outcome": "loss",
-      "reason": "Corneal imaging has a clearer clinical decision target, broader patient relevance, and a feasible site-held-out test with calibration and reproducibility readouts; the spatial electrochemotherapy idea faces greater assay, cohort, and transportability risk.",
-      "target": 112,
-      "timestamp": "2026-11-09T00:58:20.199304+00:00"
-    },
-    {
-      "main_risk": "Spatial features may fail to add value after lesion size, composition, and patient effects are controlled.",
-      "next_test": "Evaluate baseline and early spatial features in held-out patients against composition-only and clinical baselines with permutation controls.",
-      "opponent": 73,
-      "outcome": "win",
-      "reason": "The electrochemotherapy problem has a sharper differentiated biological anchor and a stronger opportunity to establish whether spatial context adds information beyond composition, whereas PCOS modality gains may be redundant, label-adjacent, and cohort-specific.",
-      "target": 112,
-      "timestamp": "2026-11-09T00:58:20.199322+00:00"
-    },
-    {
-      "main_risk": "The apparent spatial signal may be driven by lesion or patient severity rather than treatment-relevant organization.",
-      "next_test": "Test locked spatial features against composition and permuted-neighborhood controls in held-out patients.",
-      "opponent": 90,
-      "outcome": "win",
-      "reason": "The electrochemotherapy study has more immediate evidence readiness and a cheaper, direct incremental-prediction decision, while history-aware virtual-cell extrapolation requires several difficult assumptions about identifiable memory states, functional reproducibility, and donor transfer.",
-      "target": 112,
-      "timestamp": "2026-11-09T00:58:20.199330+00:00"
-    },
-    {
-      "main_risk": "The UCHL1–mregDC–Treg neighborhood may be a proxy for disease severity or hypoxia rather than a resistance mechanism.",
-      "next_test": "Use pretreatment and early-treatment multiplex imaging to compare the spatial model with plasma UCHL1, composition, and clinical baselines in held-out patients.",
-      "opponent": 63,
-      "outcome": "loss",
-      "reason": "The HCC problem offers greater near-term clinical value and stronger disease-specific evidence readiness, with a concrete biomarker comparator and an actionable resistance mechanism; electrochemotherapy spatial prediction is similarly risky but less clinically consequential and more niche.",
-      "target": 112,
-      "timestamp": "2026-11-09T00:58:20.199337+00:00"
-    },
-    {
-      "main_risk": "The project may yield only a benchmark result without a generalizable biological or translational contribution.",
-      "next_test": "Run the preregistered center-held-out nested benchmark and determine whether spatial context adds calibrated value beyond clinical, composition, imaging, and molecular baselines.",
-      "opponent": 17,
-      "outcome": "loss",
-      "reason": "The lymphoma benchmark has broader technological utility, multicenter relevance, strong established baselines, and a credible center-held-out validation design; electrochemotherapy is more biologically distinctive but narrower and more dependent on specialized longitudinal tissue access.",
-      "target": 112,
-      "timestamp": "2026-11-09T00:58:20.199342+00:00"
-    },
-    {
       "main_risk": "Ex vivo response may not retain information about in-patient treatment benefit after tissue removal.",
       "next_test": "Run the blinded two-laboratory replicate pilot and measure cross-site treatment-ranking concordance before outcome analysis.",
       "opponent": 61,
@@ -2699,6 +2654,51 @@
       "reason": "The dupilumab project asks a more bounded question with one primary tissue modality and explicit clinical and composition comparators. The kidney proposal's three urine compartments, assay standardization, longitudinal outcomes, and management thresholds create a broader, higher-risk six-month effort.",
       "target": 158,
       "timestamp": "2026-12-02T02:53:25.655469+00:00"
+    },
+    {
+      "main_risk": "Model responses may not reflect tumor-intrinsic radiosensitization in patients.",
+      "next_test": "Run a small paired radiation-only, platinum-only, and combination experiment at matched exposure; check repeatability and post-treatment regrowth before expanding the model panel.",
+      "opponent": 154,
+      "outcome": "loss",
+      "reason": "The matched-exposure experiment can directly separate combination radiosensitization from platinum-alone toxicity within six months. The organoid question depends more heavily on obtaining enough regimen-matched patient outcomes across institutions and population contexts.",
+      "target": 155,
+      "timestamp": "2026-12-03T02:33:36.751578+00:00"
+    },
+    {
+      "main_risk": "Insufficient independent, regimen-matched organoid and patient-outcome data to assess transport.",
+      "next_test": "Run blinded replicate organoid assays and audit whether an independent cohort has enough matched treatments, outcomes, and population representation to support the planned comparison.",
+      "opponent": 101,
+      "outcome": "win",
+      "reason": "The organoid question has a narrower, patient-level anchor and a near-term assay-repeatability gate. The lymphoma proposal adds difficult causal timing and salvage-benefit claims on top of longitudinal sampling, purity, and treatment-exposure challenges.",
+      "target": 155,
+      "timestamp": "2026-12-03T02:33:36.751599+00:00"
+    },
+    {
+      "main_risk": "Observed organoid-response associations may reflect treatment selection or assay-specific thresholds rather than transferable tumor sensitivity.",
+      "next_test": "Test blinded replicate assay rankings, then verify that a separate cohort has enough regimen-matched outcomes for a locked patient-level evaluation.",
+      "opponent": 99,
+      "outcome": "win",
+      "reason": "The organoid proposal tests a specific biological measurement against clinical and genomic baselines. The recommendation system spans prediction, abstention, mechanisms, explanations, and treatment shifts, while retrospective outcomes may not provide an interpretable reference for whether recommendations are correct.",
+      "target": 155,
+      "timestamp": "2026-12-03T02:33:36.751608+00:00"
+    },
+    {
+      "main_risk": "Target engagement may not explain cellular sensitivity once lineage, co-mutations, and drug exposure are considered.",
+      "next_test": "In a small set of matched isogenic models, measure engagement, pathway suppression, and viability across a concentration series; compare with mutation-only and viability-only baselines.",
+      "opponent": 55,
+      "outcome": "loss",
+      "reason": "Mutation-specific target engagement offers a more general mechanistic question, with paired biochemical, pathway, and viability readouts that can distinguish where a prediction fails. The organoid proposal has clearer clinical framing but depends on scarce matched clinical data and protocol transport.",
+      "target": 155,
+      "timestamp": "2026-12-03T02:33:36.751614+00:00"
+    },
+    {
+      "main_risk": "There may be too few independent regimen-matched patients and organoid assays to evaluate transport reliably.",
+      "next_test": "Run blinded replicate organoid assays and audit independent-cohort availability, including regimen matching, outcomes, and population context.",
+      "opponent": 119,
+      "outcome": "win",
+      "reason": "The organoid proposal has a more direct patient-level anchor and a cheaper early repeatability test. The spatial proposal requires specialized paired tissue, multiple modalities, and an independent virotherapy cohort before it can establish incremental predictive value over composition and clinical baselines.",
+      "target": 155,
+      "timestamp": "2026-12-03T02:33:36.751620+00:00"
     }
   ],
   "k_factor": 24,
@@ -2726,9 +2726,9 @@
     },
     "101": {
       "draws": 0,
-      "games": 18,
-      "losses": 10,
-      "rating": 1476.21,
+      "games": 19,
+      "losses": 11,
+      "rating": 1463.79,
       "wins": 8
     },
     "102": {
@@ -2859,9 +2859,9 @@
     },
     "119": {
       "draws": 0,
-      "games": 12,
-      "losses": 7,
-      "rating": 1476.55,
+      "games": 13,
+      "losses": 8,
+      "rating": 1464.53,
       "wins": 5
     },
     "12": {
@@ -3125,17 +3125,17 @@
     },
     "154": {
       "draws": 0,
-      "games": 6,
+      "games": 7,
       "losses": 4,
-      "rating": 1476.1,
-      "wins": 2
+      "rating": 1488.1,
+      "wins": 3
     },
     "155": {
       "draws": 0,
-      "games": 2,
-      "losses": 2,
-      "rating": 1476.02,
-      "wins": 0
+      "games": 7,
+      "losses": 4,
+      "rating": 1488.03,
+      "wins": 3
     },
     "156": {
       "draws": 0,
@@ -3447,10 +3447,10 @@
     },
     "55": {
       "draws": 0,
-      "games": 28,
+      "games": 29,
       "losses": 15,
-      "rating": 1476.43,
-      "wins": 13
+      "rating": 1488.84,
+      "wins": 14
     },
     "56": {
       "draws": 0,
@@ -3783,9 +3783,9 @@
     },
     "99": {
       "draws": 0,
-      "games": 16,
-      "losses": 9,
-      "rating": 1475.74,
+      "games": 17,
+      "losses": 10,
+      "rating": 1463.76,
       "wins": 7
     }
   },
