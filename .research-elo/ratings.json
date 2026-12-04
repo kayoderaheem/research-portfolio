@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Ex vivo response may not retain information about in-patient treatment benefit after tissue removal.",
-      "next_test": "Run the blinded two-laboratory replicate pilot and measure cross-site treatment-ranking concordance before outcome analysis.",
-      "opponent": 61,
-      "outcome": "win",
-      "reason": "Decision-preserving ex vivo transport has clearer clinical impact, stronger patient-level grounding, and a direct cross-site test than an incremental spatial biomarker whose value may collapse to immune abundance or tissue quality.",
-      "target": 100,
-      "timestamp": "2026-11-09T11:44:25.704738+00:00"
-    },
-    {
-      "main_risk": "The assay may show reproducible ex vivo sensitivity but fail to predict patient treatment benefit.",
-      "next_test": "Compare blinded cross-site assay rankings on replicate patient specimens using locked preprocessing and QC thresholds.",
-      "opponent": 118,
-      "outcome": "win",
-      "reason": "Ex vivo assay transport is the more actionable problem, with a defined treatment-selection anchor and a near-term cross-institution decision test; endothelial niche prediction is more dependent on retrospective associations and atlas-to-clinic translation.",
-      "target": 100,
-      "timestamp": "2026-11-09T11:44:25.704755+00:00"
-    },
-    {
-      "main_risk": "Cross-site assay reproducibility may not translate into clinically valid treatment ordering.",
-      "next_test": "Conduct the locked two-site pilot to test patient-level rank concordance and specimen failure rates.",
-      "opponent": 121,
-      "outcome": "win",
-      "reason": "Ex vivo transport offers a more clinically consequential and falsifiable decision problem, whereas endocrine spatial coupling adds a speculative layer beyond established composition and clinical predictors.",
-      "target": 100,
-      "timestamp": "2026-11-09T11:44:25.704763+00:00"
-    },
-    {
-      "main_risk": "The external cohort may be unavailable or insufficiently comparable in treatment, endpoint, and specimen handling.",
-      "next_test": "Audit endpoint and treatment comparability, then blind a locked simple MRI-plus-restricted-proteomics model on the external cohort.",
-      "opponent": 75,
-      "outcome": "win",
-      "reason": "Ex vivo testing has a clearer clinical-use anchor and stronger prospective decision pathway; MRI-proteomic prediction risks reproducing cohort, protocol, missingness, and treatment-selection artifacts even with external validation.",
-      "target": 100,
-      "timestamp": "2026-11-09T11:44:25.704768+00:00"
-    },
-    {
-      "main_risk": "Ex vivo measurements may be biologically informative yet fail to preserve in-patient treatment benefit.",
-      "next_test": "Perform blinded cross-site technical replicates and test whether locked assay rankings agree before committing to clinical outcome validation.",
-      "opponent": 51,
-      "outcome": "win",
-      "reason": "Ex vivo transport is closer to a patient treatment decision and has a stronger translational validation route, while kinase-state prediction depends on cross-platform phosphoproteomic comparability and drug-response labels that may be dominated by lineage or dose.",
-      "target": 100,
-      "timestamp": "2026-11-09T11:44:25.704773+00:00"
-    },
-    {
       "main_risk": "Patient-level spatial relationships may not be transportable beyond cohort, site, or sampling geometry.",
       "next_test": "Estimate feature reproducibility across patients and compare locked architecture features with composition and clinical baselines before outcome modeling.",
       "opponent": 66,
@@ -2699,6 +2654,51 @@
       "reason": "The organoid proposal has a more direct patient-level anchor and a cheaper early repeatability test. The spatial proposal requires specialized paired tissue, multiple modalities, and an independent virotherapy cohort before it can establish incremental predictive value over composition and clinical baselines.",
       "target": 155,
       "timestamp": "2026-12-03T02:33:36.751620+00:00"
+    },
+    {
+      "main_risk": "The ADC cohorts may confound payload, tumor type, batch, and response so strongly that no independent cell-intrinsic association can be estimated.",
+      "next_test": "Audit sample provenance, response measures, replicate structure, and true cohort independence before analyzing the locked program.",
+      "opponent": 78,
+      "outcome": "win",
+      "reason": "The CD276-ADC question is anchored to described bulk, single-cell, and potential independent PDX data, so a six-month project can first test whether the signal survives composition adjustment and model-level validation. The airway question has greater direct clinical stakes, but depends on multi-site data, reproducible ultrasound, and an actionable endpoint across populations.",
+      "target": 157,
+      "timestamp": "2026-12-04T04:29:21.336708+00:00"
+    },
+    {
+      "main_risk": "ADC model and batch confounding may prevent a credible independent response association.",
+      "next_test": "Verify that the described PDX cohort is genuinely independent and has compatible response and assay data.",
+      "opponent": 61,
+      "outcome": "win",
+      "reason": "The ADC proposal offers a more immediate, bounded test using described treatment cohorts and explicitly separates cell-intrinsic response from composition shifts. The spatial checkpoint proposal requires patient-level outcome-linked tissue, reproducible spatial assays, and external validation; its proposed AUROC threshold alone would not establish clinical value.",
+      "target": 157,
+      "timestamp": "2026-12-04T04:29:21.336725+00:00"
+    },
+    {
+      "main_risk": "The available ADC cohorts may not support model-level separation of payload, tumor type, and batch.",
+      "next_test": "Check whether the ADC cohorts contain independent models, matched controls, and harmonizable response measures before fitting any signature.",
+      "opponent": 121,
+      "outcome": "win",
+      "reason": "The ADC idea has a concrete early data audit and a direct competing explanation—composition change—that can yield useful results even if the favored program fails. The endocrine spatial idea has a plausible discovery question, but depends on pretreatment spatial data with complete response labels and robust cross-section measurement, which are not established in the proposal.",
+      "target": 157,
+      "timestamp": "2026-12-04T04:29:21.336732+00:00"
+    },
+    {
+      "main_risk": "A five-minute-ahead BIS below 40 may not correspond to an actionable warning or intervention.",
+      "next_test": "Have clinicians define a plausible warning action and alarm-cost threshold, then test BIS-only versus multimodal net benefit on a strictly patient- and site-held-out cohort.",
+      "opponent": 84,
+      "outcome": "loss",
+      "reason": "The anesthesia proposal starts from a reported retrospective prediction result and asks a sharply defined incremental-value question with patient-level and site-held-out tests, modality ablations, and alarm metrics. That makes a useful six-month decision more attainable than the ADC proposal's cross-payload and cross-model harmonization, though clinical value remains unproven.",
+      "target": 157,
+      "timestamp": "2026-12-04T04:29:21.336736+00:00"
+    },
+    {
+      "main_risk": "The ADC data may be too confounded or insufficiently independent to distinguish within-cell response from model or batch effects.",
+      "next_test": "Audit cohort independence, constituent/model identifiers, and response compatibility before proceeding with the model-level analysis.",
+      "opponent": 147,
+      "outcome": "win",
+      "reason": "The ADC proposal is tied to described cohorts and can produce an early decision through retrospective composition-adjusted analysis. Reliability-gated perturbation extrapolation has broad technology potential, but needs a prospective factorial screen, genuinely withheld constituents, independent runs, and orthogonal endpoints; those assumptions create a longer, higher-risk readout.",
+      "target": 157,
+      "timestamp": "2026-12-04T04:29:21.336740+00:00"
     }
   ],
   "k_factor": 24,
@@ -2880,9 +2880,9 @@
     },
     "121": {
       "draws": 0,
-      "games": 13,
-      "losses": 4,
-      "rating": 1559.12,
+      "games": 14,
+      "losses": 5,
+      "rating": 1547.86,
       "wins": 9
     },
     "122": {
@@ -3069,9 +3069,9 @@
     },
     "147": {
       "draws": 0,
-      "games": 11,
-      "losses": 3,
-      "rating": 1553.65,
+      "games": 12,
+      "losses": 4,
+      "rating": 1542.51,
       "wins": 8
     },
     "148": {
@@ -3146,10 +3146,10 @@
     },
     "157": {
       "draws": 0,
-      "games": 5,
-      "losses": 0,
-      "rating": 1557.04,
-      "wins": 5
+      "games": 10,
+      "losses": 1,
+      "rating": 1589.76,
+      "wins": 9
     },
     "158": {
       "draws": 0,
@@ -3496,9 +3496,9 @@
     },
     "61": {
       "draws": 0,
-      "games": 21,
-      "losses": 8,
-      "rating": 1557.74,
+      "games": 22,
+      "losses": 9,
+      "rating": 1546.13,
       "wins": 13
     },
     "62": {
@@ -3622,9 +3622,9 @@
     },
     "78": {
       "draws": 0,
-      "games": 21,
-      "losses": 8,
-      "rating": 1557.4,
+      "games": 22,
+      "losses": 9,
+      "rating": 1545.39,
       "wins": 13
     },
     "79": {
@@ -3671,10 +3671,10 @@
     },
     "84": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 7,
-      "rating": 1554.24,
-      "wins": 12
+      "rating": 1567.54,
+      "wins": 13
     },
     "85": {
       "draws": 0,
