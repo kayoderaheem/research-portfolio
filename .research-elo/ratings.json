@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The structural features may not add biologically meaningful treatment-response information beyond clinical and exome baselines.",
-      "next_test": "Run the locked low-dimensional structural-feature classifier with nested patient-level validation in matched FFPE samples.",
-      "opponent": 82,
-      "outcome": "win",
-      "reason": "Genome-derived structural features offer broader precision-medicine value, a clearer incremental-data question, and a cheaper 12-week patient-level test than the rare-disease multimodal validation project.",
-      "target": 109,
-      "timestamp": "2026-11-10T07:26:55.189300+00:00"
-    },
-    {
-      "main_risk": "FFPE genome features may fail to improve calibrated treatment decisions after specimen quality and treatment selection are controlled.",
-      "next_test": "Evaluate incremental response prediction from a preregistered structural-feature set against exome, panel, and clinical baselines.",
-      "opponent": 115,
-      "outcome": "win",
-      "reason": "The FFPE genome project has broader applicability and a more accessible validation path; the PDAC project requires scarce treated specimens, reproducible spatial assays, functional cultures, and a high-risk context-specific MYC interaction.",
-      "target": 109,
-      "timestamp": "2026-11-10T07:26:55.189325+00:00"
-    },
-    {
-      "main_risk": "Apparent genome-derived signal may reflect annotation or clinical interpretation rather than causal or predictive biology.",
-      "next_test": "Test the locked structural-feature classifier in matched FFPE patients using patient-level nested validation and treatment-quality covariate adjustment.",
-      "opponent": 113,
-      "outcome": "loss",
-      "reason": "Genome-derived resistance markers provide a broader, more tractable investment with an earlier decision point, whereas lineage-transition reproducibility requires difficult matched residual-disease and progression sampling and several high-risk biological assumptions.",
-      "target": 109,
-      "timestamp": "2026-11-10T07:26:55.189334+00:00"
-    },
-    {
-      "main_risk": "Genome sequencing may not yield reproducible clinically usable structural calls from variable FFPE specimens.",
-      "next_test": "Measure duplicate-library concordance and orthogonally confirm a prespecified structural-feature subset across FFPE quality strata.",
-      "opponent": 62,
-      "outcome": "win",
-      "reason": "The FFPE genome question has wider cancer and treatment applicability and a more feasible clinical-data route; the tumor-lung interface project is narrow and depends on rare specimens, ex vivo preservation, spatial induction, and fibroblast causality.",
-      "target": 109,
-      "timestamp": "2026-11-10T07:26:55.189340+00:00"
-    },
-    {
-      "main_risk": "The added structural information may not outperform established clinical, panel, or exome biomarkers in held-out patients.",
-      "next_test": "Compare the locked structural-feature model with clinical, panel, exome, and guideline-biomarker baselines in patient-level nested validation.",
-      "opponent": 64,
-      "outcome": "win",
-      "reason": "Genome-derived resistance markers offer broader potential use and a simpler early validation path; the STING project depends on scarce paired serial biopsies, reproducible spatial trajectories, and a highly treatment-specific osteosarcoma mechanism.",
-      "target": 109,
-      "timestamp": "2026-11-10T07:26:55.189346+00:00"
-    },
-    {
       "main_risk": "The required multisite cohort may not exist with sufficiently complete, standardized imaging, EBV, treatment, and outcome data.",
       "next_test": "Run a site-held-out comparison of the clinical baseline against each added modality using one prespecified radiotherapy decision.",
       "opponent": 124,
@@ -2699,6 +2654,51 @@
       "reason": "The kinetic-identifiability question targets a general mechanistic problem, is grounded in a specific observation, and proposes a time-resolved test that can falsify the core claim. The atopic-dermatitis project is clinically relevant but depends on external cohort compatibility and incremental prediction beyond clinical and composition baselines.",
       "target": 158,
       "timestamp": "2026-12-04T14:59:00.427032+00:00"
+    },
+    {
+      "main_risk": "Spatial context adds no reproducible response information beyond hypoxia, proliferation, and composition.",
+      "next_test": "In a small donor-level HCC pilot, compare matched IKE and vehicle responses with and without CYC1 perturbation, measuring baseline viability and orthogonal ferroptosis readouts before testing whether context adds beyond CYC1 and composition.",
+      "opponent": 160,
+      "outcome": "loss",
+      "reason": "The HCC question has a more direct experimental anchor in the reported CYC1 knockdown and IKE sensitivity, and its matched vehicle, perturbation, and ferroptosis readouts can distinguish biological response from baseline viability. The BBB proposal depends on several difficult spatial and orthotopic measurements before its central treatment-by-state effect is established.",
+      "target": 159,
+      "timestamp": "2026-12-04T22:33:52.537939+00:00"
+    },
+    {
+      "main_risk": "Available data may not identify localization effects under genuinely unseen perturbation and cellular-context shifts.",
+      "next_test": "Use existing paired abundance-localization data for replicate-level held-out perturbation/context tests against source-resampling, transport, and count-only baselines; advance to a prospective panel only if localization gains persist.",
+      "opponent": 87,
+      "outcome": "loss",
+      "reason": "The spatial virtual-cell problem has broader potential use and a clear falsifiable core: whether within-cell localization changes can be predicted separately from abundance and composition. It specifies leakage-resistant holdouts and strong baselines, while the BBB project carries substantial experimental risk in perfusion, drug imaging, and cross-model reproducibility.",
+      "target": 159,
+      "timestamp": "2026-12-04T22:33:52.537969+00:00"
+    },
+    {
+      "main_risk": "Cytosolic arrival may not reliably imply target engagement or a specific downstream response across cargo and cell contexts.",
+      "next_test": "Blind a small CPP-cargo panel and first compare the access assay with orthogonal cytosolic-delivery and membrane-integrity measures; include target engagement for pairs with confirmed access.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a focused observability bottleneck with potential relevance across delivery systems, and it can be tested directly before building a broad prediction framework. The sonodynamic BBB idea requires a more demanding chain of spatial measurement, confounder control, and independent-model validation.",
+      "target": 159,
+      "timestamp": "2026-12-04T22:33:52.537977+00:00"
+    },
+    {
+      "main_risk": "Dynamic dose-duration effects may be specific to the tested resistance lineage and fail to transfer across independent models.",
+      "next_test": "Run a small replicated dose-duration pilot in independent naive and resistant melanoma models, hold out one schedule, and compare the dynamic model with an additive mixed-effects baseline on both transcriptional and viability outcomes.",
+      "opponent": 149,
+      "outcome": "loss",
+      "reason": "The melanoma question offers a tractable, prospective test of acute versus chronic response dynamics against explicit additive and trajectory baselines, with informative outcomes even if extrapolation fails. The BBB proposal's central effect requires complex spatial assays and multiple high-risk assumptions in orthotopic models.",
+      "target": 159,
+      "timestamp": "2026-12-04T22:33:52.537983+00:00"
+    },
+    {
+      "main_risk": "The reference diagnosis may incorporate hormonal or reproductive predictors, creating label leakage that makes incremental value appear stronger than it is.",
+      "next_test": "Audit outcome provenance with independent clinical reviewers, then test patient-level nested models against a clinical-only baseline in a multicenter cohort, using prespecified thresholds and external validation where available.",
+      "opponent": 73,
+      "outcome": "loss",
+      "reason": "PCOS triage has a more direct potential patient benefit and a cheaper early decision test: whether added measurements improve calibrated referral decisions beyond routine clinical variables. The glioblastoma proposal is biologically interesting but remains a demanding preclinical study without evidence of clinical utility.",
+      "target": 159,
+      "timestamp": "2026-12-04T22:33:52.537989+00:00"
     }
   ],
   "k_factor": 24,
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 16,
+      "games": 17,
       "losses": 8,
-      "rating": 1499.43,
-      "wins": 8
+      "rating": 1510.64,
+      "wins": 9
     },
     "141": {
       "draws": 1,
@@ -3083,10 +3083,10 @@
     },
     "149": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 7,
-      "rating": 1499.0,
-      "wins": 7
+      "rating": 1509.84,
+      "wins": 8
     },
     "15": {
       "draws": 1,
@@ -3157,6 +3157,20 @@
       "losses": 4,
       "rating": 1531.79,
       "wins": 7
+    },
+    "159": {
+      "draws": 0,
+      "games": 5,
+      "losses": 5,
+      "rating": 1443.96,
+      "wins": 0
+    },
+    "160": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.0,
+      "wins": 1
     },
     "17": {
       "draws": 0,
@@ -3587,10 +3601,10 @@
     },
     "73": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 10,
-      "rating": 1501.02,
-      "wins": 10
+      "rating": 1511.42,
+      "wins": 11
     },
     "74": {
       "draws": 0,
@@ -3692,10 +3706,10 @@
     },
     "87": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 11,
-      "rating": 1499.85,
-      "wins": 11
+      "rating": 1511.44,
+      "wins": 12
     },
     "88": {
       "draws": 0,
