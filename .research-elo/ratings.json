@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Patient-level spatial relationships may not be transportable beyond cohort, site, or sampling geometry.",
-      "next_test": "Estimate feature reproducibility across patients and compare locked architecture features with composition and clinical baselines before outcome modeling.",
-      "opponent": 66,
-      "outcome": "loss",
-      "reason": "Architecture-aware prediction has a clearer technology anchor, a cheap early stability test, and reusable value even if spatial features fail to improve response prediction. The gastric transition project depends more heavily on scarce paired treatment samples and reproducible transition definitions.",
-      "target": 117,
-      "timestamp": "2026-11-09T22:28:13.575017+00:00"
-    },
-    {
-      "main_risk": "Apparent treatment-induced transitions may reflect differential survival, proliferation, batch effects, or mapping artifacts rather than adaptation.",
-      "next_test": "Apply a preregistered transition panel to paired patient tumors and test patient-level replication after cell-cycle, viability, and batch controls.",
-      "opponent": 105,
-      "outcome": "win",
-      "reason": "The gastric project has a more flexible anchor and stronger early branching: transitions can yield biological insight even if they are therapy- or subtype-specific. The myeloma project requires simultaneous patient-derived model maintenance, niche fidelity, cross-laboratory reproducibility, and clinical prediction.",
-      "target": 117,
-      "timestamp": "2026-11-09T22:28:13.575038+00:00"
-    },
-    {
-      "main_risk": "The gastric transition signal may not replicate across patients or may add no value beyond pretreatment composition and clinical covariates.",
-      "next_test": "Test locked transition scores in paired gastric tumors for replication and incremental residual-disease prediction against strong patient-level baselines.",
-      "opponent": 9,
-      "outcome": "win",
-      "reason": "The gastric problem offers broader discovery impact and a more transferable question than the forced IL-17/retinoid treatment pairing. The hidradenitis project has meaningful clinical relevance but must establish that tunnel states are reproducible, predictive beyond burden and inflammation, and biologically actionable.",
-      "target": 117,
-      "timestamp": "2026-11-09T22:28:13.575048+00:00"
-    },
-    {
-      "main_risk": "Mutation-specific engagement may not explain response once lineage, co-mutations, uptake, and exposure are controlled.",
-      "next_test": "Measure engagement, pathway suppression, and viability in a focused held-out mutation/model panel before undertaking resistance evolution.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "The gastric project has a shorter, more decisive validation path and clearer useful branches. Mutation-specific target engagement requires coordinated biochemical, cellular, contextual, and resistance-evolution evidence, with several long-readout assumptions and weaker evidence readiness.",
-      "target": 117,
-      "timestamp": "2026-11-09T22:28:13.575055+00:00"
-    },
-    {
-      "main_risk": "Matrix GTP availability may be unidentifiable from correlated ATP, membrane-potential, stress, and translation measurements.",
-      "next_test": "Run independent time courses with ATP-synthase inhibition, GTP and exchange rescue, orthogonal metabolite assays, and prospective prediction of held-out rescue effects.",
-      "opponent": 93,
-      "outcome": "loss",
-      "reason": "The virtual-cell problem has a tightly defined causal anchor, an inexpensive early rescue experiment, and informative outcomes even if the proposed GTP route fails. The gastric project is more clinically grounded but depends on difficult paired cohorts, patient-level replication, and residual-disease endpoints.",
-      "target": 117,
-      "timestamp": "2026-11-09T22:28:13.575061+00:00"
-    },
-    {
       "main_risk": "The structural features may not add biologically meaningful treatment-response information beyond clinical and exome baselines.",
       "next_test": "Run the locked low-dimensional structural-feature classifier with nested patient-level validation in matched FFPE samples.",
       "opponent": 82,
@@ -2699,6 +2654,51 @@
       "reason": "The ADC proposal is tied to described cohorts and can produce an early decision through retrospective composition-adjusted analysis. Reliability-gated perturbation extrapolation has broad technology potential, but needs a prospective factorial screen, genuinely withheld constituents, independent runs, and orthogonal endpoints; those assumptions create a longer, higher-risk readout.",
       "target": 157,
       "timestamp": "2026-12-04T04:29:21.336740+00:00"
+    },
+    {
+      "main_risk": "No compatible independent patient cohort may be available to validate the response signal.",
+      "next_test": "Audit patient-level outcome links, sample size, and independent-cohort availability before any model development.",
+      "opponent": 39,
+      "outcome": "win",
+      "reason": "The atopic-dermatitis question is anchored to a described baseline tissue dataset and tests a clear clinical comparison against clinical and composition-only baselines. The composition-counterfactual project has broader technology potential, but depends on several demanding assumptions about state definitions, unseen perturbations, and cross-context prediction.",
+      "target": 158,
+      "timestamp": "2026-12-04T14:59:00.426985+00:00"
+    },
+    {
+      "main_risk": "The DCM cohort may lack sufficient independent-site events for reliable calibration and net-benefit assessment.",
+      "next_test": "Check available DCM cohort counts, event rates, modality completeness, and held-out-site feasibility before modeling.",
+      "opponent": 132,
+      "outcome": "win",
+      "reason": "The atopic-dermatitis proposal has a described baseline dataset and a relatively early feasibility audit. The DCM question has greater potential decision impact, but depends on access to multi-site cohorts with enough adjudicated arrhythmic outcomes and comparable CMR and genetic data; that access is not established in the proposal.",
+      "target": 158,
+      "timestamp": "2026-12-04T14:59:00.427008+00:00"
+    },
+    {
+      "main_risk": "The atopic tissue signal may not add reproducible information beyond severity and cell composition in an independent cohort.",
+      "next_test": "Audit the atopic cohort metadata and confirm compatible independent validation data before feature selection.",
+      "opponent": 131,
+      "outcome": "win",
+      "reason": "The atopic-dermatitis question starts from a described tissue dataset and has a prespecified test of incremental value. The tarsal-tunnel proposal has a useful clinical aim, but its reference standard is difficult to define without circularity, and the proposed pathway still needs external validation and evidence of management relevance.",
+      "target": 158,
+      "timestamp": "2026-12-04T14:59:00.427018+00:00"
+    },
+    {
+      "main_risk": "Observed intervention differences may reflect donor variation or off-target effects rather than a direct ARG2 mechanism.",
+      "next_test": "Run a small matched-donor oxygen-by-intervention pilot with ARG2 activity and orthogonal functional readouts.",
+      "opponent": 145,
+      "outcome": "loss",
+      "reason": "The ARG2 question offers a controlled factorial experiment with a six-week readout and informative outcomes even if the favored mechanism fails. The atopic-dermatitis project has clinical potential, but external-cohort access and a reproducible incremental biomarker signal remain uncertain.",
+      "target": 158,
+      "timestamp": "2026-12-04T14:59:00.427025+00:00"
+    },
+    {
+      "main_risk": "The measured time-resolved modalities may not identify distinct kinetic states reliably across biological replicates.",
+      "next_test": "Pilot a dense time course for one initiation and one pause-turnover perturbation, and assess replicate-aware parameter recovery before expanding.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "The kinetic-identifiability question targets a general mechanistic problem, is grounded in a specific observation, and proposes a time-resolved test that can falsify the core claim. The atopic-dermatitis project is clinically relevant but depends on external cohort compatibility and incremental prediction beyond clinical and composition baselines.",
+      "target": 158,
+      "timestamp": "2026-12-04T14:59:00.427032+00:00"
     }
   ],
   "k_factor": 24,
@@ -2957,16 +2957,16 @@
     },
     "131": {
       "draws": 0,
-      "games": 9,
-      "losses": 3,
-      "rating": 1531.83,
+      "games": 10,
+      "losses": 4,
+      "rating": 1520.3,
       "wins": 6
     },
     "132": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1530.87,
+      "games": 14,
+      "losses": 6,
+      "rating": 1518.96,
       "wins": 8
     },
     "133": {
@@ -3055,10 +3055,10 @@
     },
     "145": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 5,
-      "rating": 1532.17,
-      "wins": 8
+      "rating": 1545.03,
+      "wins": 9
     },
     "146": {
       "draws": 0,
@@ -3153,10 +3153,10 @@
     },
     "158": {
       "draws": 0,
-      "games": 6,
-      "losses": 2,
-      "rating": 1521.29,
-      "wins": 4
+      "games": 11,
+      "losses": 4,
+      "rating": 1531.79,
+      "wins": 7
     },
     "17": {
       "draws": 0,
@@ -3321,9 +3321,9 @@
     },
     "39": {
       "draws": 0,
-      "games": 31,
-      "losses": 14,
-      "rating": 1530.72,
+      "games": 32,
+      "losses": 15,
+      "rating": 1518.39,
       "wins": 17
     },
     "4": {
@@ -3727,10 +3727,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 29,
+      "games": 30,
       "losses": 13,
-      "rating": 1532.36,
-      "wins": 15
+      "rating": 1544.77,
+      "wins": 16
     },
     "92": {
       "draws": 0,
