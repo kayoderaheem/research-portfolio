@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The required multisite cohort may not exist with sufficiently complete, standardized imaging, EBV, treatment, and outcome data.",
-      "next_test": "Run a site-held-out comparison of the clinical baseline against each added modality using one prespecified radiotherapy decision.",
-      "opponent": 124,
-      "outcome": "win",
-      "reason": "Radiotherapy decision value has a clearer anchor, simpler modality-ablation design, and more tractable early validation than the high-dimensional host-pathogen-drug model.",
-      "target": 123,
-      "timestamp": "2026-11-10T23:28:30.961295+00:00"
-    },
-    {
-      "main_risk": "Radiomics or EBV measurements may fail to add transportable net benefit beyond clinical and stage variables.",
-      "next_test": "Perform nested, patient- and site-separated modality ablations with calibration and decision curves for one radiotherapy decision.",
-      "opponent": 125,
-      "outcome": "win",
-      "reason": "The radiotherapy project offers broader clinical relevance and a more immediately testable decision framework; osteoarthritis additionally depends on reproducible mechanics, relevant tissue sampling, adherence, and intervention response heterogeneity.",
-      "target": 123,
-      "timestamp": "2026-11-10T23:28:30.961315+00:00"
-    },
-    {
-      "main_risk": "Spatial fibroblast niches may not predict treatment response beyond baseline severity and cell-state abundance, or may be specific to the murine bleomycin model.",
-      "next_test": "Use animal-level held-out validation in the supplied data and replicate the top pretreatment spatial score with blinded histology and collagen imaging.",
-      "opponent": 65,
-      "outcome": "loss",
-      "reason": "The spatial-fibrosis project has an actual supplied dataset, a cheap reanalysis followed by focused replication, and a potentially informative mechanistic result even if bazedoxifene response is not predicted; the radiotherapy project requires substantial multisite data access.",
-      "target": 123,
-      "timestamp": "2026-11-10T23:28:30.961324+00:00"
-    },
-    {
-      "main_risk": "Genome-derived structural signals may reflect specimen quality, treatment selection, or reporting opportunity rather than reproducible treatment-response biology.",
-      "next_test": "Freeze a small structural-feature set and test it in patient-level nested validation against exome, panel, clinical, and guideline-biomarker baselines.",
-      "opponent": 109,
-      "outcome": "loss",
-      "reason": "Matched FFPE genome and exome data and prior tumor-board observations provide a concrete competitive advantage, while a compact structural-feature test can directly assess incremental treatment relevance; the radiotherapy proposal has greater data and implementation dependence.",
-      "target": 123,
-      "timestamp": "2026-11-10T23:28:30.961331+00:00"
-    },
-    {
-      "main_risk": "Organoid functional responses may be reproducible ex vivo but fail to predict patient benefit within the treatment-decision window.",
-      "next_test": "Prospectively record every eligible case and test whether a locked organoid score is available before decisions and adds calibrated value beyond molecular recommendations.",
-      "opponent": 1,
-      "outcome": "win",
-      "reason": "Radiotherapy modality ablation has a more direct decision-value endpoint and fewer sequential operational dependencies; organoid testing must achieve timely culture success, predictive validity, and clinical-actionable turnaround while lacking microenvironmental components.",
-      "target": 123,
-      "timestamp": "2026-11-10T23:28:30.961337+00:00"
-    },
-    {
       "main_risk": "Molecular signals may fail to transport across populations and sites beyond clinical risk factors.",
       "next_test": "Run a patient- and site-held-out benchmark against clinical and early liver-test baselines, including calibration and decision curves.",
       "opponent": 124,
@@ -2699,6 +2654,51 @@
       "reason": "PCOS triage has a more direct potential patient benefit and a cheaper early decision test: whether added measurements improve calibrated referral decisions beyond routine clinical variables. The glioblastoma proposal is biologically interesting but remains a demanding preclinical study without evidence of clinical utility.",
       "target": 159,
       "timestamp": "2026-12-04T22:33:52.537989+00:00"
+    },
+    {
+      "main_risk": "Spatial context may add no reproducible response information beyond hypoxia, proliferation, composition, and baseline viability.",
+      "next_test": "In a small donor-held-out HCC set, compare matched IKE and vehicle regional responses against frozen CYC1/state/composition baselines; continue only if spatial context adds consistent value.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "The HCC question has a concrete biological anchor and a direct perturbation test. B’s broader technology goal depends on successful extrapolation across both unseen perturbations and unseen cellular contexts, a stacked risk.",
+      "target": 160,
+      "timestamp": "2026-12-05T07:58:12.227903+00:00"
+    },
+    {
+      "main_risk": "The diagnostic endpoint may depend on candidate predictors, making apparent incremental value circular.",
+      "next_test": "Audit label provenance and referral thresholds, then run a locked patient-level nested comparison of clinical-only versus added-modality models, including calibration and net benefit.",
+      "opponent": 73,
+      "outcome": "loss",
+      "reason": "PCOS triage has a credible patient-facing decision and can be tested against clinical-only baselines using existing retrospective data before committing to a prospective program. The HCC project requires more specialized spatial and functional measurements for a narrower preclinical conclusion.",
+      "target": 160,
+      "timestamp": "2026-12-05T07:58:12.227923+00:00"
+    },
+    {
+      "main_risk": "Measured cytosolic arrival may not predict target engagement or response independently of trafficking and membrane damage.",
+      "next_test": "Blind a small CPP–cargo panel and compare CHAMP with orthogonal cytosolic-delivery, membrane-integrity, target-engagement, and response assays before fitting a predictive model.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a concrete, measurable bottleneck with potential use across interventions and cell contexts; the proposal also separates delivery from membrane damage and allows a useful negative result. The HCC project is more disease-specific and requires several linked spatial and functional readouts.",
+      "target": 160,
+      "timestamp": "2026-12-05T07:58:12.227929+00:00"
+    },
+    {
+      "main_risk": "Dose and exposure-history effects may be specific to the tested cell-line or resistance history rather than transferable.",
+      "next_test": "First verify repeatability of acute and chronic assays, then hold out one dose-duration schedule and compare a simple additive time-dose model with the dynamic model.",
+      "opponent": 149,
+      "outcome": "loss",
+      "reason": "The melanoma proposal specifies a bounded dose-duration and resistance-context experiment with explicit simple baselines and phenotypic endpoints. The HCC proposal requires additional spatial profiling and donor-level replication to establish incremental context value.",
+      "target": 160,
+      "timestamp": "2026-12-05T07:58:12.227933+00:00"
+    },
+    {
+      "main_risk": "Spatial context may not explain response beyond CYC1, hypoxia, proliferation, composition, and baseline viability.",
+      "next_test": "Measure matched baseline and IKE/vehicle regional responses in a few independent HCC models and test whether a frozen context-aware predictor beats the strongest state/composition baseline.",
+      "opponent": 39,
+      "outcome": "win",
+      "reason": "The HCC question is tied to a specific, perturbable biological hypothesis and can distinguish context effects from cell-intrinsic state and composition. The composition-model proposal has broader potential, but its unseen-perturbation and unseen-context claims are less anchored to a particular biological effect.",
+      "target": 160,
+      "timestamp": "2026-12-05T07:58:12.227938+00:00"
     }
   ],
   "k_factor": 24,
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 8,
-      "rating": 1510.64,
-      "wins": 9
+      "rating": 1522.67,
+      "wins": 10
     },
     "141": {
       "draws": 1,
@@ -3083,10 +3083,10 @@
     },
     "149": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 7,
-      "rating": 1509.84,
-      "wins": 8
+      "rating": 1521.48,
+      "wins": 9
     },
     "15": {
       "draws": 1,
@@ -3167,10 +3167,10 @@
     },
     "160": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.0,
-      "wins": 1
+      "games": 6,
+      "losses": 3,
+      "rating": 1500.93,
+      "wins": 3
     },
     "17": {
       "draws": 0,
@@ -3335,9 +3335,9 @@
     },
     "39": {
       "draws": 0,
-      "games": 32,
-      "losses": 15,
-      "rating": 1518.39,
+      "games": 33,
+      "losses": 16,
+      "rating": 1505.34,
       "wins": 17
     },
     "4": {
@@ -3601,10 +3601,10 @@
     },
     "73": {
       "draws": 0,
-      "games": 21,
+      "games": 22,
       "losses": 10,
-      "rating": 1511.42,
-      "wins": 11
+      "rating": 1523.85,
+      "wins": 12
     },
     "74": {
       "draws": 0,
@@ -3706,9 +3706,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 23,
-      "losses": 11,
-      "rating": 1511.44,
+      "games": 24,
+      "losses": 12,
+      "rating": 1499.46,
       "wins": 12
     },
     "88": {
