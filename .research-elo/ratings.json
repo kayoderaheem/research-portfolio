@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The occlusion reference standard may be too dependent on angiography, treatment decisions, or adjudication practices to provide an independent transferable label.",
-      "next_test": "Run the blinded 10-week, patient-level comparison of clinician baseline, AI-ECG augmentation, and combined models across sites and artifact-prone subgroups.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "AI-ECG has a tighter clinical decision anchor, a cheaper retrospective test, explicit workflow utility, and clearer near-term transportability assessment than a three-compartment urine program requiring difficult assay harmonization and longitudinal endpoint validation.",
-      "target": 126,
-      "timestamp": "2026-11-12T00:48:44.764138+00:00"
-    },
-    {
-      "main_risk": "AI-ECG may provide no incremental decision value beyond clinician interpretation and routine clinical data once site and artifact effects are controlled.",
-      "next_test": "Perform the prespecified retrospective head-to-head decision-value analysis against clinician ECG interpretation plus clinical variables, including held-out site calibration.",
-      "opponent": 128,
-      "outcome": "win",
-      "reason": "AI-ECG addresses an immediate high-stakes triage decision with measurable activation and missed-occlusion utilities, whereas metabolomic autism triage must overcome strong behavioral baselines, developmental and environmental confounding, and substantial cross-site calibration risk.",
-      "target": 126,
-      "timestamp": "2026-11-12T00:48:44.764154+00:00"
-    },
-    {
-      "main_risk": "A locked AI-ECG pipeline may fail to transport across acquisition systems and site-specific prevalence or labeling practices.",
-      "next_test": "Evaluate locked AI-ECG augmentation against clinician baseline in an independent site, focusing on calibration, false activation, missed occlusion, and workflow-relevant thresholds.",
-      "opponent": 1,
-      "outcome": "win",
-      "reason": "AI-ECG can reach a meaningful early decision using retrospective data and has a clearly defined clinical comparator, while organoid testing depends on rapid culture success, clinically relevant ex vivo pharmacology, treatment-decision timing, and sufficient outcome-linked patients.",
-      "target": 126,
-      "timestamp": "2026-11-12T00:48:44.764161+00:00"
-    },
-    {
-      "main_risk": "Spatial architecture may be a genuine predictive determinant, but the available tissue and response cohorts may be too limited or heterogeneous for a credible incremental-value estimate within six months.",
-      "next_test": "Run nested patient-level composition-only versus spatially augmented models on a pre-held-out bispecific-antibody cohort, with calibration and region-reliability checks.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "AI-ECG offers a more immediate and replaceable-data-light test of a concrete clinical decision. Stromal architecture has important biological potential but requires scarce treatment-linked tissue, reliable spatial measurements, patient-level validation, and proof that architecture adds beyond composition and target expression.",
-      "target": 126,
-      "timestamp": "2026-11-12T00:48:44.764165+00:00"
-    },
-    {
-      "main_risk": "The ECG label and transport assumptions may fail, especially if occlusion adjudication or acquisition artifacts create apparent rather than transferable signal.",
-      "next_test": "Complete the blinded multi-site AI-ECG decision-value test before investing in prospective workflow evaluation.",
-      "opponent": 105,
-      "outcome": "win",
-      "reason": "AI-ECG is the stronger six-month investment because it has a direct clinical decision, established baselines, a low-cost early retrospective branch, and explicit cross-site validation. Bone-mimetic myeloma testing requires reproducible patient-model establishment, cross-laboratory control of platform variance, and evidence that ex vivo niche effects predict outcomes.",
-      "target": 126,
-      "timestamp": "2026-11-12T00:48:44.764169+00:00"
-    },
-    {
       "main_risk": "No urine compartment may add calibrated decision value after specimen-quality, medication, and site effects are controlled.",
       "next_test": "Run frozen patient-level models for each compartment against albuminuria, eGFR, and clinical covariates in a held-out pilot site.",
       "opponent": 127,
@@ -2699,6 +2654,51 @@
       "reason": "The HCC proposal has a more bounded early mechanistic test and an explicit donor-level comparison against state and composition baselines. The organoid proposal has clearer potential patient value, but depends on sufficient regimen-matched samples, assay transport, and an underrepresented external population; its initial repeatability test cannot establish clinical value within six months.",
       "target": 160,
       "timestamp": "2026-12-06T00:12:33.460098+00:00"
+    },
+    {
+      "main_risk": "Whether spatial features add reproducible information beyond tumor composition and clinical covariates in available patient cohorts.",
+      "next_test": "Audit existing pretreatment tissue, response, and covariate data; then test a prespecified spatial feature against the composition-plus-clinical baseline with patient-level held-out validation.",
+      "opponent": 121,
+      "outcome": "loss",
+      "reason": "The pretreatment spatial-response question has greater potential clinical value and a credible route to an early retrospective test using the cited longitudinal resource. Its patient-level comparison against composition and clinical baselines can distinguish biological context from a merely richer predictor.",
+      "target": 156,
+      "timestamp": "2026-12-06T07:44:51.175227+00:00"
+    },
+    {
+      "main_risk": "Whether the spatial interface contributes signal beyond tumor-intrinsic expression and immune-cell abundance.",
+      "next_test": "In a small cohort with response data, measure the interface on replicate sections and compare it with expression, CD8, and randomized-label baselines using patient-level splits.",
+      "opponent": 61,
+      "outcome": "loss",
+      "reason": "The TNBC question tests whether a mechanistically motivated immune-competence interface adds patient-level value beyond expression and CD8 abundance, with orthogonal imaging and explicit spatial controls. That could clarify whether the biology is spatially actionable, not just improve an assay workflow.",
+      "target": 156,
+      "timestamp": "2026-12-06T07:44:51.175251+00:00"
+    },
+    {
+      "main_risk": "Whether the difficult-airway endpoint can be adjudicated consistently and independently of clinician actions influenced by the assessment.",
+      "next_test": "Blindly adjudicate a pilot set of procedure records and repeat ultrasound scans across operators before modeling; proceed only if endpoint agreement and scan reproducibility are adequate.",
+      "opponent": 78,
+      "outcome": "loss",
+      "reason": "Airway risk stratification has direct clinical stakes and broad potential use; the proposed clinical-plus-ultrasound comparison can test decision value without assuming that every added modality helps. The specimen-handling project has a more indirect path from assay reliability to patient benefit.",
+      "target": 156,
+      "timestamp": "2026-12-06T07:44:51.175261+00:00"
+    },
+    {
+      "main_risk": "Whether delayed handling changes drug rankings reproducibly rather than causing nonspecific tissue damage or culture failure.",
+      "next_test": "Split matched specimens across immediate and delayed conditions, measure tissue integrity and stress markers, and compare within-patient drug-ranking concordance before expanding the workflow.",
+      "opponent": 145,
+      "outcome": "loss",
+      "reason": "The handling question is a more contained, direct test of whether a controllable pre-analytic condition changes functional drug rankings. The ARG2 proposal requires separating multiple interventions and donor effects while also validating a model’s counterfactual predictions, creating more long-readout assumptions for six months.",
+      "target": 156,
+      "timestamp": "2026-12-06T07:44:51.175268+00:00"
+    },
+    {
+      "main_risk": "Whether nascent RNA and polymerase-occupancy measurements identify transferable kinetic states rather than perturbation- or timing-specific signatures.",
+      "next_test": "Run a replicate-aware early time course for one initiation and one pause-turnover perturbation, freeze one perturbation for testing, and compare kinetic parameter recovery and predictions with simple baselines and an orthogonal pause-duration assay.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "Kinetic identifiability addresses a general causal-inference problem in transcription, and the proposed acute time course can test it against simpler models and held-out perturbations. Even a negative model result could establish what the measurements can or cannot identify; the handling project has narrower scientific reach.",
+      "target": 156,
+      "timestamp": "2026-12-06T07:44:51.175275+00:00"
     }
   ],
   "k_factor": 24,
@@ -2880,10 +2880,10 @@
     },
     "121": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 5,
-      "rating": 1547.86,
-      "wins": 9
+      "rating": 1559.85,
+      "wins": 10
     },
     "122": {
       "draws": 0,
@@ -3055,10 +3055,10 @@
     },
     "145": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 5,
-      "rating": 1545.03,
-      "wins": 9
+      "rating": 1555.92,
+      "wins": 10
     },
     "146": {
       "draws": 0,
@@ -3139,9 +3139,9 @@
     },
     "156": {
       "draws": 0,
-      "games": 6,
-      "losses": 1,
-      "rating": 1547.68,
+      "games": 11,
+      "losses": 6,
+      "rating": 1491.37,
       "wins": 5
     },
     "157": {
@@ -3510,10 +3510,10 @@
     },
     "61": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 9,
-      "rating": 1546.13,
-      "wins": 13
+      "rating": 1557.77,
+      "wins": 14
     },
     "62": {
       "draws": 0,
@@ -3636,10 +3636,10 @@
     },
     "78": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 9,
-      "rating": 1545.39,
-      "wins": 13
+      "rating": 1556.65,
+      "wins": 14
     },
     "79": {
       "draws": 0,
@@ -3741,10 +3741,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 30,
+      "games": 31,
       "losses": 13,
-      "rating": 1544.77,
-      "wins": 16
+      "rating": 1555.3,
+      "wins": 17
     },
     "92": {
       "draws": 0,
