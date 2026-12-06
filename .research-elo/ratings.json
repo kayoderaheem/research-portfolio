@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "No urine compartment may add calibrated decision value after specimen-quality, medication, and site effects are controlled.",
-      "next_test": "Run frozen patient-level models for each compartment against albuminuria, eGFR, and clinical covariates in a held-out pilot site.",
-      "opponent": 127,
-      "outcome": "loss",
-      "reason": "Diabetic kidney disease has a clearer established clinical baseline, progression endpoint, and actionable staging use; the urine modalities can be tested incrementally rather than assuming a multimodal panel is necessary.",
-      "target": 128,
-      "timestamp": "2026-11-12T11:26:13.872435+00:00"
-    },
-    {
-      "main_risk": "Metabolite associations may disappear after adjustment for developmental, dietary, medication, comorbidity, and collection effects.",
-      "next_test": "Compare a prespecified blood–urine panel with developmental and behavioral baselines using locked preprocessing and patient-level validation at a second site.",
-      "opponent": 1,
-      "outcome": "win",
-      "reason": "The organoid project has greater potential impact but depends on rapid culture success, clinically meaningful ex vivo response, and prospective treatment decisions, creating a long high-risk validation chain. The metabolite project has a more bounded triage question and a nearer-term external calibration test.",
-      "target": 128,
-      "timestamp": "2026-11-12T11:26:13.872457+00:00"
-    },
-    {
-      "main_risk": "Spatial features may merely proxy target density, tumor burden, immune composition, or tissue quality rather than provide independent predictive value.",
-      "next_test": "Test a locked obstruction-and-adjacency score against target-expression, composition, and clinical baselines in an independent patient cohort.",
-      "opponent": 57,
-      "outcome": "loss",
-      "reason": "Stromal architecture has a tighter mechanistic anchor, a direct patient-level predictive question, and useful negative controls that can distinguish spatial biology from composition or specimen quality. The autism panel faces broader confounding and weaker biological specificity.",
-      "target": 128,
-      "timestamp": "2026-11-12T11:26:13.872464+00:00"
-    },
-    {
-      "main_risk": "Fibrosis reference standards and cross-site measurement processes may be too inconsistent to support reliable external calibration.",
-      "next_test": "Use nested patient-level splits and a held-out site to compare sequential addition of imaging, genetic, lifestyle, and social modalities against the clinical-laboratory baseline.",
-      "opponent": 76,
-      "outcome": "loss",
-      "reason": "Pediatric MASLD offers a clearer fibrosis-risk endpoint and established clinical-laboratory baseline, allowing modality ablation and transportability testing to identify a parsimonious acquisition strategy. The autism proposal has substantial uncertainty that metabolic signal is autism-specific or clinically additive.",
-      "target": 128,
-      "timestamp": "2026-11-12T11:26:13.872468+00:00"
-    },
-    {
-      "main_risk": "Fixation may erase perturbation-specific regulatory effects, leaving only generic cell-state or composition signals that cannot support the claimed transfer.",
-      "next_test": "Profile donor-matched fresh, frozen, and fixed aliquots under an unseen perturbation with an orthogonal targeted readout, then compare the measurement-aware model with simple batch-correction and persistence baselines.",
-      "opponent": 92,
-      "outcome": "loss",
-      "reason": "Assay-transportable perturbation prediction addresses a general technology bottleneck with a fixed identifiability question, explicit leave-donor and leave-perturbation tests, and informative failure branches. The autism proposal has greater immediate clinical framing but a higher risk of non-specific confounding and weak incremental value.",
-      "target": 128,
-      "timestamp": "2026-11-12T11:26:13.872474+00:00"
-    },
-    {
       "main_risk": "Urine molecular measurements may lose reproducible renal information after accounting for concentration, storage, site, and specimen-quality effects.",
       "next_test": "Run blinded technical replicates, dilution and storage perturbations, and cross-site concordance testing before outcome modeling.",
       "opponent": 105,
@@ -2699,6 +2654,51 @@
       "reason": "Kinetic identifiability addresses a general causal-inference problem in transcription, and the proposed acute time course can test it against simpler models and held-out perturbations. Even a negative model result could establish what the measurements can or cannot identify; the handling project has narrower scientific reach.",
       "target": 156,
       "timestamp": "2026-12-06T07:44:51.175275+00:00"
+    },
+    {
+      "main_risk": "AURKA or condensate measurements may not predict incremental benefit from dual inhibition once drug exposure and nonspecific toxicity are controlled.",
+      "next_test": "In a small independent-model panel, measure early AURKA activity and condensate changes alongside matched single-agent and dual-treatment responses, with a genetic AURKA perturbation control.",
+      "opponent": 152,
+      "outcome": "loss",
+      "reason": "The AURKA–condensate question is narrower and has a more direct six-week test: compare dual therapy with single agents, control exposure and toxicity, and add genetic perturbation. The resistance-trajectory project has broader potential, but depends on several longer steps from replicate evolution to causal mechanisms and patient-level transport.",
+      "target": 106,
+      "timestamp": "2026-12-06T17:57:45.967635+00:00"
+    },
+    {
+      "main_risk": "Early recurrent features may reflect shared stress or assay effects rather than causal resistance mechanisms.",
+      "next_test": "Run independent evolution replicates under one therapy, lock an early recurrence score, and test prediction in held-out replicates with functional confirmation of recurrent candidates.",
+      "opponent": 112,
+      "outcome": "win",
+      "reason": "Replicate evolution offers a relatively direct experimental test of whether early resistance trajectories recur and predict later resistance. The spatial electrochemotherapy proposal depends on access to matched treated and untreated lesions, sufficiently many independent patients, and external validation for a high-dimensional predictor.",
+      "target": 106,
+      "timestamp": "2026-12-06T17:57:45.967657+00:00"
+    },
+    {
+      "main_risk": "Replicate-level recurrence may fail to identify mechanisms that transport to patient tumors or map to effective alternative treatments.",
+      "next_test": "Test a locked early recurrence score in held-out evolution replicates and check whether recurrent candidates produce functional resistance.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "The resistance project has a focused experimental anchor and a defined early test that can distinguish reproducible from contingent mechanisms. The HEV–TLS proposal could yield a useful biomarker, but its predictive value depends on response-linked cohorts and independent transport that are not established in the proposal.",
+      "target": 106,
+      "timestamp": "2026-12-06T17:57:45.967667+00:00"
+    },
+    {
+      "main_risk": "Early recurrent resistance features may be noncausal stress responses rather than actionable mechanisms.",
+      "next_test": "Use independent evolution replicates to test whether early features predict resistance in held-out replicates, then functionally test the strongest recurrent candidates.",
+      "opponent": 148,
+      "outcome": "win",
+      "reason": "The resistance question targets a broad and consequential discovery problem with a concrete replicate-based experiment. The NGLY1 proposal couples rare-disease biology to cross-context counterfactual modeling and RUNX1 perturbation, creating multiple dependencies; its proposed held-out donor test also appears small for judging transfer.",
+      "target": 106,
+      "timestamp": "2026-12-06T17:57:45.967674+00:00"
+    },
+    {
+      "main_risk": "Matched interferon profiles may not identify direct regulatory effects rather than cell-identity associations or other confounding.",
+      "next_test": "Prospectively perturb a prespecified interferon-pathway target in a held-out epithelial cell type and compare donor-level predictions against shared-program and cell-type-specific baselines.",
+      "opponent": 141,
+      "outcome": "loss",
+      "reason": "The airway interferon project is a more bounded discovery question with donor-level validation, strong simple baselines, and a prospective perturbation test. The resistance project has broader potential but requires a longer chain from reproducible trajectories through causal validation to clinical transport.",
+      "target": 106,
+      "timestamp": "2026-12-06T17:57:45.967681+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,10 +2761,10 @@
     },
     "106": {
       "draws": 0,
-      "games": 7,
-      "losses": 2,
-      "rating": 1535.26,
-      "wins": 5
+      "games": 12,
+      "losses": 4,
+      "rating": 1546.48,
+      "wins": 8
     },
     "107": {
       "draws": 0,
@@ -2810,9 +2810,9 @@
     },
     "112": {
       "draws": 0,
-      "games": 11,
-      "losses": 4,
-      "rating": 1535.72,
+      "games": 12,
+      "losses": 5,
+      "rating": 1523.29,
       "wins": 7
     },
     "113": {
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 11,
-      "losses": 4,
-      "rating": 1535.73,
+      "games": 12,
+      "losses": 5,
+      "rating": 1523.73,
       "wins": 7
     },
     "119": {
@@ -3027,10 +3027,10 @@
     },
     "141": {
       "draws": 1,
-      "games": 12,
+      "games": 13,
       "losses": 4,
-      "rating": 1535.98,
-      "wins": 7
+      "rating": 1548.78,
+      "wins": 8
     },
     "142": {
       "draws": 0,
@@ -3076,9 +3076,9 @@
     },
     "148": {
       "draws": 0,
-      "games": 7,
-      "losses": 2,
-      "rating": 1535.84,
+      "games": 8,
+      "losses": 3,
+      "rating": 1524.25,
       "wins": 5
     },
     "149": {
@@ -3111,10 +3111,10 @@
     },
     "152": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 4,
-      "rating": 1535.31,
-      "wins": 7
+      "rating": 1547.31,
+      "wins": 8
     },
     "153": {
       "draws": 0,
