@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The perivascular transition may be model-, regimen-, or site-specific rather than reproducible in patients.",
-      "next_test": "Blindly profile paired baseline and early-treatment biopsies and test whether the locked spatial transition replicates and predicts response beyond composition and inflammation.",
-      "opponent": 122,
-      "outcome": "loss",
-      "reason": "Perivascular remodeling offers a differentiated mechanistic discovery question with a focused early tissue test and useful outcomes even if prediction fails; the multimodal toxicity project depends on unusually broad, harmonized longitudinal data and transportability.",
-      "target": 124,
-      "timestamp": "2026-11-11T17:15:05.003499+00:00"
-    },
-    {
-      "main_risk": "DOK3 may only mark macrophage abundance, tumor burden, or interferon exposure rather than a causal, predictive state.",
-      "next_test": "In a small blinded paired-biopsy cohort, test whether the locked DOK3 spatial transition adds patient-level response information beyond macrophage abundance and T-cell composition.",
-      "opponent": 114,
-      "outcome": "loss",
-      "reason": "The DOK3-CARD9 project has a tighter biological anchor, a plausible perturbation path, and a more replaceable assay strategy than the highly data-intensive host-pathogen-drug multimodal model.",
-      "target": 124,
-      "timestamp": "2026-11-11T17:15:05.003520+00:00"
-    },
-    {
-      "main_risk": "Tunnel IL-17/retinoid states may reflect severity, chronicity, or tunnel burden rather than treatment-relevant biology.",
-      "next_test": "Apply a locked tunnel-state classifier to pretreatment biopsies and compare calibrated response prediction against clinical, burden, composition-only, and pathway-score baselines.",
-      "opponent": 9,
-      "outcome": "loss",
-      "reason": "The hidradenitis project has stronger evidence readiness, a clearer targeted assay, and a tractable early branch between spatial biology and simpler clinical or composition baselines; the tuberculosis project requires much broader data integration and external calibration.",
-      "target": 124,
-      "timestamp": "2026-11-11T17:15:05.003529+00:00"
-    },
-    {
-      "main_risk": "Three-dimensional niche discordance may reflect platform stress or batch effects rather than clinically meaningful microenvironment-mediated resistance.",
-      "next_test": "Run blinded paired isolated-cell and bone-mimetic drug-response assays across two laboratories using two drug classes and estimate biological versus laboratory variance.",
-      "opponent": 105,
-      "outcome": "loss",
-      "reason": "The bone-niche project has a cheap, concrete two-laboratory reproducibility test and can produce valuable assay-variance or mechanism results even without clinical prediction; the tuberculosis model has greater clinical ambition but substantially more data and transportability risk.",
-      "target": 124,
-      "timestamp": "2026-11-11T17:15:05.003536+00:00"
-    },
-    {
-      "main_risk": "Target engagement may add little beyond lineage, co-mutations, exposure, and cellular context in predicting viability or resistance.",
-      "next_test": "Measure engagement, pathway suppression, and viability across a focused held-out mutation-defined panel and compare the integrated model with mutation-only and context-only baselines.",
-      "opponent": 55,
-      "outcome": "loss",
-      "reason": "Mutation-specific target engagement is a sharper mechanistic problem with a focused assay panel, orthogonal readouts, and useful branches distinguishing target failure from downstream resistance; the tuberculosis proposal is more clinically consequential but much harder to execute and validate.",
-      "target": 124,
-      "timestamp": "2026-11-11T17:15:05.003542+00:00"
-    },
-    {
       "main_risk": "The occlusion reference standard may be too dependent on angiography, treatment decisions, or adjudication practices to provide an independent transferable label.",
       "next_test": "Run the blinded 10-week, patient-level comparison of clinician baseline, AI-ECG augmentation, and combined models across sites and artifact-prone subgroups.",
       "opponent": 127,
@@ -2699,6 +2654,51 @@
       "reason": "159 has a specific biological contrast and an early test tied to a treatment-relevant outcome. 143 spans distinct chromatin contexts and perturbation classes, making its transfer claim harder to interpret and increasing the risk that results depend on a forced virtual-cell setup.",
       "target": 159,
       "timestamp": "2026-12-05T18:07:33.973331+00:00"
+    },
+    {
+      "main_risk": "Paired measurements may not contain enough information to predict localization changes in a genuinely unseen perturbation and cellular context.",
+      "next_test": "Evaluate a preregistered perturbation-and-context holdout in existing paired datasets, separating localization from abundance and composition errors; proceed to a new panel only if the result beats source-resampling and transport baselines.",
+      "opponent": 87,
+      "outcome": "loss",
+      "reason": "The identifiability of within-cell spatial responses could yield reusable insight across perturbations and contexts, and the proposal specifies strong baselines and leakage-resistant tests. Its scope is ambitious, but it has a clear falsification path that could still establish where extrapolation fails.",
+      "target": 160,
+      "timestamp": "2026-12-06T00:12:33.460065+00:00"
+    },
+    {
+      "main_risk": "Measured state-abundance shifts may be too noisy or annotation-dependent to identify reproducible perturbation effects.",
+      "next_test": "Use replicated existing perturbation data with donor- and target-held-out evaluation to test whether composition shifts exceed sampling noise and beat the prespecified simple baselines before generating a prospective panel.",
+      "opponent": 39,
+      "outcome": "loss",
+      "reason": "Predicting perturbation-driven composition changes has broad experimental value, and the proposal directly compares against compositional, expression-first, retrieval, and null baselines. It offers useful outcomes even if the preferred model fails, including evidence about state-definition stability and limits to extrapolation.",
+      "target": 160,
+      "timestamp": "2026-12-06T00:12:33.460083+00:00"
+    },
+    {
+      "main_risk": "Spatial context may add no independent signal once hypoxia, proliferation, composition, and baseline viability are controlled.",
+      "next_test": "In a small donor-diverse set of HCC models, compare matched vehicle and IKE regional readouts against the strongest state/composition baseline, keeping donors separated and checking orthogonal ferroptosis measures.",
+      "opponent": 55,
+      "outcome": "win",
+      "reason": "The HCC proposal has a narrower, more actionable six-month anchor: test whether spatial context adds information beyond CYC1, hypoxia, proliferation, and composition. The mutation-engagement proposal has greater potential clinical reach, but its broad variant-and-drug scope and progression from engagement to response to acquired resistance create a longer, riskier chain.",
+      "target": 160,
+      "timestamp": "2026-12-06T00:12:33.460089+00:00"
+    },
+    {
+      "main_risk": "Matched platinum exposure and radiation in patient-derived models may not preserve the clinically relevant difference between the drugs.",
+      "next_test": "Run a small repeatability study of matched radiation-only, platinum-only, and combination arms, measuring post-treatment regrowth before committing to the independent clinical-cohort analysis.",
+      "opponent": 154,
+      "outcome": "loss",
+      "reason": "The cervical-cancer question isolates a clinically consequential distinction—tumor-intrinsic radiosensitization versus treatment delivery—with a paired experiment and explicit monotherapy controls. The HCC proposal adds a harder spatial-prediction task and several linked biological assumptions before its result can be interpreted.",
+      "target": 160,
+      "timestamp": "2026-12-06T00:12:33.460094+00:00"
+    },
+    {
+      "main_risk": "Spatial context may not improve prediction beyond malignant-cell state and cell composition across independent HCC models.",
+      "next_test": "Test blinded regional IKE response in available HCC models and determine whether spatial context adds donor-held-out predictive value over CYC1, hypoxia, proliferation, composition, and baseline viability.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The HCC proposal has a more bounded early mechanistic test and an explicit donor-level comparison against state and composition baselines. The organoid proposal has clearer potential patient value, but depends on sufficient regimen-matched samples, assay transport, and an underrepresented external population; its initial repeatability test cannot establish clinical value within six months.",
+      "target": 160,
+      "timestamp": "2026-12-06T00:12:33.460098+00:00"
     }
   ],
   "k_factor": 24,
@@ -3125,16 +3125,16 @@
     },
     "154": {
       "draws": 0,
-      "games": 7,
+      "games": 8,
       "losses": 4,
-      "rating": 1488.1,
-      "wins": 3
+      "rating": 1500.16,
+      "wins": 4
     },
     "155": {
       "draws": 0,
-      "games": 7,
-      "losses": 4,
-      "rating": 1488.03,
+      "games": 8,
+      "losses": 5,
+      "rating": 1475.68,
       "wins": 3
     },
     "156": {
@@ -3167,10 +3167,10 @@
     },
     "160": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1500.93,
-      "wins": 3
+      "games": 11,
+      "losses": 6,
+      "rating": 1490.13,
+      "wins": 5
     },
     "17": {
       "draws": 0,
@@ -3335,10 +3335,10 @@
     },
     "39": {
       "draws": 0,
-      "games": 33,
+      "games": 34,
       "losses": 16,
-      "rating": 1505.34,
-      "wins": 17
+      "rating": 1516.77,
+      "wins": 18
     },
     "4": {
       "draws": 1,
@@ -3461,9 +3461,9 @@
     },
     "55": {
       "draws": 0,
-      "games": 29,
-      "losses": 15,
-      "rating": 1488.84,
+      "games": 30,
+      "losses": 16,
+      "rating": 1476.45,
       "wins": 14
     },
     "56": {
@@ -3706,10 +3706,10 @@
     },
     "87": {
       "draws": 0,
-      "games": 24,
+      "games": 25,
       "losses": 12,
-      "rating": 1499.46,
-      "wins": 12
+      "rating": 1511.51,
+      "wins": 13
     },
     "88": {
       "draws": 0,
