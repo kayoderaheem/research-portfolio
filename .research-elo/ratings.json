@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Functional measurements may add no independent information beyond genotype and ECG phenotype.",
-      "next_test": "Blind established controls and selected variants, then compare nested functional-plus-ECG models with genotype-plus-ECG baselines for reproducibility and calibration.",
-      "opponent": 131,
-      "outcome": "win",
-      "reason": "KCNH2 has a clearer actionable clinical endpoint, stronger evidence-readiness, and a more direct path from functional assays to calibrated variant decisions. Tarsal tunnel diagnosis depends on a difficult, potentially circular reference standard and heterogeneous referral populations.",
-      "target": 129,
-      "timestamp": "2026-11-13T01:54:12.648811+00:00"
-    },
-    {
-      "main_risk": "Functional evidence may be redundant with genotype and clinical phenotype.",
-      "next_test": "Run a blinded small variant panel with replicate functional assays and test whether functional features improve held-out calibration over genotype-plus-ECG evidence.",
-      "opponent": 130,
-      "outcome": "win",
-      "reason": "KCNH2 offers a more defined clinical classification problem and validation framework. Congestion-aware drug prediction requires first selecting a drug, proving a measurable exposure-response relationship, and separating congestion from illness severity and treatment intensity.",
-      "target": 129,
-      "timestamp": "2026-11-13T01:54:12.648832+00:00"
-    },
-    {
-      "main_risk": "Genome-derived structural features may not improve response prediction after adjustment for tumor quality, treatment selection, and strong molecular baselines.",
-      "next_test": "Test a preregistered low-dimensional structural feature set in patient-level nested validation against exome, panel, clinical, and guideline-biomarker baselines.",
-      "opponent": 109,
-      "outcome": "win",
-      "reason": "KCNH2 is more tightly anchored to a specific clinical decision and has clearer independent validation requirements. The genome-resistance project spans cancers, treatments, assays, and endpoints, creating substantial overfitting, specimen-quality, and treatment-selection risks before a generalizable benefit is established.",
-      "target": 129,
-      "timestamp": "2026-11-13T01:54:12.648842+00:00"
-    },
-    {
-      "main_risk": "Functional evidence may fail to provide independent calibrated value beyond genotype and ECG phenotype.",
-      "next_test": "Use blinded replicate functional and trafficking measurements on selected variants and compare them with ECG and genotype in prespecified nested models.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "KCNH2 has a more immediately actionable endpoint and a less assumption-heavy path to clinical utility. The macrophage project requires reproducible spatial states, paired on-treatment biopsies, cross-patient transportability, and evidence that DOK3-CARD9 is causal rather than a marker of composition or inflammation.",
-      "target": 129,
-      "timestamp": "2026-11-13T01:54:12.648848+00:00"
-    },
-    {
-      "main_risk": "The spatial fibroblast score may not predict meaningful tissue repair beyond baseline fibrosis severity and fibroblast abundance.",
-      "next_test": "Perform animal-level, lesion-segregated validation of the spatial score in independent induction batches, followed by blinded collagen and tissue-function measurements.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "KCNH2 has greater credible patient value, a clearer clinical anchor, and stronger requirements for external calibration and patient-level validation. The fibrosis project is promising discovery science but is centered on a murine model and faces uncertain reversibility, spatial reproducibility, and translation to human disease.",
-      "target": 129,
-      "timestamp": "2026-11-13T01:54:12.648855+00:00"
-    },
-    {
       "main_risk": "An independent, reproducible reference standard may be impossible without circular adjudication.",
       "next_test": "Run a blinded consecutive-patient pilot measuring ultrasound reproducibility and incremental decision value in nerve-conduction-negative or equivocal cases.",
       "opponent": 131,
@@ -2699,6 +2654,51 @@
       "reason": "The HCC project has a more tractable preclinical path to an early decision: matched regional response measurements and CYC1 perturbation can test the mechanism directly. The pancreatic project has greater clinical relevance but also depends on difficult patient-level spatial and response data.",
       "target": 161,
       "timestamp": "2026-12-07T00:20:19.114326+00:00"
+    },
+    {
+      "main_risk": "Spatial state and immune-context features may not replicate or add value beyond composition in independent patients.",
+      "next_test": "Blindly test prespecified state and immune associations in available independent pretreatment samples, comparing with a composition-only baseline.",
+      "opponent": 163,
+      "outcome": "win",
+      "reason": "The esophageal question tests a focused clinical claim—whether spatial context adds predictive value beyond composition—with patient-level and independent-cohort validation. The IDH1 proposal additionally depends on paired biopsies showing a measurable drug-associated lineage shift, which may be hard to distinguish from selection or sampling.",
+      "target": 162,
+      "timestamp": "2026-12-07T13:43:47.373511+00:00"
+    },
+    {
+      "main_risk": "Patient-level treatment-response or early cell-death measurements may be unavailable or confounded by drug exposure and sampling.",
+      "next_test": "Check endpoint completeness, then test a prespecified tumor-cell nutrient-stress association in patient-level samples against composition and exposure baselines.",
+      "opponent": 161,
+      "outcome": "loss",
+      "reason": "The pancreatic proposal has stronger stated evidence readiness and a clearer biological alternative to test: whether nutrient stress predicts chemotherapy response beyond composition, exposure, and baseline priming. The esophageal proposal rests on a seven-sample discovery and similarly requires independent spatial validation.",
+      "target": 162,
+      "timestamp": "2026-12-07T13:43:47.373532+00:00"
+    },
+    {
+      "main_risk": "Congestion measurements may add no exposure or response information beyond routine variables, severity, and dose history.",
+      "next_test": "Run a single-drug pilot with timed concentrations and serial congestion measures, first checking measurement reliability and incremental value over routine variables.",
+      "opponent": 130,
+      "outcome": "loss",
+      "reason": "A drug-specific congestion study could establish a clinically useful monitoring capability, with a defined early prospective pilot and routine-care comparators. Its scope can be narrowed to one drug and decision; the esophageal project has weaker initial evidence and also depends on access to independent spatial samples.",
+      "target": 162,
+      "timestamp": "2026-12-07T13:43:47.373541+00:00"
+    },
+    {
+      "main_risk": "The esophageal state/context associations may fail independent patient-level replication or add nothing beyond composition.",
+      "next_test": "Blindly replicate prespecified state and immune-context directions in independent pretreatment patients and compare with a composition-only baseline.",
+      "opponent": 114,
+      "outcome": "win",
+      "reason": "The esophageal project is more tightly anchored to a patient-level prediction question and specifies robust baselines and leakage-resistant external validation. The DOK3 proposal has promising model evidence but layers a patient transition, spatial function, response prediction, and perturbation into one project; its proposed small-cohort AUC thresholds risk overinterpreting noisy estimates.",
+      "target": 162,
+      "timestamp": "2026-12-07T13:43:47.373548+00:00"
+    },
+    {
+      "main_risk": "The esophageal spatial signal may not replicate or provide calibrated prediction beyond composition and clinical covariates.",
+      "next_test": "Test the locked state and context definitions in an independent pretreatment cohort, using patient-level splits and a clinical-plus-composition comparator.",
+      "opponent": 159,
+      "outcome": "win",
+      "reason": "The esophageal proposal addresses a direct patient-level response question and explicitly tests incremental value against clinical and composition baselines. The glioblastoma proposal offers a feasible model experiment, but its link between baseline endothelial state and benefit from sonodynamic delivery remains speculative and preclinical.",
+      "target": 162,
+      "timestamp": "2026-12-07T13:43:47.373555+00:00"
     }
   ],
   "k_factor": 24,
@@ -2824,9 +2824,9 @@
     },
     "114": {
       "draws": 0,
-      "games": 24,
-      "losses": 13,
-      "rating": 1478.12,
+      "games": 25,
+      "losses": 14,
+      "rating": 1466.03,
       "wins": 11
     },
     "115": {
@@ -2950,10 +2950,10 @@
     },
     "130": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 7,
-      "rating": 1480.37,
-      "wins": 5
+      "rating": 1492.63,
+      "wins": 6
     },
     "131": {
       "draws": 0,
@@ -3160,9 +3160,9 @@
     },
     "159": {
       "draws": 0,
-      "games": 10,
-      "losses": 6,
-      "rating": 1477.55,
+      "games": 11,
+      "losses": 7,
+      "rating": 1465.9,
       "wins": 4
     },
     "160": {
@@ -3174,23 +3174,23 @@
     },
     "161": {
       "draws": 0,
-      "games": 5,
+      "games": 6,
       "losses": 3,
-      "rating": 1485.83,
-      "wins": 2
+      "rating": 1498.33,
+      "wins": 3
     },
     "162": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.41,
-      "wins": 0
+      "games": 6,
+      "losses": 3,
+      "rating": 1499.38,
+      "wins": 3
     },
     "163": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
+      "games": 2,
+      "losses": 2,
+      "rating": 1476.01,
       "wins": 0
     },
     "17": {
