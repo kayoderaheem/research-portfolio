@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Urine molecular measurements may lose reproducible renal information after accounting for concentration, storage, site, and specimen-quality effects.",
-      "next_test": "Run blinded technical replicates, dilution and storage perturbations, and cross-site concordance testing before outcome modeling.",
-      "opponent": 105,
-      "outcome": "win",
-      "reason": "Urine compartment staging has a clearer clinical anchor, stronger leakage-resistant validation plan, and an early pilot that can distinguish technical unreliability from genuine incremental decision value. The myeloma project offers deeper mechanistic insight but depends on difficult cross-laboratory 3D model reproducibility and outcome linkage.",
-      "target": 127,
-      "timestamp": "2026-11-12T20:02:03.423628+00:00"
-    },
-    {
-      "main_risk": "No urine modality may add calibrated net benefit beyond routine clinical measures once specimen quality and site effects are controlled.",
-      "next_test": "Compare locked clinical-baseline and single-compartment urine models in a patient-level, held-out-site pilot.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "The urine project is more maturely specified around incremental clinical prediction and has clearer baselines, endpoints, and early stopping rules. The stromal-architecture proposal relies on a less established transfer from organoid systems to patient tissue and leaves the tumor setting and assay insufficiently fixed.",
-      "target": 127,
-      "timestamp": "2026-11-12T20:02:03.423649+00:00"
-    },
-    {
-      "main_risk": "The fibrosis reference standard may be inconsistent or unavailable without incorporating biased or post-outcome information.",
-      "next_test": "Audit endpoint reliability and compare routine clinical-laboratory prediction with one prespecified added modality using held-out-site net benefit.",
-      "opponent": 76,
-      "outcome": "win",
-      "reason": "The urine project has a more focused biological measurement problem and a clearer progression endpoint, whereas pediatric MASLD requires resolving fibrosis reference standards, population shift, missingness, access burden, and a large modality space. The MASLD concept is valuable but its branching decisions are slower and more dependent on cohort and endpoint quality.",
-      "target": 127,
-      "timestamp": "2026-11-12T20:02:03.423659+00:00"
-    },
-    {
-      "main_risk": "Fixation may erase perturbation-specific regulatory effects, leaving only generic cell-state or composition signals that cannot support counterfactual prediction.",
-      "next_test": "Profile donor-matched fresh, frozen, and fixed aliquots under one unseen perturbation with a targeted orthogonal readout and compare against persistence and simple batch-correction baselines.",
-      "opponent": 92,
-      "outcome": "win",
-      "reason": "Urine-based risk staging offers a nearer-term, clinically testable decision with established patient-level validation safeguards. Assay-transportable virtual-cell prediction is potentially important technology, but the stated evidence is extremely sparse and the central perturbation-identifiability problem requires costly paired donor, workflow, and orthogonal experiments.",
-      "target": 127,
-      "timestamp": "2026-11-12T20:02:03.423666+00:00"
-    },
-    {
-      "main_risk": "Radiomics and EBV DNA may provide redundant or site-specific proxies for disease burden rather than transportable treatment decision value.",
-      "next_test": "Run the prespecified clinical, EBV-DNA, radiomics, and multimodal ablation analysis with site-held-out validation and threshold-specific net benefit.",
-      "opponent": 123,
-      "outcome": "loss",
-      "reason": "Radiomics and EBV DNA are tied directly to a prespecified adaptive-radiotherapy decision, with lower assumption risk, clear modality-ablation comparisons, and a strong early decision test. The urine project is clinically relevant but requires assay reproducibility across several compartments and substantial specimen-quality and transportability work before clinical value is credible.",
-      "target": 127,
-      "timestamp": "2026-11-12T20:02:03.423675+00:00"
-    },
-    {
       "main_risk": "Functional measurements may add no independent information beyond genotype and ECG phenotype.",
       "next_test": "Blind established controls and selected variants, then compare nested functional-plus-ECG models with genotype-plus-ECG baselines for reproducibility and calibration.",
       "opponent": 131,
@@ -2699,6 +2654,51 @@
       "reason": "The airway interferon project is a more bounded discovery question with donor-level validation, strong simple baselines, and a prospective perturbation test. The resistance project has broader potential but requires a longer chain from reproducible trajectories through causal validation to clinical transport.",
       "target": 106,
       "timestamp": "2026-12-06T17:57:45.967681+00:00"
+    },
+    {
+      "main_risk": "Nutrient-stress context may add no information beyond hypoxia, stromal composition, or baseline apoptotic priming.",
+      "next_test": "Check whether a prespecified tumor-cell nutrient-stress measure is reproducible across regions and associates with early cell-death response after accounting for composition and available exposure.",
+      "opponent": 163,
+      "outcome": "win",
+      "reason": "The pancreatic project addresses a clinically relevant chemotherapy-response question with a plausible patient-level test; the IDH1 project depends on rare paired samples and an unestablished pharmacologic lineage shift.",
+      "target": 161,
+      "timestamp": "2026-12-07T00:20:19.114286+00:00"
+    },
+    {
+      "main_risk": "The pancreatic association may reflect delivery or baseline tumor biology rather than nutrient-stress-linked chemotolerance.",
+      "next_test": "Test the prespecified association in patient-level pretreatment and early-treatment samples, against clinical and composition-only baselines.",
+      "opponent": 162,
+      "outcome": "win",
+      "reason": "The pancreatic proposal has a more specific biological anchor and a direct treatment-related endpoint. The esophageal proposal rests on hypothesis-generating findings from only seven samples, making replication and generalization especially uncertain.",
+      "target": 161,
+      "timestamp": "2026-12-07T00:20:19.114306+00:00"
+    },
+    {
+      "main_risk": "Matched model exposures may not capture clinically relevant radiosensitization or explain the retrospective progression-free-survival difference.",
+      "next_test": "Run a blinded paired radiation-only, platinum-only, and combination comparison at matched exposures, measuring post-treatment regrowth and assay repeatability.",
+      "opponent": 154,
+      "outcome": "loss",
+      "reason": "The cervical project offers a direct, controlled comparison of two clinically relevant regimens, with treatment-delivery differences explicitly separated from tumor-intrinsic response. Its near-term model experiment can inform a consequential substitution question.",
+      "target": 161,
+      "timestamp": "2026-12-07T00:20:19.114315+00:00"
+    },
+    {
+      "main_risk": "Handling-induced stress may change overall viability without changing drug-sensitivity rankings.",
+      "next_test": "Compare locked drug rankings across immediate, delayed-ischemia, and oxygen-preserving conditions in matched specimens, while measuring viability and stress markers.",
+      "opponent": 156,
+      "outcome": "loss",
+      "reason": "The ischemia project tests a broadly useful assay-reliability problem with paired within-patient comparisons and a relatively cheap early readout. The pancreatic project depends more heavily on compatible patient-linked tissue, response, and exposure data.",
+      "target": 161,
+      "timestamp": "2026-12-07T00:20:19.114321+00:00"
+    },
+    {
+      "main_risk": "Spatial context may add no response information beyond CYC1, hypoxia, proliferation, and composition.",
+      "next_test": "In independent donor-derived HCC models, compare matched vehicle and IKE regional responses against frozen CYC1/state/composition baselines, with orthogonal ferroptosis readouts.",
+      "opponent": 160,
+      "outcome": "loss",
+      "reason": "The HCC project has a more tractable preclinical path to an early decision: matched regional response measurements and CYC1 perturbation can test the mechanism directly. The pancreatic project has greater clinical relevance but also depends on difficult patient-level spatial and response data.",
+      "target": 161,
+      "timestamp": "2026-12-07T00:20:19.114326+00:00"
     }
   ],
   "k_factor": 24,
@@ -3125,10 +3125,10 @@
     },
     "154": {
       "draws": 0,
-      "games": 8,
+      "games": 9,
       "losses": 4,
-      "rating": 1500.16,
-      "wins": 4
+      "rating": 1512.97,
+      "wins": 5
     },
     "155": {
       "draws": 0,
@@ -3139,10 +3139,10 @@
     },
     "156": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 6,
-      "rating": 1491.37,
-      "wins": 5
+      "rating": 1504.04,
+      "wins": 6
     },
     "157": {
       "draws": 0,
@@ -3167,10 +3167,31 @@
     },
     "160": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 6,
-      "rating": 1490.13,
-      "wins": 5
+      "rating": 1502.41,
+      "wins": 6
+    },
+    "161": {
+      "draws": 0,
+      "games": 5,
+      "losses": 3,
+      "rating": 1485.83,
+      "wins": 2
+    },
+    "162": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.41,
+      "wins": 0
+    },
+    "163": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "17": {
       "draws": 0,
