@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The tarsal-tunnel reference standard may be insufficiently reproducible or circular without a pathognomonic diagnostic test.",
-      "next_test": "Run the 10-week blinded consecutive-patient pilot measuring ultrasound reproducibility and incremental decision value in nerve-conduction-negative or equivocal cases.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "External tarsal-tunnel validation has a clearer clinical anchor, stronger established baselines, and a cheap prospective pilot that can directly determine whether ultrasound changes calibrated decisions. The DOK3-CARD9 project has higher upside but depends on several costly, high-risk assumptions about reproducible human state transitions and mechanism.",
-      "target": 131,
-      "timestamp": "2026-11-13T19:49:46.223172+00:00"
-    },
-    {
-      "main_risk": "The tarsal-tunnel pathway may not improve management-relevant calibration beyond clinical assessment and nerve conduction studies.",
-      "next_test": "Complete the blinded 10-week pilot and compare prespecified nested models against clinical and electrodiagnostic baselines.",
-      "opponent": 109,
-      "outcome": "win",
-      "reason": "Tarsal-tunnel validation is more tractable and clinically bounded, with a defined early readout and actionable pathway. Genome-derived resistance markers could have broader impact, but assay quality, sparse treatment outcomes, feature overfitting, and uncertain treatment relevance create a longer chain of assumptions before a credible result.",
-      "target": 131,
-      "timestamp": "2026-11-13T19:49:46.223190+00:00"
-    },
-    {
-      "main_risk": "Ultrasound may be operator- or device-dependent and fail to add reliable information across referral settings.",
-      "next_test": "Test repeat-scan reliability and incremental value in a prospective blinded cohort before expanding to external validation.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "The tarsal-tunnel problem offers a nearer-term patient-level validation study with external clinical relevance and clear stop criteria. The fibroblast project is currently anchored to a murine model and a single treatment, and its spatial signal may reflect severity, batch, or marker changes rather than meaningful tissue repair.",
-      "target": 131,
-      "timestamp": "2026-11-13T19:49:46.223215+00:00"
-    },
-    {
-      "main_risk": "The diagnostic reference standard may remain subjective and vulnerable to incorporation or treatment-response bias.",
-      "next_test": "Enroll consecutive suspected cases for blinded clinical, electrodiagnostic, and ultrasound assessment, then estimate reliability and net benefit in the prespecified subgroup.",
-      "opponent": 105,
-      "outcome": "win",
-      "reason": "External multimodal tarsal-tunnel validation has fewer platform and specimen-maintenance dependencies and can reach a management-relevant decision quickly. The myeloma 3D project requires reproducible patient-derived models, cross-laboratory harmonization, and proof that ex vivo niche discordance predicts clinical outcomes.",
-      "target": 131,
-      "timestamp": "2026-11-13T19:49:46.223220+00:00"
-    },
-    {
-      "main_risk": "Ultrasound may capture nonspecific anatomy or referral-spectrum effects rather than disease-specific compression.",
-      "next_test": "Run the prospective blinded pilot with patient-level validation and test whether ultrasound improves calibrated decisions specifically when nerve conduction studies are negative or equivocal.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "Tarsal-tunnel validation has a more specific disease and decision anchor, clearer baseline comparisons, and a lower-cost early test. Stromal architecture for bispecific response has broader potential but depends on heterogeneous drugs and cohorts, stable spatial measurements, and transfer from tissue architecture to functional drug access.",
-      "target": 131,
-      "timestamp": "2026-11-13T19:49:46.223224+00:00"
-    },
-    {
       "main_risk": "Comparable, adjudicated arrhythmic outcomes and sufficiently complete multimodal data may not exist across independent sites.",
       "next_test": "Run the locked site-held-out ablation study comparing clinical-LVEF, CMR, genotype, and multimodal models at prespecified ICD thresholds.",
       "opponent": 133,
@@ -2699,6 +2654,51 @@
       "reason": "The imaging proposal builds on a reported detection signal and directly tests whether it changes patient-level treatment decisions, including false-positive burden. The iCCA proposal has a more speculative response mechanism and depends on rare paired tissue and separable lineage change.",
       "target": 163,
       "timestamp": "2026-12-08T04:27:41.844374+00:00"
+    },
+    {
+      "main_risk": "An independent cohort may not reproduce the state/context associations or provide enough patients for reliable prediction.",
+      "next_test": "Check whether an independent pretreatment cohort has patient-linked spatial data, response labels, and clinical covariates; if available, run a blinded replication against composition-only baselines.",
+      "opponent": 161,
+      "outcome": "win",
+      "reason": "The esophageal question has a clearer patient-level response endpoint and tests whether spatial context adds value beyond composition; the pancreatic proposal additionally depends on suitable early-treatment samples and exposure data.",
+      "target": 162,
+      "timestamp": "2026-12-08T18:41:46.659299+00:00"
+    },
+    {
+      "main_risk": "Spatial context may add no reproducible response information beyond CYC1, hypoxia, proliferation, and composition across independent donors.",
+      "next_test": "In a small donor-held-out set, compare matched IKE and vehicle responses with and without frozen spatial-context features, using baseline viability controls.",
+      "opponent": 160,
+      "outcome": "loss",
+      "reason": "The HCC proposal has a more direct early functional test, with matched vehicle controls, CYC1 perturbation, and orthogonal ferroptosis readouts; the esophageal proposal depends on scarce independent clinical data and starts from a seven-sample study.",
+      "target": 162,
+      "timestamp": "2026-12-08T18:41:46.659318+00:00"
+    },
+    {
+      "main_risk": "Handling conditions may alter tissue integrity or model establishment, confounding any drug-ranking shift.",
+      "next_test": "Run a small matched handling pilot and measure tissue integrity, stress markers, and drug-ranking concordance before scaling to both tumor types.",
+      "opponent": 156,
+      "outcome": "loss",
+      "reason": "The ischemia question supports a controlled, within-patient comparison and could yield broadly useful assay-reliability guidance even if rankings prove stable; the esophageal biomarker claim relies on replication of a small discovery cohort.",
+      "target": 162,
+      "timestamp": "2026-12-08T18:41:46.659328+00:00"
+    },
+    {
+      "main_risk": "Congestion measurements may reflect illness severity without adding predictive information about drug exposure or response beyond routine variables.",
+      "next_test": "For one drug, assess assay feasibility and timed concentration sampling during decongestion, then compare exposure models with and without congestion measures against routine-care baselines.",
+      "opponent": 130,
+      "outcome": "loss",
+      "reason": "The congestion proposal can anchor on one drug and a concrete exposure or monitoring decision, with a prospective early test; the esophageal proposal has a less certain route from spatial association to clinical utility.",
+      "target": 162,
+      "timestamp": "2026-12-08T18:41:46.659334+00:00"
+    },
+    {
+      "main_risk": "The independent esophageal cohort may be too small or heterogeneous to establish incremental, calibrated prediction beyond clinical and composition baselines.",
+      "next_test": "Verify independent-cohort availability and test the prespecified state/context directions at the patient level before building a prediction model.",
+      "opponent": 55,
+      "outcome": "win",
+      "reason": "The esophageal question is more tightly bounded around a patient-level clinical endpoint. The mutation-specific proposal requires a broad chain from comparable engagement assays through cellular response to resistance evolution and transfer across variant-drug pairs.",
+      "target": 162,
+      "timestamp": "2026-12-08T18:41:46.659341+00:00"
     }
   ],
   "k_factor": 24,
@@ -2950,10 +2950,10 @@
     },
     "130": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 7,
-      "rating": 1492.63,
-      "wins": 6
+      "rating": 1504.44,
+      "wins": 7
     },
     "131": {
       "draws": 0,
@@ -3139,10 +3139,10 @@
     },
     "156": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 6,
-      "rating": 1504.04,
-      "wins": 6
+      "rating": 1515.87,
+      "wins": 7
     },
     "157": {
       "draws": 0,
@@ -3167,24 +3167,24 @@
     },
     "160": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 6,
-      "rating": 1502.41,
-      "wins": 6
+      "rating": 1514.72,
+      "wins": 7
     },
     "161": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1498.33,
+      "games": 7,
+      "losses": 4,
+      "rating": 1486.37,
       "wins": 3
     },
     "162": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1499.38,
-      "wins": 3
+      "games": 11,
+      "losses": 6,
+      "rating": 1487.83,
+      "wins": 5
     },
     "163": {
       "draws": 0,
@@ -3482,9 +3482,9 @@
     },
     "55": {
       "draws": 0,
-      "games": 31,
-      "losses": 16,
-      "rating": 1488.02,
+      "games": 32,
+      "losses": 17,
+      "rating": 1475.58,
       "wins": 15
     },
     "56": {
