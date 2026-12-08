@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An independent, reproducible reference standard may be impossible without circular adjudication.",
-      "next_test": "Run a blinded consecutive-patient pilot measuring ultrasound reproducibility and incremental decision value in nerve-conduction-negative or equivocal cases.",
-      "opponent": 131,
-      "outcome": "loss",
-      "reason": "Tarsal tunnel validation has a clearer clinical decision, more tractable prospective design, and earlier management-relevant readout than the drug-specific pharmacokinetic project.",
-      "target": 130,
-      "timestamp": "2026-11-13T11:09:39.423744+00:00"
-    },
-    {
-      "main_risk": "Patient-derived 3D models may be too variable or selective to yield reproducible patient-level signals.",
-      "next_test": "Run blinded paired isolated-cell and 3D drug-response assays across two laboratories using two therapies.",
-      "opponent": 105,
-      "outcome": "loss",
-      "reason": "The myeloma project has a stronger mechanistic anchor, useful outcomes if the favored hypothesis fails, and an early paired cross-laboratory experiment that can separate niche biology from assay noise.",
-      "target": 130,
-      "timestamp": "2026-11-13T11:09:39.423766+00:00"
-    },
-    {
-      "main_risk": "Spatial obstruction may merely proxy tumor burden, target density, specimen quality, or immune composition.",
-      "next_test": "Fit locked nested patient-level composition-only versus spatial models and assess calibration and decision benefit.",
-      "opponent": 57,
-      "outcome": "loss",
-      "reason": "Pre-treatment spatial architecture offers a focused, clinically relevant incremental-prediction question with strong baselines and a relatively direct patient-level validation path.",
-      "target": 130,
-      "timestamp": "2026-11-13T11:09:39.423775+00:00"
-    },
-    {
-      "main_risk": "Congestion measurements may not reproducibly change drug exposure or pharmacodynamic response beyond illness severity and dosing history.",
-      "next_test": "Conduct a one-drug prospective pilot with serial congestion measures and timed concentrations during decongestion.",
-      "opponent": 76,
-      "outcome": "win",
-      "reason": "The congestion project is more scientifically focused and differentiated, whereas the pediatric MASLD proposal spans many modalities and depends heavily on endpoint, access, and site-shift assumptions.",
-      "target": 130,
-      "timestamp": "2026-11-13T11:09:39.423782+00:00"
-    },
-    {
-      "main_risk": "Congestion phenotypes may add no reproducible exposure or response information after accounting for severity, fluid balance, and treatment intensity.",
-      "next_test": "Run the one-drug serial congestion and pharmacokinetic pilot with prespecified incremental-value criteria.",
-      "opponent": 92,
-      "outcome": "win",
-      "reason": "The congestion project has a clearer clinical decision and earlier branch point, while assay-transportable virtual-cell prediction requires several high-risk identifiability assumptions and strong paired multi-workflow data.",
-      "target": 130,
-      "timestamp": "2026-11-13T11:09:39.423792+00:00"
-    },
-    {
       "main_risk": "The tarsal-tunnel reference standard may be insufficiently reproducible or circular without a pathognomonic diagnostic test.",
       "next_test": "Run the 10-week blinded consecutive-patient pilot measuring ultrasound reproducibility and incremental decision value in nerve-conduction-negative or equivocal cases.",
       "opponent": 114,
@@ -2699,6 +2654,51 @@
       "reason": "The esophageal proposal addresses a direct patient-level response question and explicitly tests incremental value against clinical and composition baselines. The glioblastoma proposal offers a feasible model experiment, but its link between baseline endothelial state and benefit from sonodynamic delivery remains speculative and preclinical.",
       "target": 162,
       "timestamp": "2026-12-07T13:43:47.373555+00:00"
+    },
+    {
+      "main_risk": "There may not be enough regimen-matched organoid–outcome data, including an independent underrepresented population, to assess transport.",
+      "next_test": "Audit available patient-level samples, treatment records, assay success, and external-cohort access; run blinded replicate assays before outcome modeling.",
+      "opponent": 155,
+      "outcome": "loss",
+      "reason": "Organoid response has a clearer route to a patient-level treatment decision and tests a broadly relevant transport question. The proposal also specifies an early repeatability check and clinical/genomic baselines; the spatial iCCA idea depends on scarce paired samples and several high-risk biological assumptions.",
+      "target": 163,
+      "timestamp": "2026-12-08T04:27:41.844330+00:00"
+    },
+    {
+      "main_risk": "Target engagement may not explain viability or resistance once lineage and genetic-background effects are considered.",
+      "next_test": "In a small blinded panel of independent genetic backgrounds, compare engagement, pathway suppression, and viability against mutation-only and simple viability baselines.",
+      "opponent": 55,
+      "outcome": "loss",
+      "reason": "The target-engagement problem offers a more direct, experimentally testable link between variant, drug engagement, pathway suppression, and response. Its isogenic-model assays can provide useful mechanistic results even if prediction fails, whereas the spatial proposal needs rare paired iCCA biopsies and must separate state change from composition and sampling.",
+      "target": 163,
+      "timestamp": "2026-12-08T04:27:41.844352+00:00"
+    },
+    {
+      "main_risk": "Matched early drug exposure and reproducible target-proximal phosphosite measurements may not be obtainable from the same patients and time points.",
+      "next_test": "Check whether a cohort has paired baseline/early samples and timed exposure data, then test blinded replicate phosphoproteomic concordance before classifying outcomes.",
+      "opponent": 49,
+      "outcome": "loss",
+      "reason": "Distinguishing inadequate exposure from biological resistance could inform decisions across targeted therapies, and the proposal includes exposure-only and phosphosite-only baselines plus orthogonal validation. The spatial iCCA question is narrower and faces substantial paired-sample and state-attribution risks.",
+      "target": 163,
+      "timestamp": "2026-12-08T04:27:41.844361+00:00"
+    },
+    {
+      "main_risk": "Paired samples may not distinguish genuine within-cell transitions from differential survival, proliferation, or cell-composition changes.",
+      "next_test": "Test a small prespecified transition panel in available paired patient samples, with patient-level replication and cell-cycle, viability, and composition sensitivity analyses.",
+      "opponent": 117,
+      "outcome": "loss",
+      "reason": "The gastric state-transition question has a clearer discovery anchor and useful negative outcomes: it can establish which reported states do or do not reproduce in patient tumors. The iCCA proposal additionally requires rare paired specimens and evidence that pharmacologic treatment induces a measurable lineage shift.",
+      "target": 163,
+      "timestamp": "2026-12-08T04:27:41.844367+00:00"
+    },
+    {
+      "main_risk": "Photon-counting CT's apparent advantage may disappear with matched protocols and an independently adjudicated reference.",
+      "next_test": "Run a blinded patient-level reader and treatment-planning comparison using matched imaging protocols, with CT-plus-MRI as the baseline and false-positive management changes tracked.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging proposal builds on a reported detection signal and directly tests whether it changes patient-level treatment decisions, including false-positive burden. The iCCA proposal has a more speculative response mechanism and depends on rare paired tissue and separable lineage change.",
+      "target": 163,
+      "timestamp": "2026-12-08T04:27:41.844374+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,10 +2845,10 @@
     },
     "117": {
       "draws": 0,
-      "games": 16,
+      "games": 17,
       "losses": 9,
-      "rating": 1475.42,
-      "wins": 7
+      "rating": 1486.24,
+      "wins": 8
     },
     "118": {
       "draws": 0,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 6,
-      "rating": 1476.64,
-      "wins": 4
+      "rating": 1487.05,
+      "wins": 5
     },
     "134": {
       "draws": 0,
@@ -3132,10 +3132,10 @@
     },
     "155": {
       "draws": 0,
-      "games": 8,
+      "games": 9,
       "losses": 5,
-      "rating": 1475.68,
-      "wins": 3
+      "rating": 1487.69,
+      "wins": 4
     },
     "156": {
       "draws": 0,
@@ -3188,9 +3188,9 @@
     },
     "163": {
       "draws": 0,
-      "games": 2,
-      "losses": 2,
-      "rating": 1476.01,
+      "games": 7,
+      "losses": 7,
+      "rating": 1420.03,
       "wins": 0
     },
     "17": {
@@ -3433,10 +3433,10 @@
     },
     "49": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 10,
-      "rating": 1476.58,
-      "wins": 8
+      "rating": 1487.75,
+      "wins": 9
     },
     "5": {
       "draws": 3,
@@ -3482,10 +3482,10 @@
     },
     "55": {
       "draws": 0,
-      "games": 30,
+      "games": 31,
       "losses": 16,
-      "rating": 1476.45,
-      "wins": 14
+      "rating": 1488.02,
+      "wins": 15
     },
     "56": {
       "draws": 0,
