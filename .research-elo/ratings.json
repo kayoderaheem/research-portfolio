@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Comparable, adjudicated arrhythmic outcomes and sufficiently complete multimodal data may not exist across independent sites.",
-      "next_test": "Run the locked site-held-out ablation study comparing clinical-LVEF, CMR, genotype, and multimodal models at prespecified ICD thresholds.",
-      "opponent": 133,
-      "outcome": "win",
-      "reason": "The ICD-risk problem has clearer patient-level clinical value, stronger established baselines, and a more direct calibrated decision endpoint than photon-counting CT, whose incremental benefit may disappear after protocol matching or fail to change treatment decisions.",
-      "target": 132,
-      "timestamp": "2026-11-14T01:28:46.862762+00:00"
-    },
-    {
-      "main_risk": "Genotype and CMR may add no reproducible net benefit beyond clinical severity and LVEF after site and treatment adjustment.",
-      "next_test": "Evaluate the locked multimodal ablation models in at least two held-out sites with calibration and decision-curve analysis.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The ICD problem is better anchored to a consequential clinical decision and relies on more directly interpretable measurements, whereas gut-brain biomarkers face substantial exposure, assay, missingness, and cross-site confounding before any transportable value can be established.",
-      "target": 132,
-      "timestamp": "2026-11-14T01:28:46.862779+00:00"
-    },
-    {
-      "main_risk": "Cross-site outcome heterogeneity or missingness may make the ICD model impossible to transport reliably.",
-      "next_test": "Perform the prespecified retrospective, patient-level held-out ablation study and test incremental net benefit over the clinical-LVEF baseline.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "The ICD project offers more credible near-term translational value, patient-level validation, and an actionable decision endpoint; the fibroblast project depends on a preclinical spatial transition being real, reversible, reproducible, and meaningful beyond marker changes.",
-      "target": 132,
-      "timestamp": "2026-11-14T01:28:46.862786+00:00"
-    },
-    {
-      "main_risk": "The apparent multimodal ICD signal may be driven by referral, ascertainment, or treatment-selection differences rather than biology.",
-      "next_test": "Run locked site-held-out clinical, CMR-only, genotype-only, and full-model comparisons with prespecified calibration and net-benefit thresholds.",
-      "opponent": 109,
-      "outcome": "win",
-      "reason": "The ICD problem has a narrower scientific anchor and clearer clinical use case, while genome-derived resistance markers span heterogeneous cancers, treatments, specimens, and endpoints and require several high-risk links from FFPE structural calls to treatment benefit.",
-      "target": 132,
-      "timestamp": "2026-11-14T01:28:46.862790+00:00"
-    },
-    {
-      "main_risk": "The required paired, adjudicated, multi-site DCM cohort with harmonized CMR, genotype, and arrhythmic follow-up may be unavailable or underpowered.",
-      "next_test": "Conduct the 10-week locked multimodal ablation study on independent sites before committing to prospective evaluation.",
-      "opponent": 114,
-      "outcome": "loss",
-      "reason": "The ICD project is more likely to produce a useful answer within six months through disciplined external validation; DOK3-CARD9 requires reliable human state measurement, therapy-induced transition, spatial independence from abundance, external replication, and functional perturbation.",
-      "target": 132,
-      "timestamp": "2026-11-14T01:28:46.862794+00:00"
-    },
-    {
       "main_risk": "The apparent imaging benefit may disappear after acquisition protocols are matched and specificity is assessed against an independent reference.",
       "next_test": "Run a blinded multi-reader patient-level study comparing CT, MRI, photon-counting CT, and combinations under matched protocols.",
       "opponent": 133,
@@ -2699,6 +2654,51 @@
       "reason": "The esophageal question is more tightly bounded around a patient-level clinical endpoint. The mutation-specific proposal requires a broad chain from comparable engagement assays through cellular response to resistance evolution and transfer across variant-drug pairs.",
       "target": 162,
       "timestamp": "2026-12-08T18:41:46.659341+00:00"
+    },
+    {
+      "main_risk": "Apparent transitions may reflect differential survival, cell-cycle shifts, or batch effects rather than reproducible state changes.",
+      "next_test": "Apply a small, prespecified transition panel to available paired patient samples; test patient-level replication with cell-cycle, viability, and batch sensitivity analyses.",
+      "opponent": 117,
+      "outcome": "loss",
+      "reason": "The gastric-cancer project asks a broader discovery question about which treatment-induced transitions replicate across patients, and it has useful branches if no universal transition emerges. Its proposed baselines and patient-level validation address key confounds.",
+      "target": 161,
+      "timestamp": "2026-12-09T05:53:21.740831+00:00"
+    },
+    {
+      "main_risk": "Any detection advantage may disappear with matched protocols or fail to change treatment decisions.",
+      "next_test": "Run a blinded, patient-level multi-reader comparison of routine CT, MRI, and their combination with photon-counting CT, recording decision changes and false positives.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging project has a more direct route to a clinical decision: test whether photon-counting CT changes staging or treatment planning beyond routine CT plus MRI, while measuring false-positive burden. A negative result would still inform adoption decisions.",
+      "target": 161,
+      "timestamp": "2026-12-09T05:53:21.740885+00:00"
+    },
+    {
+      "main_risk": "Suitable independent patient-level cohorts may lack matched organoid assays, treatment exposure, and response records, preventing a meaningful transport test.",
+      "next_test": "Run blinded replicate, regimen-matched organoid assays on available samples and assess patient-level repeatability before linking scores to outcomes.",
+      "opponent": 155,
+      "outcome": "loss",
+      "reason": "The organoid project has a clear translational anchor—whether a locked, regimen-matched score adds predictive value beyond clinical and genomic information—and an early assay-repeatability test. Its transport question is consequential, though cohort availability is uncertain.",
+      "target": 161,
+      "timestamp": "2026-12-09T05:53:21.740926+00:00"
+    },
+    {
+      "main_risk": "Patient tissue may not allow nutrient-stress effects to be distinguished from stromal content, hypoxia, sampling, or drug exposure.",
+      "next_test": "Audit available patient-linked samples and endpoints, then test a prespecified tumor-cell nutrient-stress association with treatment-related cell death after adjustment for composition and available exposure measures.",
+      "opponent": 49,
+      "outcome": "win",
+      "reason": "The pancreatic project is more tightly anchored to a specific biological question and disease context. The phosphoproteomic proposal could have broader mechanistic value, but it depends on aligning drug exposure, sampling time, target engagement, and pathway changes across a still-unspecified therapy and tumor type.",
+      "target": 161,
+      "timestamp": "2026-12-09T05:53:21.740932+00:00"
+    },
+    {
+      "main_risk": "Nutrient-stress and apoptotic-priming features may not be reproducibly measurable in patient tissue or separable from composition and hypoxia.",
+      "next_test": "Test prespecified state and context associations in independent patient samples, with patient-level analysis and comparison against a composition-only baseline.",
+      "opponent": 162,
+      "outcome": "loss",
+      "reason": "The pancreatic proposal is supported by a more specific stated biological premise and directly tests whether tissue context adds information beyond composition and clinical covariates. The esophageal proposal is motivated by a seven-sample study, leaving its state and immune associations especially uncertain.",
+      "target": 161,
+      "timestamp": "2026-12-09T05:53:21.740937+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,10 +2845,10 @@
     },
     "117": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 9,
-      "rating": 1486.24,
-      "wins": 8
+      "rating": 1498.24,
+      "wins": 9
     },
     "118": {
       "draws": 0,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 6,
-      "rating": 1487.05,
-      "wins": 5
+      "rating": 1498.61,
+      "wins": 6
     },
     "134": {
       "draws": 0,
@@ -3132,10 +3132,10 @@
     },
     "155": {
       "draws": 0,
-      "games": 9,
+      "games": 10,
       "losses": 5,
-      "rating": 1487.69,
-      "wins": 4
+      "rating": 1498.83,
+      "wins": 5
     },
     "156": {
       "draws": 0,
@@ -3174,17 +3174,17 @@
     },
     "161": {
       "draws": 0,
-      "games": 7,
-      "losses": 4,
-      "rating": 1486.37,
-      "wins": 3
+      "games": 12,
+      "losses": 8,
+      "rating": 1453.7,
+      "wins": 4
     },
     "162": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 6,
-      "rating": 1487.83,
-      "wins": 5
+      "rating": 1499.04,
+      "wins": 6
     },
     "163": {
       "draws": 0,
@@ -3433,9 +3433,9 @@
     },
     "49": {
       "draws": 0,
-      "games": 19,
-      "losses": 10,
-      "rating": 1487.75,
+      "games": 20,
+      "losses": 11,
+      "rating": 1474.51,
       "wins": 9
     },
     "5": {
