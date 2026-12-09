@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The apparent imaging benefit may disappear after acquisition protocols are matched and specificity is assessed against an independent reference.",
-      "next_test": "Run a blinded multi-reader patient-level study comparing CT, MRI, photon-counting CT, and combinations under matched protocols.",
-      "opponent": 133,
-      "outcome": "loss",
-      "reason": "Photon-counting CT has a clearer patient-level decision endpoint and a more direct near-term test of whether improved detection changes management; it also has useful negative value if redundant with MRI.",
-      "target": 134,
-      "timestamp": "2026-11-14T10:36:47.209601+00:00"
-    },
-    {
-      "main_risk": "The molecular panel may fail to add transportable value beyond stroke severity and routine clinical variables.",
-      "next_test": "Evaluate a locked compact panel against the clinical baseline in an independent site-held-out stroke cohort with calibration and net-benefit analysis.",
-      "opponent": 105,
-      "outcome": "win",
-      "reason": "External validation of gut-brain biomarkers offers a defined clinical decision question, strong baselines, an independent-cohort readout, and a credible path to stopping or narrowing the assay. The 3D myeloma project depends on difficult model construction, cross-laboratory reproducibility, and uncertain clinical correspondence.",
-      "target": 134,
-      "timestamp": "2026-11-14T10:36:47.209618+00:00"
-    },
-    {
-      "main_risk": "Spatial measurements may be unstable within patients or merely proxy for target density, tumor burden, or specimen quality.",
-      "next_test": "Fit locked composition-only and spatially augmented models in patient-level splits and test incremental calibration and decision value in an independent cohort.",
-      "opponent": 57,
-      "outcome": "win",
-      "reason": "The gut-brain project is better anchored to a prespecified patient-level decision and can separate useful prediction from exposure-confounded biology through external validation. Stromal architecture has substantial sampling, assay, and treatment-specific uncertainty before incremental value is established.",
-      "target": 134,
-      "timestamp": "2026-11-14T10:36:47.209628+00:00"
-    },
-    {
-      "main_risk": "The gut-brain signal may be driven by acute-care exposures, diet, antibiotics, or site-specific processing rather than transportable biology.",
-      "next_test": "Perform locked external-site evaluation with exposure covariates, clinical and modality-specific baselines, calibration, and net-benefit comparisons.",
-      "opponent": 15,
-      "outcome": "win",
-      "reason": "The gut-brain proposal has a more falsifiable validation problem and earlier clinical decision readout, whereas the gastric-cancer idea requires linked spatial association, persistence measurement, and causal niche perturbation, each with substantial biological and technical uncertainty.",
-      "target": 134,
-      "timestamp": "2026-11-14T10:36:47.209638+00:00"
-    },
-    {
-      "main_risk": "The required independent, harmonized multi-site molecular cohorts may not exist or may be too incomplete for a decisive validation.",
-      "next_test": "Use a locked panel in an independent cohort to test incremental net benefit and calibration over clinical variables before expanding multimodal data collection.",
-      "opponent": 98,
-      "outcome": "win",
-      "reason": "External validation directly tests whether a biomarker changes a clinically relevant decision and has informative failure branches. Virtual-cell identifiability requires unusually complete perturbation measurements, reliable causal separation from feedback and cell state, and successful extrapolation to unseen combinations.",
-      "target": 134,
-      "timestamp": "2026-11-14T10:36:47.209645+00:00"
-    },
-    {
       "main_risk": "Its apparent benefit may disappear after protocol matching and MRI-independent adjudication.",
       "next_test": "Run the matched multi-reader treatment-planning study comparing CT, MRI, photon-counting CT, and combinations.",
       "opponent": 114,
@@ -2699,6 +2654,51 @@
       "reason": "The pancreatic proposal is supported by a more specific stated biological premise and directly tests whether tissue context adds information beyond composition and clinical covariates. The esophageal proposal is motivated by a seven-sample study, leaving its state and immune associations especially uncertain.",
       "target": 161,
       "timestamp": "2026-12-09T05:53:21.740937+00:00"
+    },
+    {
+      "main_risk": "Whether endoxifen exposure adds reliable information beyond adherence and treatment context.",
+      "next_test": "Audit an available longitudinal tamoxifen cohort for repeated endoxifen, adherence, genotype, outcomes, and sufficient representation across patient groups; compare exposure-only and CYP2D6 baselines before building an integrated model.",
+      "opponent": 50,
+      "outcome": "loss",
+      "reason": "Tamoxifen has a clearer route to clinically relevant, patient-level evaluation and a retrospective early test. The ASO proposal depends on access to matched spatial, exposure, and response data plus reproducible cell-resolved assays.",
+      "target": 111,
+      "timestamp": "2026-12-09T21:15:37.687210+00:00"
+    },
+    {
+      "main_risk": "Whether cell-resolved engagement is reproducible and adds information beyond exposure, target abundance, and cell composition.",
+      "next_test": "In an available treated-tissue cohort, compare sorted-cell or spatial target-engagement measurements with bulk knockdown using replicate and orthogonal assay controls.",
+      "opponent": 68,
+      "outcome": "win",
+      "reason": "Cell-specific ASO target engagement is a broader, more flexible mechanistic problem with a relatively direct early assay test. The IL-15 proposal is tightly tied to a specific therapy and hard-to-access brain-metastasis samples.",
+      "target": 111,
+      "timestamp": "2026-12-09T21:15:37.687229+00:00"
+    },
+    {
+      "main_risk": "Whether cell-resolved ASO engagement predicts response beyond bulk pharmacodynamics and composition.",
+      "next_test": "Test cell-specific engagement against bulk and composition baselines in a small matched cohort, with patient- or independently treated batch-level separation.",
+      "opponent": 101,
+      "outcome": "win",
+      "reason": "The ASO proposal offers a shorter path to a discriminating measurement and can still yield useful assay or bulk-pharmacodynamic findings if its prediction hypothesis fails. The lymphoma proposal faces difficult causal timing and sampling questions, with salvage-benefit readouts taking longer.",
+      "target": 111,
+      "timestamp": "2026-12-09T21:15:37.687236+00:00"
+    },
+    {
+      "main_risk": "Whether the spatial signal is biologically meaningful rather than a proxy for exposure, target abundance, or tissue composition.",
+      "next_test": "Measure cell-resolved engagement and bulk exposure in a small matched cohort, then test whether the signal persists after accounting for composition and technical recovery.",
+      "opponent": 99,
+      "outcome": "win",
+      "reason": "The ASO question is anchored in a measurable biological mechanism, whereas the abstention project relies on retrospective treatment outcomes that may not establish recommendation correctness or clinical utility. The ASO study also has informative assay and mechanism branches if prediction fails.",
+      "target": 111,
+      "timestamp": "2026-12-09T21:15:37.687241+00:00"
+    },
+    {
+      "main_risk": "Whether structural and copy-number features provide reproducible treatment-response information beyond established exome or panel markers, rather than only adding annotations.",
+      "next_test": "Audit an available matched FFPE genome/exome cohort for usable patient-level treatment outcomes, then assess duplicate-library quality and orthogonally confirm a small prespecified set of structural features before outcome modeling.",
+      "opponent": 109,
+      "outcome": "loss",
+      "reason": "The FFPE genome-versus-exome comparison has a focused, directly testable incremental-value question and strong assay and clinical baselines. The ASO proposal has broader mechanistic potential but requires several matched measurements and reproducibility across cohorts before its response claim can be assessed.",
+      "target": 111,
+      "timestamp": "2026-12-09T21:15:37.687245+00:00"
     }
   ],
   "k_factor": 24,
@@ -2726,9 +2726,9 @@
     },
     "101": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1463.79,
+      "games": 20,
+      "losses": 12,
+      "rating": 1451.81,
       "wins": 8
     },
     "102": {
@@ -2782,10 +2782,10 @@
     },
     "109": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 10,
-      "rating": 1464.32,
-      "wins": 7
+      "rating": 1477.14,
+      "wins": 8
     },
     "11": {
       "draws": 1,
@@ -2803,10 +2803,10 @@
     },
     "111": {
       "draws": 0,
-      "games": 7,
-      "losses": 5,
-      "rating": 1464.04,
-      "wins": 2
+      "games": 12,
+      "losses": 7,
+      "rating": 1475.17,
+      "wins": 5
     },
     "112": {
       "draws": 0,
@@ -3447,10 +3447,10 @@
     },
     "50": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 11,
-      "rating": 1463.87,
-      "wins": 8
+      "rating": 1475.88,
+      "wins": 9
     },
     "51": {
       "draws": 0,
@@ -3580,9 +3580,9 @@
     },
     "68": {
       "draws": 0,
-      "games": 17,
-      "losses": 10,
-      "rating": 1464.25,
+      "games": 18,
+      "losses": 11,
+      "rating": 1451.83,
       "wins": 7
     },
     "69": {
@@ -3818,9 +3818,9 @@
     },
     "99": {
       "draws": 0,
-      "games": 17,
-      "losses": 10,
-      "rating": 1463.76,
+      "games": 18,
+      "losses": 11,
+      "rating": 1452.2,
       "wins": 7
     }
   },
