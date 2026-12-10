@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Its apparent benefit may disappear after protocol matching and MRI-independent adjudication.",
-      "next_test": "Run the matched multi-reader treatment-planning study comparing CT, MRI, photon-counting CT, and combinations.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "Photon-counting CT has a clearer patient-level decision endpoint, stronger immediate clinical relevance, and a comparatively decisive blinded reader study.",
-      "target": 133,
-      "timestamp": "2026-11-14T18:13:40.619839+00:00"
-    },
-    {
-      "main_risk": "Photon-counting CT may improve lesion detection without improving treatment decisions.",
-      "next_test": "Conduct the blinded patient-level reader study with matched protocols and predefined management scenarios.",
-      "opponent": 122,
-      "outcome": "loss",
-      "reason": "The imaging problem has a more established clinical pathway and an earlier, directly interpretable decision test, whereas the chemotherapy spatial mechanism is largely extrapolated from a model.",
-      "target": 133,
-      "timestamp": "2026-11-14T18:13:40.619858+00:00"
-    },
-    {
-      "main_risk": "Target engagement may not explain response once lineage, exposure, and co-mutation context are controlled.",
-      "next_test": "Measure matched target engagement, pathway suppression, and viability across a focused mutation-defined model panel.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "Photon-counting CT offers a focused clinical question with a near-term decision readout; the target-engagement project requires coordinated biochemical, cellular, resistance, and transfer-validity evidence with longer feedback cycles.",
-      "target": 133,
-      "timestamp": "2026-11-14T18:13:40.619868+00:00"
-    },
-    {
-      "main_risk": "The photon-counting advantage may be protocol- or reader-dependent and clinically redundant with MRI.",
-      "next_test": "Compare modalities in a blinded, matched-acquisition patient-level treatment-planning study.",
-      "opponent": 9,
-      "outcome": "win",
-      "reason": "The imaging project has a concrete treatment-selection endpoint, stronger validation structure, and a cheaper discriminating study than the speculative tunnel-state response framework.",
-      "target": 133,
-      "timestamp": "2026-11-14T18:13:40.619880+00:00"
-    },
-    {
-      "main_risk": "The murine bazedoxifene spatial response may be model-specific and not translate beyond the preclinical setting.",
-      "next_test": "Perform animal-level reanalysis and prospective replication of the strongest pretreatment spatial score with collagen architecture and blinded histology.",
-      "opponent": 65,
-      "outcome": "loss",
-      "reason": "The fibrosis project is less clinically impactful but has an accessible dataset, an eight-week animal-level test, controlled follow-up, and informative outcomes even if the spatial hypothesis fails; photon-counting CT requires substantially broader clinical infrastructure.",
-      "target": 133,
-      "timestamp": "2026-11-14T18:13:40.619890+00:00"
-    },
-    {
       "main_risk": "The protrusion measurement may not be reliable or transportable across imaging protocols.",
       "next_test": "Blind duplicate protrusion measurements and apply the locked score to an independent patient-level cohort against laboratory-only and established-score baselines.",
       "opponent": 136,
@@ -2699,6 +2654,51 @@
       "reason": "The FFPE genome-versus-exome comparison has a focused, directly testable incremental-value question and strong assay and clinical baselines. The ASO proposal has broader mechanistic potential but requires several matched measurements and reproducibility across cohorts before its response claim can be assessed.",
       "target": 111,
       "timestamp": "2026-12-09T21:15:37.687245+00:00"
+    },
+    {
+      "main_risk": "ctDNA may be detectable in too few patients to add reliable information beyond imaging and histology.",
+      "next_test": "In an available pilot cohort, measure patient-level ctDNA detectability and compare prespecified early changes with resection histology before building a multimodal model.",
+      "opponent": 59,
+      "outcome": "win",
+      "reason": "The osteosarcoma question has a clearer clinical anchor in resection histology and a direct early test of whether circulating signals are measurable. The spatial-access idea could yield broader mechanism insight, but it depends on paired tissue, reliable tracking of therapeutic T cells, and reproducible spatial measurements.",
+      "target": 110,
+      "timestamp": "2026-12-10T09:47:11.783047+00:00"
+    },
+    {
+      "main_risk": "The required serial osteosarcoma blood, imaging, histology, and relapse data may not be available in enough independent patients.",
+      "next_test": "Audit existing cohorts for completeness and assay feasibility, then test ctDNA detectability and its association with resection histology in a small patient-level pilot.",
+      "opponent": 82,
+      "outcome": "win",
+      "reason": "The osteosarcoma proposal ties multimodal response signals to an objective resection endpoint and has a relatively direct feasibility test. The Alexander disease proposal has strong potential clinical value, but depends on reliable age-sensitive outcomes, incremental MRI information, and transport across sites despite therapy directly changing GFAP.",
+      "target": 110,
+      "timestamp": "2026-12-10T09:47:11.783068+00:00"
+    },
+    {
+      "main_risk": "The reported ERK/Fra-1 interface state may be model-specific or reflect pre-existing resistant cells rather than a treatment-induced niche mechanism.",
+      "next_test": "Test matched treated and untreated independent specimens with time-resolved ERK/Fra-1, viability, and pre-existing-state controls.",
+      "opponent": 62,
+      "outcome": "loss",
+      "reason": "The MCL1-resistance question is a more focused discovery project with an 8-week matched experiment and orthogonal routes to test whether a spatial state is induced and linked to residual viability. The osteosarcoma clinical proposal has potential patient value but depends on scarce, complete longitudinal multimodal cohorts and several measurements adding information together.",
+      "target": 110,
+      "timestamp": "2026-12-10T09:47:11.783078+00:00"
+    },
+    {
+      "main_risk": "Endpoint concordance in osteosarcoma may not predict relapse or identify treatment benefit, even if it matches histology.",
+      "next_test": "Compare early imaging and ctDNA signals with blinded resection histology in a small cohort, and check whether any association persists for later relapse.",
+      "opponent": 32,
+      "outcome": "win",
+      "reason": "The osteosarcoma proposal uses resection histology as a concrete response anchor and explicitly distinguishes retrospective prediction from treatment benefit. The myocarditis proposal targets an important decision, but its adjudicated management label may not establish who benefits from treatment, and it requires several high-risk modalities to improve on clinical severity assessment.",
+      "target": 110,
+      "timestamp": "2026-12-10T09:47:11.783085+00:00"
+    },
+    {
+      "main_risk": "Culture history or line-specific effects may make the apparent resistance-state signal non-transferable to independent replicates or held-out conditions.",
+      "next_test": "Run matched independent culture replicates and prospectively evaluate held-out dose and drug-context predictions against additive and nearest-neighbor baselines.",
+      "opponent": 142,
+      "outcome": "loss",
+      "reason": "The Caco-2 resistance project can test prospective predictions against strong simple baselines in a controlled factorial experiment, with informative results even if the favored transfer hypothesis fails. The osteosarcoma proposal has greater direct clinical relevance but requires a difficult multicenter longitudinal dataset and depends on ctDNA detectability.",
+      "target": 110,
+      "timestamp": "2026-12-10T09:47:11.783091+00:00"
     }
   ],
   "k_factor": 24,
@@ -2796,10 +2796,10 @@
     },
     "110": {
       "draws": 0,
-      "games": 7,
-      "losses": 6,
-      "rating": 1441.77,
-      "wins": 1
+      "games": 12,
+      "losses": 8,
+      "rating": 1451.54,
+      "wins": 4
     },
     "111": {
       "draws": 0,
@@ -3034,10 +3034,10 @@
     },
     "142": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 8,
-      "rating": 1445.73,
-      "wins": 3
+      "rating": 1458.37,
+      "wins": 4
     },
     "143": {
       "draws": 0,
@@ -3307,9 +3307,9 @@
     },
     "32": {
       "draws": 0,
-      "games": 25,
-      "losses": 15,
-      "rating": 1445.59,
+      "games": 26,
+      "losses": 16,
+      "rating": 1433.83,
       "wins": 10
     },
     "33": {
@@ -3510,9 +3510,9 @@
     },
     "59": {
       "draws": 0,
-      "games": 15,
-      "losses": 10,
-      "rating": 1441.21,
+      "games": 16,
+      "losses": 11,
+      "rating": 1429.23,
       "wins": 5
     },
     "6": {
@@ -3538,10 +3538,10 @@
     },
     "62": {
       "draws": 0,
-      "games": 29,
+      "games": 30,
       "losses": 17,
-      "rating": 1439.96,
-      "wins": 12
+      "rating": 1452.83,
+      "wins": 13
     },
     "63": {
       "draws": 0,
@@ -3692,9 +3692,9 @@
     },
     "82": {
       "draws": 0,
-      "games": 15,
-      "losses": 10,
-      "rating": 1440.41,
+      "games": 16,
+      "losses": 11,
+      "rating": 1428.87,
       "wins": 5
     },
     "83": {
