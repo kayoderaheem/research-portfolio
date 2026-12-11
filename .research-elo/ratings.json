@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The protrusion measurement may not be reliable or transportable across imaging protocols.",
-      "next_test": "Blind duplicate protrusion measurements and apply the locked score to an independent patient-level cohort against laboratory-only and established-score baselines.",
-      "opponent": 136,
-      "outcome": "win",
-      "reason": "External validation of a focused morphology-laboratory score has a clearer clinical anchor, stronger evidence readiness, and a cheaper decisive test than retinal imaging, which depends on heterogeneous modalities, incident-outcome follow-up, and uncertain incremental value over established risk models.",
-      "target": 135,
-      "timestamp": "2026-11-14T22:32:31.088924+00:00"
-    },
-    {
-      "main_risk": "The morphology signal may fail calibration or add no decision value beyond simple laboratory and severity scores.",
-      "next_test": "Run blinded measurement reliability testing and locked external validation with calibration and decision-curve comparisons.",
-      "opponent": 137,
-      "outcome": "win",
-      "reason": "The ruptured-hepatocellular-carcinoma problem offers a direct external-validation path with near-term clinical relevance and clearer endpoints, whereas autonomic monitoring requires reliable postoperative measurements, extensive confounding control, and a less established rehabilitation decision pathway.",
-      "target": 135,
-      "timestamp": "2026-11-14T22:32:31.088976+00:00"
-    },
-    {
-      "main_risk": "The target-engagement profile may not generalize across lineage and co-mutation contexts or explain viability response.",
-      "next_test": "Measure engagement, pathway suppression, and viability in a small blinded panel of mutation-defined models before undertaking resistance evolution.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "Mutation-specific target engagement could have broad mechanistic impact, but it requires several linked assays, causal interpretation across genetic backgrounds, and lengthy resistance experiments. The HCC project has a more bounded question, available clinical endpoint, and earlier stop-or-pivot evidence.",
-      "target": 135,
-      "timestamp": "2026-11-14T22:32:31.088986+00:00"
-    },
-    {
-      "main_risk": "The spatial tunnel classifier may add no calibrated predictive value beyond tunnel burden, histology, and clinical covariates.",
-      "next_test": "Apply a locked spatial classifier to a patient-level pretreatment cohort receiving standardized therapy and compare it with clinical and composition-only baselines.",
-      "opponent": 9,
-      "outcome": "win",
-      "reason": "External validation of the HCC score is more immediately testable and clinically actionable. The hidradenitis project has promising biological specificity but depends on reproducible spatial states, adequate pretreatment cohorts, response heterogeneity, and evidence that inferred pathway states are actionable rather than correlational.",
-      "target": 135,
-      "timestamp": "2026-11-14T22:32:31.088998+00:00"
-    },
-    {
-      "main_risk": "The HCC morphology measurement or score may not transport across institutions and imaging workflows.",
-      "next_test": "Perform blinded duplicate readings followed by locked external validation against laboratory-only, MELD, and Child-Pugh baselines.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "The HCC problem addresses a credible emergency precision-medicine need and can be resolved through independent patient-cohort validation. The fibrosis project is dependent on animal-level replication, spatial-niche reproducibility, and uncertain translation from bazedoxifene-treated murine lesions to human disease.",
-      "target": 135,
-      "timestamp": "2026-11-14T22:32:31.089005+00:00"
-    },
-    {
       "main_risk": "Incident cardiovascular outcomes may be too sparse or confounded by site, imaging quality, and population differences to demonstrate reproducible incremental value.",
       "next_test": "Compare locked clinical-only, fundus-only, OCT/OCTA-only, and combined models in an independent patient-level held-out cohort, emphasizing calibration and net benefit.",
       "opponent": 136,
@@ -2699,6 +2654,51 @@
       "reason": "The Caco-2 resistance project can test prospective predictions against strong simple baselines in a controlled factorial experiment, with informative results even if the favored transfer hypothesis fails. The osteosarcoma proposal has greater direct clinical relevance but requires a difficult multicenter longitudinal dataset and depends on ctDNA detectability.",
       "target": 110,
       "timestamp": "2026-12-10T09:47:11.783091+00:00"
+    },
+    {
+      "main_risk": "Enough patient-linked paired iCCA samples may not be available to measure treatment-associated state change.",
+      "next_test": "Check available paired pretreatment/on-treatment specimens and test whether a prespecified lineage shift remains after accounting for composition and sampling region.",
+      "opponent": 107,
+      "outcome": "win",
+      "reason": "The iCCA question is narrower and more biologically anchored; the flux proposal depends on identifiable tracer measurements and transport across multiple sampling contexts, platforms, and potentially cancer types.",
+      "target": 163,
+      "timestamp": "2026-12-11T05:57:10.978127+00:00"
+    },
+    {
+      "main_risk": "Enough paired iCCA specimens with treatment and response data may not be accessible.",
+      "next_test": "In available paired iCCA specimens, test for a reproducible patient-level lineage shift beyond composition and sampling variation.",
+      "opponent": 44,
+      "outcome": "win",
+      "reason": "The iCCA proposal asks a more focused biological question, while the CAIX imaging proposal stacks risks in signal specificity, early prediction, and cross-tumor and scanner reproducibility.",
+      "target": 163,
+      "timestamp": "2026-12-11T05:57:10.978149+00:00"
+    },
+    {
+      "main_risk": "Human iCCA tissue may not capture a reproducible pharmacologic lineage shift.",
+      "next_test": "Test a locked lineage program in available paired iCCA samples, controlling for cell composition and sampling region.",
+      "opponent": 125,
+      "outcome": "win",
+      "reason": "The iCCA proposal has a clearer mechanistic anchor and an earlier discriminating test; the osteoarthritis proposal combines a prospective intervention with uncertain tissue relevance and multimodal incremental value.",
+      "target": 163,
+      "timestamp": "2026-12-11T05:57:10.978159+00:00"
+    },
+    {
+      "main_risk": "Co-culture interventions may not identify paracrine effects independently of target depletion or cell survival.",
+      "next_test": "Compare mono-culture, conditioned-medium, transwell, contact, and target-depletion conditions in independent preparations, measuring neighboring-cell state and viability.",
+      "opponent": 94,
+      "outcome": "loss",
+      "reason": "The astrocyte proposal offers experimentally controllable conditions to separate direct, paracrine, and compositional effects, with useful mechanistic outcomes even if model-based extrapolation fails. The iCCA proposal depends on access to rare paired clinical samples.",
+      "target": 163,
+      "timestamp": "2026-12-11T05:57:10.978166+00:00"
+    },
+    {
+      "main_risk": "An independent longitudinal cohort with compatible treatment, immune profiling, and outcome data may not be available.",
+      "next_test": "Inventory independent cohorts, then test repeatability and a locked compact state score against one prespecified outcome and clinical baseline in patient- and site-held-out data.",
+      "opponent": 22,
+      "outcome": "loss",
+      "reason": "The MS proposal builds on an already observed therapy-responsive immune state and targets transportability for a defined clinical use; the iCCA proposal has more preliminary uncertainty about whether drug treatment produces the proposed human tissue state change at all.",
+      "target": 163,
+      "timestamp": "2026-12-11T05:57:10.978173+00:00"
     }
   ],
   "k_factor": 24,
@@ -2768,9 +2768,9 @@
     },
     "107": {
       "draws": 0,
-      "games": 11,
-      "losses": 9,
-      "rating": 1419.38,
+      "games": 12,
+      "losses": 10,
+      "rating": 1407.4,
       "wins": 2
     },
     "108": {
@@ -2908,9 +2908,9 @@
     },
     "125": {
       "draws": 0,
-      "games": 11,
-      "losses": 9,
-      "rating": 1421.6,
+      "games": 12,
+      "losses": 10,
+      "rating": 1410.36,
       "wins": 2
     },
     "126": {
@@ -3188,10 +3188,10 @@
     },
     "163": {
       "draws": 0,
-      "games": 7,
-      "losses": 7,
-      "rating": 1420.03,
-      "wins": 0
+      "games": 12,
+      "losses": 9,
+      "rating": 1428.56,
+      "wins": 3
     },
     "17": {
       "draws": 0,
@@ -3230,10 +3230,10 @@
     },
     "22": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 13,
-      "rating": 1413.23,
-      "wins": 6
+      "rating": 1426.21,
+      "wins": 7
     },
     "23": {
       "draws": 0,
@@ -3398,9 +3398,9 @@
     },
     "44": {
       "draws": 0,
-      "games": 23,
-      "losses": 15,
-      "rating": 1418.91,
+      "games": 24,
+      "losses": 16,
+      "rating": 1407.36,
       "wins": 8
     },
     "45": {
@@ -3783,10 +3783,10 @@
     },
     "94": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 11,
-      "rating": 1418.18,
-      "wins": 4
+      "rating": 1431.44,
+      "wins": 5
     },
     "95": {
       "draws": 0,
