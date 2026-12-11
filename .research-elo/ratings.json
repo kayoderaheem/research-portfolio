@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Incident cardiovascular outcomes may be too sparse or confounded by site, imaging quality, and population differences to demonstrate reproducible incremental value.",
-      "next_test": "Compare locked clinical-only, fundus-only, OCT/OCTA-only, and combined models in an independent patient-level held-out cohort, emphasizing calibration and net benefit.",
-      "opponent": 136,
-      "outcome": "loss",
-      "reason": "Retinal imaging has broader potential prevention impact and a strong clinical baseline, with patient-level external validation and decision-curve testing explicitly defined.",
-      "target": 137,
-      "timestamp": "2026-11-15T06:44:08.714919+00:00"
-    },
-    {
-      "main_risk": "Target engagement may not explain response once lineage, exposure, co-mutations, and downstream bypass are accounted for, while resistance mechanisms require a long readout.",
-      "next_test": "Run a focused, blinded panel of mutation-defined models measuring engagement, pathway suppression, and viability under matched exposure, with genetic-background-held-out evaluation.",
-      "opponent": 55,
-      "outcome": "loss",
-      "reason": "Mutation-specific target engagement offers a more generalizable mechanistic and precision-medicine contribution, with orthogonal biochemical, pathway, viability, and resistance readouts and useful outcomes if the favored mechanism fails.",
-      "target": 137,
-      "timestamp": "2026-11-15T06:44:08.714937+00:00"
-    },
-    {
-      "main_risk": "Autonomic measurements may be poorly repeatable or primarily encode medication, rhythm, surgery, pain, or care-intensity confounding.",
-      "next_test": "Assess repeatability, missingness, and incremental held-out calibration and net benefit beyond standard postoperative clinical and functional variables.",
-      "opponent": 9,
-      "outcome": "win",
-      "reason": "Autonomic monitoring has a clearer decision-oriented anchor, more direct clinical relevance, and a cheaper early test; the hidradenitis proposal depends on reproducible spatial states, heterogeneous treatment, and mechanistic actionability.",
-      "target": 137,
-      "timestamp": "2026-11-15T06:44:08.714946+00:00"
-    },
-    {
-      "main_risk": "The apparent transition may simply reflect macrophage abundance, tumor burden, interferon exposure, or sampling rather than an independent causal state.",
-      "next_test": "Profile paired baseline and early on-treatment biopsies in a blinded patient cohort and test whether a locked transition score predicts response beyond composition and clinical baselines.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "DOK3-CARD9 macrophage transitions could reveal a reversible, treatment-linked resistance mechanism with substantial therapeutic leverage and orthogonal spatial, longitudinal, and perturbation validation.",
-      "target": 137,
-      "timestamp": "2026-11-15T06:44:08.714953+00:00"
-    },
-    {
-      "main_risk": "Autonomic signal may fail reliability or add no decision value beyond standard postoperative assessment.",
-      "next_test": "Measure repeatability and incremental patient-level decision value of autonomic indices in a held-out postoperative cohort using prespecified rehabilitation thresholds.",
-      "opponent": 65,
-      "outcome": "win",
-      "reason": "Autonomic recovery monitoring offers a more clinically consequential and transferable decision problem, whereas the fibrosis proposal is anchored to a murine model and a single drug with uncertain human relevance.",
-      "target": 137,
-      "timestamp": "2026-11-15T06:44:08.714962+00:00"
-    },
-    {
       "main_risk": "The retinal modalities may add no reproducible calibrated net benefit beyond established clinical risk factors.",
       "next_test": "Lock the clinical baseline and compare fundus, OCT/OCTA, and combined models in a patient-level held-out cohort using calibration and decision curves.",
       "opponent": 55,
@@ -2699,6 +2654,51 @@
       "reason": "The MS proposal builds on an already observed therapy-responsive immune state and targets transportability for a defined clinical use; the iCCA proposal has more preliminary uncertainty about whether drug treatment produces the proposed human tissue state change at all.",
       "target": 163,
       "timestamp": "2026-12-11T05:57:10.978173+00:00"
+    },
+    {
+      "main_risk": "An independent cohort may not support a reliable, non-circular test of clinically consequential mixed pathology.",
+      "next_test": "Audit independent-cohort access and outcome follow-up, then compare clinical-plus-PET with clinical-plus-PET-plus-WMH using a prespecified cognitive endpoint.",
+      "opponent": 165,
+      "outcome": "loss",
+      "reason": "The PET-plus-MRI question has a focused incremental-value comparison, a locked external-cohort test, and a defined research-stratification use. The desmoid proposal relies on a small cohort and several blood modalities whose independent contribution is uncertain.",
+      "target": 164,
+      "timestamp": "2026-12-11T23:41:06.233984+00:00"
+    },
+    {
+      "main_risk": "There may be too few independently adjudicable post-landmark events for external evaluation.",
+      "next_test": "Audit timestamps, endpoint components, event counts, and independent-cohort availability before fitting any model.",
+      "opponent": 166,
+      "outcome": "loss",
+      "reason": "The anthracycline project addresses a direct monitoring decision and makes the key timing and incorporation-bias problems testable early. Its existing 150-patient cohort offers a concrete starting point, whereas the desmoid proposal also depends on an unconfirmed independent cohort.",
+      "target": 164,
+      "timestamp": "2026-12-11T23:41:06.234003+00:00"
+    },
+    {
+      "main_risk": "The reported desmoid immune associations may not replicate at the patient level or add value beyond clinical features.",
+      "next_test": "Check independent-cohort availability and assay completeness, then test prespecified patient-level association directions against a clinical-only baseline.",
+      "opponent": 162,
+      "outcome": "win",
+      "reason": "The desmoid proposal has a larger prospective starting cohort and a more accessible blood-based question; the esophageal signal comes from only seven samples and depends on reproducible spatial-state measurements.",
+      "target": 164,
+      "timestamp": "2026-12-11T23:41:06.234017+00:00"
+    },
+    {
+      "main_risk": "The organoid sensitivity score may not reproducibly reflect patient response to the administered regimen.",
+      "next_test": "For the desmoid study, audit independent-cohort eligibility and outcomes; for organoids, first measure blinded within-patient assay repeatability.",
+      "opponent": 155,
+      "outcome": "loss",
+      "reason": "The desmoid project has a nearer-term path to testing its anchor, while the organoid proposal requires regimen-matched assays, attributable patient outcomes, and evidence of transport across population and protocol contexts. The cited population differences do not establish treatment-response differences.",
+      "target": 164,
+      "timestamp": "2026-12-11T23:41:06.234024+00:00"
+    },
+    {
+      "main_risk": "Photon-counting CT’s detection advantage may not improve patient-level decisions without unacceptable false positives.",
+      "next_test": "Run a blinded, patient-level multi-reader comparison under matched protocols, recording treatment-plan changes and false-positive management changes.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging proposal directly tests whether additional detection changes treatment decisions, with a clear way to avoid routine adoption if it does not. Its negative result could still guide practice; the desmoid proposal has substantial external-validation and assay-transfer uncertainty.",
+      "target": 164,
+      "timestamp": "2026-12-11T23:41:06.234032+00:00"
     }
   ],
   "k_factor": 24,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 6,
-      "rating": 1498.61,
-      "wins": 6
+      "rating": 1509.88,
+      "wins": 7
     },
     "134": {
       "draws": 0,
@@ -3132,10 +3132,10 @@
     },
     "155": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 5,
-      "rating": 1498.83,
-      "wins": 5
+      "rating": 1510.5,
+      "wins": 6
     },
     "156": {
       "draws": 0,
@@ -3181,9 +3181,9 @@
     },
     "162": {
       "draws": 0,
-      "games": 12,
-      "losses": 6,
-      "rating": 1499.04,
+      "games": 13,
+      "losses": 7,
+      "rating": 1486.26,
       "wins": 6
     },
     "163": {
@@ -3192,6 +3192,27 @@
       "losses": 9,
       "rating": 1428.56,
       "wins": 3
+    },
+    "164": {
+      "draws": 0,
+      "games": 5,
+      "losses": 4,
+      "rating": 1466.25,
+      "wins": 1
+    },
+    "165": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.0,
+      "wins": 1
+    },
+    "166": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1511.59,
+      "wins": 1
     },
     "17": {
       "draws": 0,
