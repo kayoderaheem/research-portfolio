@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The retinal modalities may add no reproducible calibrated net benefit beyond established clinical risk factors.",
-      "next_test": "Lock the clinical baseline and compare fundus, OCT/OCTA, and combined models in a patient-level held-out cohort using calibration and decision curves.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "Retinal imaging has a clearer six-month decision study, stronger leakage-resistant validation plan, and an inexpensive held-out test that can directly support continuation or stopping. The mutation-engagement project is more mechanistically ambitious but depends on several linked assay, causal, and resistance assumptions.",
-      "target": 136,
-      "timestamp": "2026-11-15T16:25:21.077445+00:00"
-    },
-    {
-      "main_risk": "Retinal features may reflect prevalent disease, demographics, or site-specific imaging rather than future cardiovascular risk.",
-      "next_test": "Run the prespecified patient-level held-out comparison of clinical-only versus ocular-augmented models, emphasizing net benefit and calibration.",
-      "opponent": 137,
-      "outcome": "win",
-      "reason": "Retinal imaging addresses a broader prevention question with established clinical baselines, clearer outcome timing, and stronger external-validation potential. Autonomic monitoring has greater measurement and confounding risk, and its rehabilitation endpoint and decision pathway are less established.",
-      "target": 136,
-      "timestamp": "2026-11-15T16:25:21.077464+00:00"
-    },
-    {
-      "main_risk": "Ocular imaging may improve prediction metrics without producing reproducible treatment-threshold benefit across sites.",
-      "next_test": "Perform the locked clinical-only, modality-specific, and combined comparison in an external or site-held-out cohort with prespecified decision thresholds.",
-      "opponent": 133,
-      "outcome": "win",
-      "reason": "Retinal imaging offers a more generalizable incremental-risk question and a cheaper early test. Photon-counting CT requires protocol matching, reliable reference mapping, treatment-board decision changes, and cross-scanner transportability before its technical advantage becomes clinically meaningful.",
-      "target": 136,
-      "timestamp": "2026-11-15T16:25:21.077472+00:00"
-    },
-    {
-      "main_risk": "The apparent transitions may be model-specific stress or clonal-selection effects rather than reproducible causal predictors of resistance.",
-      "next_test": "Profile matched pretreatment and early on-treatment samples from independent donors and test a locked transition score against later regrowth.",
-      "opponent": 7,
-      "outcome": "loss",
-      "reason": "KRAS-induced state transitions offer substantially greater discovery value and a differentiated mechanistic anchor, with informative outcomes available from donor-level reproducibility, temporal precedence, and perturbation tests even if the favored transition fails. Retinal imaging is more tractable but is primarily an incremental validation question.",
-      "target": 136,
-      "timestamp": "2026-11-15T16:25:21.077478+00:00"
-    },
-    {
-      "main_risk": "Congestion measurements may not add reproducible exposure or pharmacodynamic information beyond routine renal, hepatic, severity, and dose variables.",
-      "next_test": "Conduct a one-drug prospective pilot with serial congestion measures and timed concentrations, comparing incremental calibrated performance with routine-care variables.",
-      "opponent": 130,
-      "outcome": "win",
-      "reason": "Retinal imaging has a clearer clinical baseline, simpler early decision test, and broader potential use. Congestion-aware drug exposure modeling is highly drug-specific and depends on intensive sampling, causal separation from illness severity, measurement feasibility, and external transportability.",
-      "target": 136,
-      "timestamp": "2026-11-15T16:25:21.077485+00:00"
-    },
-    {
       "main_risk": "A suitable multi-site DCM cohort with adjudicated arrhythmic outcomes and reliable genotype/CMR data may not be available.",
       "next_test": "Run the locked 10-week site-held-out ablation study comparing clinical-LVEF, CMR, genotype, and multimodal models.",
       "opponent": 127,
@@ -2699,6 +2654,51 @@
       "reason": "The imaging proposal directly tests whether additional detection changes treatment decisions, with a clear way to avoid routine adoption if it does not. Its negative result could still guide practice; the desmoid proposal has substantial external-validation and assay-transfer uncertainty.",
       "target": 164,
       "timestamp": "2026-12-11T23:41:06.234032+00:00"
+    },
+    {
+      "main_risk": "An eligible independent CT cohort may not exist or radiomic features may not reproduce across scanners and readers.",
+      "next_test": "Audit an independent CT cohort for eligible patients, preoperative scans, clinical predictors, and resection histology; test blinded feature and segmentation reproducibility before model comparison.",
+      "opponent": 168,
+      "outcome": "win",
+      "reason": "The CT study has a focused, bounded decision and a relatively direct external-cohort test against clinical-only and simple imaging baselines. Urine DNA addresses a meaningful burden, but safe cystoscopy deferral depends on assay and cohort harmonization plus a stringent high-grade recurrence sensitivity threshold.",
+      "target": 167,
+      "timestamp": "2026-12-12T14:53:36.529071+00:00"
+    },
+    {
+      "main_risk": "The independent CT cohort may lack sufficient eligible cases or consistent histology labels.",
+      "next_test": "Inventory the independent CT cohort and verify patient-level eligibility, predictor timing, and endpoint coverage before examining model performance.",
+      "opponent": 169,
+      "outcome": "loss",
+      "reason": "The CT proposal is more narrowly anchored and tests a concrete incremental decision value with a shorter, simpler validation chain. The myeloma study requires aligned imaging, cytogenetic, clinical, and progression data at diagnosis, creating more ways for feasibility or missingness to undermine the test.",
+      "target": 167,
+      "timestamp": "2026-12-12T14:53:36.529093+00:00"
+    },
+    {
+      "main_risk": "The CT radiomic signal may be unstable across acquisition protocols or add no value beyond clinical predictors.",
+      "next_test": "Check independent-cohort availability and run blinded segmentation and feature-stability analyses before the locked clinical-only versus clinical-plus-radiomics comparison.",
+      "opponent": 117,
+      "outcome": "loss",
+      "reason": "The gastric-cancer transitions could yield broader biological insight, but the proposal depends on paired patient samples under relevant therapy, valid separation of state change from cell loss or proliferation, and external patient-level replication. The CT question offers a more contained six-month test of whether a defined prediction changes a specific review decision.",
+      "target": 167,
+      "timestamp": "2026-12-12T14:53:36.529101+00:00"
+    },
+    {
+      "main_risk": "Congestion measurements may track illness severity or treatment intensity rather than add reproducible information about drug exposure or response.",
+      "next_test": "Run a one-drug feasibility pilot with repeated, timed drug concentrations and congestion measures; compare the prespecified exposure target against routine clinical, laboratory, dose, and fluid-balance baselines.",
+      "opponent": 130,
+      "outcome": "loss",
+      "reason": "The congestion project could reveal a mechanistically informative, drug-specific exposure relationship and has a prospective pilot that can test it directly. The CT project is more bounded, but its impact is limited to a review decision; the congestion study has greater potential scientific and clinical reach if the association is real, provided it commits to one drug and one decision.",
+      "target": 167,
+      "timestamp": "2026-12-12T14:53:36.529106+00:00"
+    },
+    {
+      "main_risk": "The apparent radiomic contribution may reflect acquisition or segmentation differences rather than transportable information beyond clinical predictors.",
+      "next_test": "Verify an independent eligible CT cohort and assess feature reproducibility across scanners and readers before testing decision value against the locked clinical baseline.",
+      "opponent": 133,
+      "outcome": "win",
+      "reason": "The CT radiomics question has a clearer external-validation path and a less demanding measurement chain. The photon-counting CT proposal requires matched protocols, independent lesion reference, multi-site access, and evidence that added detection changes treatment decisions without harmful false positives.",
+      "target": 167,
+      "timestamp": "2026-12-12T14:53:36.529115+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,10 +2845,10 @@
     },
     "117": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 9,
-      "rating": 1498.24,
-      "wins": 9
+      "rating": 1510.29,
+      "wins": 10
     },
     "118": {
       "draws": 0,
@@ -2950,10 +2950,10 @@
     },
     "130": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 7,
-      "rating": 1504.44,
-      "wins": 7
+      "rating": 1515.86,
+      "wins": 8
     },
     "131": {
       "draws": 0,
@@ -2971,9 +2971,9 @@
     },
     "133": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1509.88,
+      "games": 14,
+      "losses": 7,
+      "rating": 1496.72,
       "wins": 7
     },
     "134": {
@@ -3212,6 +3212,27 @@
       "games": 1,
       "losses": 0,
       "rating": 1511.59,
+      "wins": 1
+    },
+    "167": {
+      "draws": 0,
+      "games": 5,
+      "losses": 3,
+      "rating": 1489.28,
+      "wins": 2
+    },
+    "168": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
+    },
+    "169": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.41,
       "wins": 1
     },
     "17": {
