@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An independent HCC cohort with reliable pretreatment imaging and complete 30-day follow-up may be unavailable or too selected.",
-      "next_test": "Apply the frozen score and protrusion measurement to an independent cohort, first checking measurement reliability and calibration against laboratory-only and established severity baselines.",
-      "opponent": 131,
-      "outcome": "win",
-      "reason": "HCC validation has a clearer locked anchor, objective outcome, strong comparators, and a cheaper decisive external test; tarsal tunnel depends on a difficult non-circular reference standard and operator/site transportability.",
-      "target": 135,
-      "timestamp": "2026-11-16T06:42:55.544589+00:00"
-    },
-    {
-      "main_risk": "Tumor protrusion may not be reproducible across imaging protocols and institutions.",
-      "next_test": "Run blinded duplicate protrusion measurements and locked external validation against laboratory-only, MELD, and Child-Pugh baselines.",
-      "opponent": 78,
-      "outcome": "loss",
-      "reason": "HCC offers a focused, clinically relevant transportability question with a direct early readout, whereas airway assessment bundles several high-risk modalities, an operationally difficult endpoint, and substantial subgroup and workflow uncertainty.",
-      "target": 135,
-      "timestamp": "2026-11-16T06:42:55.544626+00:00"
-    },
-    {
-      "main_risk": "CD44v9 perturbation may reveal a genuinely reversible resistance mechanism across donors, making the higher-upside project more valuable than the validation study.",
-      "next_test": "Before committing to extensive co-culture work, test orthogonal CD44v9 perturbation, rescue, and treatment interaction across at least six independent donor models.",
-      "opponent": 108,
-      "outcome": "win",
-      "reason": "The CD44v9 project has higher discovery upside but requires several linked assumptions about marker causality, perturbation specificity, model fidelity, and donor replication. HCC is more likely to produce a decisive six-month result with meaningful clinical calibration information.",
-      "target": 135,
-      "timestamp": "2026-11-16T06:42:55.544638+00:00"
-    },
-    {
-      "main_risk": "AI-ECG may provide substantial incremental value specifically in clinically discordant or artifact-prone cases, which aggregate validation could miss.",
-      "next_test": "Perform a blinded, patient- and encounter-level comparison in discordant and artifact-prone cases, using net benefit and missed-occlusion rates rather than AUC alone.",
-      "opponent": 126,
-      "outcome": "win",
-      "reason": "AI-ECG could have broad utility, but its proposal carries high risks in endpoint adjudication, artifact robustness, transportability, and workflow consequences. HCC has a narrower but better-specified problem and a more credible early decision.",
-      "target": 135,
-      "timestamp": "2026-11-16T06:42:55.544647+00:00"
-    },
-    {
-      "main_risk": "The HCC score may fail transportability because protrusion measurement or case mix is center-specific.",
-      "next_test": "Lock the measurement and score, then evaluate reliability, calibration, and net benefit in an independent cohort against laboratory-only and established severity baselines.",
-      "opponent": 104,
-      "outcome": "win",
-      "reason": "The HCC project is the stronger current investment because it has a concrete external-validation target, objective outcome, and straightforward stop rule. The sex-stratified project is broader but underspecified across tumor types, regimens, assays, and cohorts, with likely subgroup-power and confounding problems.",
-      "target": 135,
-      "timestamp": "2026-11-16T06:42:55.544655+00:00"
-    },
-    {
       "main_risk": "Functional measurements may add no independent, transportable information beyond genotype and ECG phenotype.",
       "next_test": "Blind established controls and selected variants, then compare nested functional-plus-ECG models with genotype-plus-ECG baselines for reproducibility and calibration.",
       "opponent": 121,
@@ -2699,6 +2654,51 @@
       "reason": "The gastric transition project could produce valuable discovery, but requires paired patient samples and must distinguish true state transitions from survival, proliferation, and batch effects before linking them to residual disease. The cardiac project has a more immediate, bounded test tied to a defined monitoring decision.",
       "target": 166,
       "timestamp": "2026-12-13T05:59:25.301158+00:00"
+    },
+    {
+      "main_risk": "Radiomic features may not reproduce across scanners and readers or add decision value beyond clinical and simple CT measures.",
+      "next_test": "Check eligibility of an independent cohort, assess feature stability across scanners and readers, then compare locked clinical-only and clinical-plus-radiomics models at the prespecified review threshold.",
+      "opponent": 167,
+      "outcome": "loss",
+      "reason": "CT radiomics has a reported multicenter external-cohort signal and a bounded test of whether it changes a specific review decision. The urine-DNA proposal has a compelling safety-focused use but depends more on assay and cohort harmonization.",
+      "target": 168,
+      "timestamp": "2026-12-13T21:51:50.631587+00:00"
+    },
+    {
+      "main_risk": "An independent urine-DNA cohort with linked clinical, cytology, cystoscopy, and adjudicated recurrence data may not be available.",
+      "next_test": "Audit candidate cohort completeness and assay metadata before running a patient-level comparison against clinical risk plus cytology.",
+      "opponent": 162,
+      "outcome": "win",
+      "reason": "The urine-DNA question is tied to a concrete surveillance decision and prespecified safety constraint. The esophageal proposal starts from a seven-sample hypothesis and additionally depends on reproducible state definitions, adequate spatial sampling, and independent patient-level replication.",
+      "target": 168,
+      "timestamp": "2026-12-13T21:51:50.631610+00:00"
+    },
+    {
+      "main_risk": "Urine tumor DNA may add no useful information beyond clinical risk and cytology, or its apparent value may depend on assay and collection differences.",
+      "next_test": "Inventory an independent longitudinal cohort for linked urine-DNA, cytology, risk, cystoscopy, and pathology data; if adequate, run the locked incremental-value pilot.",
+      "opponent": 133,
+      "outcome": "win",
+      "reason": "Urine-DNA de-escalation tests a direct, safety-constrained clinical decision with a relatively early patient-level readout. The photon-counting CT proposal requires matched multimodality data, protocol control, and evidence that detection changes treatment decisions across sites.",
+      "target": 168,
+      "timestamp": "2026-12-13T21:51:50.631617+00:00"
+    },
+    {
+      "main_risk": "The required independent NMIBC cohort may lack complete molecular and outcome data or sufficient harmonization.",
+      "next_test": "Verify independent-cohort completeness and patient-level linkage before testing urine DNA against the clinical-plus-cytology baseline.",
+      "opponent": 109,
+      "outcome": "win",
+      "reason": "The NMIBC proposal has a defined population, comparator, and actionable decision. The genome-resistance proposal spans cancer types, treatments, assays, and outcome definitions, making a reliable incremental response test harder to anchor within six months.",
+      "target": 168,
+      "timestamp": "2026-12-13T21:51:50.631621+00:00"
+    },
+    {
+      "main_risk": "Urine DNA may not improve the cystoscopy-deferral trade-off while preserving sensitivity for high-grade recurrence.",
+      "next_test": "First audit whether an independent cohort supports the prespecified endpoint and safety threshold; then test incremental value at the patient level against clinical risk plus cytology.",
+      "opponent": 115,
+      "outcome": "win",
+      "reason": "The urine-DNA project offers a clearer six-month path to a clinically interpretable decision test. The pancreatic proposal relies on a chain of uncertain assumptions about spatial measurement, MYC-specific response, fibroblast context, and matched patient-derived functional assays.",
+      "target": 168,
+      "timestamp": "2026-12-13T21:51:50.631625+00:00"
     }
   ],
   "k_factor": 24,
@@ -2782,9 +2782,9 @@
     },
     "109": {
       "draws": 0,
-      "games": 18,
-      "losses": 10,
-      "rating": 1477.14,
+      "games": 19,
+      "losses": 11,
+      "rating": 1465.95,
       "wins": 8
     },
     "11": {
@@ -2831,9 +2831,9 @@
     },
     "115": {
       "draws": 0,
-      "games": 10,
-      "losses": 6,
-      "rating": 1476.89,
+      "games": 11,
+      "losses": 7,
+      "rating": 1466.09,
       "wins": 4
     },
     "116": {
@@ -2971,9 +2971,9 @@
     },
     "133": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1496.72,
+      "games": 15,
+      "losses": 8,
+      "rating": 1484.43,
       "wins": 7
     },
     "134": {
@@ -3181,9 +3181,9 @@
     },
     "162": {
       "draws": 0,
-      "games": 13,
-      "losses": 7,
-      "rating": 1486.26,
+      "games": 14,
+      "losses": 8,
+      "rating": 1473.91,
       "wins": 6
     },
     "163": {
@@ -3216,17 +3216,17 @@
     },
     "167": {
       "draws": 0,
-      "games": 5,
+      "games": 6,
       "losses": 3,
-      "rating": 1489.28,
-      "wins": 2
+      "rating": 1501.24,
+      "wins": 3
     },
     "168": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
-      "wins": 0
+      "games": 6,
+      "losses": 2,
+      "rating": 1522.67,
+      "wins": 4
     },
     "169": {
       "draws": 0,
