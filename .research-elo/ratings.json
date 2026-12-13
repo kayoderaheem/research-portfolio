@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "A suitable multi-site DCM cohort with adjudicated arrhythmic outcomes and reliable genotype/CMR data may not be available.",
-      "next_test": "Run the locked 10-week site-held-out ablation study comparing clinical-LVEF, CMR, genotype, and multimodal models.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "DCM offers clearer near-term clinical value, a defined decision threshold, and a cheaper retrospective test with strong patient-level validation. The urine project depends on several unvalidated assays and cross-site technical stability.",
-      "target": 132,
-      "timestamp": "2026-11-15T22:55:34.814332+00:00"
-    },
-    {
-      "main_risk": "CMR fibrosis and genotype may add no reproducible decision value beyond clinical severity and LVEF.",
-      "next_test": "Perform the prespecified patient-level, site-held-out ablation study with calibration and ICD-threshold net benefit.",
-      "opponent": 136,
-      "outcome": "loss",
-      "reason": "The DCM problem has a more specific intervention decision, stronger evidence readiness, and a clearer incremental-value test. Retinal prediction faces greater uncertainty about incident outcomes, imaging transportability, and actionable utility.",
-      "target": 132,
-      "timestamp": "2026-11-15T22:55:34.814352+00:00"
-    },
-    {
-      "main_risk": "The available DCM data may be too heterogeneous or treatment-selected to support transportable outcome modeling.",
-      "next_test": "Evaluate incremental net benefit and calibration of CMR and genotype in held-out sites before pursuing prospective work.",
-      "opponent": 39,
-      "outcome": "win",
-      "reason": "DCM provides credible patient value and a relatively inexpensive early validation path. The perturbation project is broader but requires several high-risk assumptions about state identifiability, extrapolation, and prospective assay generation.",
-      "target": 132,
-      "timestamp": "2026-11-15T22:55:34.814361+00:00"
-    },
-    {
-      "main_risk": "The pancreatic trial may provide uniquely randomized, clinically relevant data that make its treatment-effect question more decision-relevant than the DCM cohort.",
-      "next_test": "First verify sample size and subgroup power for treatment-interaction estimation, then compare a locked signature against clinical and molecular baselines.",
-      "opponent": 2,
-      "outcome": "loss",
-      "reason": "DCM has a clearer scientific anchor and earlier readout, while the pancreatic project requires adequately powered treatment-interaction estimates, harmonized multimodal data, and independent institutional validation.",
-      "target": 132,
-      "timestamp": "2026-11-15T22:55:34.814368+00:00"
-    },
-    {
-      "main_risk": "The DCM cohort may lack sufficient independent sites or standardized measurements for credible transportability testing.",
-      "next_test": "Run the locked multimodal DCM ablation analysis with site-held-out calibration and decision curves.",
-      "opponent": 87,
-      "outcome": "loss",
-      "reason": "DCM combines clearer clinical impact with a cheaper, actionable early test. Spatial virtual-cell work has broad technological upside but depends on difficult identifiability, context extrapolation, and prospective perturbation validation.",
-      "target": 132,
-      "timestamp": "2026-11-15T22:55:34.814377+00:00"
-    },
-    {
       "main_risk": "An independent HCC cohort with reliable pretreatment imaging and complete 30-day follow-up may be unavailable or too selected.",
       "next_test": "Apply the frozen score and protrusion measurement to an independent cohort, first checking measurement reliability and calibration against laboratory-only and established severity baselines.",
       "opponent": 131,
@@ -2699,6 +2654,51 @@
       "reason": "The CT radiomics question has a clearer external-validation path and a less demanding measurement chain. The photon-counting CT proposal requires matched protocols, independent lesion reference, multi-site access, and evidence that added detection changes treatment decisions without harmful false positives.",
       "target": 167,
       "timestamp": "2026-12-12T14:53:36.529115+00:00"
+    },
+    {
+      "main_risk": "Whether the cardiac cohort has enough independently adjudicated events and usable pre-landmark measurements for a leakage-resistant evaluation.",
+      "next_test": "Audit timestamps, endpoint components, event counts, modality completeness, and external-cohort access; only then run patient-level comparisons against clinical-plus-dose baselines.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "Pre-event monitoring has a clearer patient-facing use and a plausible near-term test in the described cohort. The spatial project could yield a broadly useful framework, but predicting effects across both unseen perturbations and unseen contexts depends on difficult identifiability and reproducibility assumptions.",
+      "target": 166,
+      "timestamp": "2026-12-13T05:59:25.301111+00:00"
+    },
+    {
+      "main_risk": "Whether an adequately powered independent evaluation can avoid reusing predictor measurements in the cardiac dysfunction endpoint.",
+      "next_test": "Audit the cardiac cohort’s predictor and outcome timestamps, adjudication feasibility, event count, and external-cohort availability before modeling.",
+      "opponent": 165,
+      "outcome": "win",
+      "reason": "Anthracycline monitoring escalation is a more direct potential clinical action than research-trial stratification, and its proposal offers a near-term test of whether the apparent gain survives temporal separation and independent endpoint adjudication. The MRI project also requires evidence that imaging strata predict consequential longitudinal differences.",
+      "target": 166,
+      "timestamp": "2026-12-13T05:59:25.301137+00:00"
+    },
+    {
+      "main_risk": "Whether cardiac dysfunction can be independently adjudicated with enough events after excluding measurements that define the outcome.",
+      "next_test": "Check landmark alignment, independent endpoint criteria, event count, and external data availability; proceed only to patient-level nested modality ablations if these pass.",
+      "opponent": 169,
+      "outcome": "win",
+      "reason": "The cardiac project ties prediction to a specific monitoring response and proposes an early check for timing and incorporation bias. The myeloma proposal itself notes modest prior incremental discrimination without a demonstrated link to decisions, making the PET-CT value uncertain.",
+      "target": 166,
+      "timestamp": "2026-12-13T05:59:25.301147+00:00"
+    },
+    {
+      "main_risk": "Whether the cardiac cohort supports transportable validation rather than an underpowered single-center result.",
+      "next_test": "Audit cardiac event counts, pre-event modality completeness, and independent-cohort access; estimate leakage-free incremental value over clinical-plus-dose.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The cardiac question has a more bounded early falsification path and a defined monitoring use. The organoid project depends on assay repeatability, regimen-matched treatment records, and cross-institution population transport, with key feasibility readouts extending beyond the six-month investment window.",
+      "target": 166,
+      "timestamp": "2026-12-13T05:59:25.301153+00:00"
+    },
+    {
+      "main_risk": "Whether sufficient cardiac events and independent data exist for a credible external evaluation after removing endpoint-incorporated predictors.",
+      "next_test": "Run a timestamp and endpoint audit, blinded adjudication feasibility check, and event-count assessment before any model comparison.",
+      "opponent": 117,
+      "outcome": "win",
+      "reason": "The gastric transition project could produce valuable discovery, but requires paired patient samples and must distinguish true state transitions from survival, proliferation, and batch effects before linking them to residual disease. The cardiac project has a more immediate, bounded test tied to a defined monitoring decision.",
+      "target": 166,
+      "timestamp": "2026-12-13T05:59:25.301158+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,9 +2845,9 @@
     },
     "117": {
       "draws": 0,
-      "games": 19,
-      "losses": 9,
-      "rating": 1510.29,
+      "games": 20,
+      "losses": 10,
+      "rating": 1499.9,
       "wins": 10
     },
     "118": {
@@ -3132,9 +3132,9 @@
     },
     "155": {
       "draws": 0,
-      "games": 11,
-      "losses": 5,
-      "rating": 1510.5,
+      "games": 12,
+      "losses": 6,
+      "rating": 1499.74,
       "wins": 6
     },
     "156": {
@@ -3202,17 +3202,17 @@
     },
     "165": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.0,
+      "games": 2,
+      "losses": 1,
+      "rating": 1500.4,
       "wins": 1
     },
     "166": {
       "draws": 0,
-      "games": 1,
+      "games": 6,
       "losses": 0,
-      "rating": 1511.59,
-      "wins": 1
+      "rating": 1567.55,
+      "wins": 6
     },
     "167": {
       "draws": 0,
@@ -3230,9 +3230,9 @@
     },
     "169": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.41,
+      "games": 2,
+      "losses": 1,
+      "rating": 1501.2,
       "wins": 1
     },
     "17": {
@@ -3769,9 +3769,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 25,
-      "losses": 12,
-      "rating": 1511.51,
+      "games": 26,
+      "losses": 13,
+      "rating": 1499.51,
       "wins": 13
     },
     "88": {
