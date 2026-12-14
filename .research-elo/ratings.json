@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Functional measurements may add no independent, transportable information beyond genotype and ECG phenotype.",
-      "next_test": "Blind established controls and selected variants, then compare nested functional-plus-ECG models with genotype-plus-ECG baselines for reproducibility and calibration.",
-      "opponent": 121,
-      "outcome": "win",
-      "reason": "KCNH2 classification has a clearer actionable clinical endpoint, established control framework, and an earlier assay-reproducibility decision than the more platform- and cohort-dependent spatial endocrine hypothesis.",
-      "target": 129,
-      "timestamp": "2026-11-16T19:40:33.749315+00:00"
-    },
-    {
-      "main_risk": "The original workflow, response endpoint, and preprocessing may not be reconstructable or comparable across cohorts.",
-      "next_test": "Freeze and independently audit the reconstruction, then test it blind on an external cohort against clinical, MRI-only, proteomics-only, and simple fusion baselines.",
-      "opponent": 75,
-      "outcome": "loss",
-      "reason": "External validation of an existing MRI-proteomic model offers a relatively direct, high-value test of transportability with strong clinical and modality-ablation baselines; a negative result would still resolve whether the published claim is actionable.",
-      "target": 129,
-      "timestamp": "2026-11-16T19:40:33.749334+00:00"
-    },
-    {
-      "main_risk": "The functional signal may be redundant with genotype and ECG phenotype or fail external calibration.",
-      "next_test": "Run blinded replicate functional assays and prespecified nested classification models against genotype-plus-ECG baselines.",
-      "opponent": 51,
-      "outcome": "win",
-      "reason": "KCNH2 has a more bounded clinical decision, clearer biological controls, and a more interpretable path to patient-level evidence than cross-lineage kinase-state transportability, which depends heavily on assay and drug-response harmonization.",
-      "target": 129,
-      "timestamp": "2026-11-16T19:40:33.749340+00:00"
-    },
-    {
-      "main_risk": "Assay-derived functional effects may not translate to incomplete-penetrance human clinical risk.",
-      "next_test": "Test reproducibility and incremental calibrated value of functional measurements over genotype and ECG phenotype using blinded controls and a small variant panel.",
-      "opponent": 118,
-      "outcome": "win",
-      "reason": "KCNH2 classification is anchored to a specific actionable management problem with defined variant-level evidence consequences, whereas HEV-TLS spatial maturity faces greater heterogeneity in tissue platform, subtype, regimen, and endpoint.",
-      "target": 129,
-      "timestamp": "2026-11-16T19:40:33.749344+00:00"
-    },
-    {
-      "main_risk": "Functional assays may not measure the clinically relevant repolarization effect independently of phenotype.",
-      "next_test": "Compare locked genotype-plus-ECG and functional-plus-ECG models in a blinded pilot, including replicate reliability and prespecified calibration endpoints.",
-      "opponent": 61,
-      "outcome": "win",
-      "reason": "KCNH2 offers a more mature and clinically specified classification problem with stronger orthogonal functional controls; the TNBC spatial-interface hypothesis adds several unverified assumptions about malignant-cell assignment, meaningful contact, and checkpoint-response transportability.",
-      "target": 129,
-      "timestamp": "2026-11-16T19:40:33.749350+00:00"
-    },
-    {
       "main_risk": "Support scores may detect distributional or batch similarity rather than prediction reliability under biological shifts.",
       "next_test": "Run the preregistered 30-condition panel with unseen combinations, doses, and compounds, comparing confidence-ranked selective error against unfiltered baselines.",
       "opponent": 139,
@@ -2699,6 +2654,51 @@
       "reason": "The urine-DNA project offers a clearer six-month path to a clinically interpretable decision test. The pancreatic proposal relies on a chain of uncertain assumptions about spatial measurement, MYC-specific response, fibroblast context, and matched patient-derived functional assays.",
       "target": 168,
       "timestamp": "2026-12-13T21:51:50.631625+00:00"
+    },
+    {
+      "main_risk": "No independent cohort may have enough paired imaging and longitudinal outcomes to test whether MRI adds value.",
+      "next_test": "Audit candidate cohorts for paired PET/MRI, adequate follow-up, and independent validation before fitting models.",
+      "opponent": 117,
+      "outcome": "win",
+      "reason": "The PET-plus-MRI question has a clearer near-term, leakage-resistant comparison and a defined 10-week decision point. The gastric cancer project depends on patient-level replication of treatment-induced transitions and separating true adaptation from survival and cell-cycle effects.",
+      "target": 165,
+      "timestamp": "2026-12-14T14:24:04.777556+00:00"
+    },
+    {
+      "main_risk": "The PET/MRI cohorts may lack sufficient independent follow-up to support external validation.",
+      "next_test": "Check for an eligible independent cohort, then run a participant-level clinical-plus-PET versus clinical-plus-PET-plus-WMH comparison.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The imaging-stratification study appears more tractable within six months: it can test incremental value using existing cohorts, while the organoid project also requires regimen-matched assays, reliable clinical attribution, and enough representation to assess transport across populations.",
+      "target": 165,
+      "timestamp": "2026-12-14T14:24:04.777579+00:00"
+    },
+    {
+      "main_risk": "PET-CT may add no decision value beyond clinical and cytogenetic risk because it mainly reflects established disease burden.",
+      "next_test": "Audit diagnostic-landmark alignment and modality completeness in development and external cohorts, then test PET-CT ablation at the prespecified review threshold.",
+      "opponent": 169,
+      "outcome": "loss",
+      "reason": "The myeloma project has a more direct, prespecified clinical decision: whether PET-CT changes follow-up review for 24-month progression risk. That is a clearer intended use than defining clinically consequential mixed pathology from cognitive trajectories.",
+      "target": 165,
+      "timestamp": "2026-12-14T14:24:04.777588+00:00"
+    },
+    {
+      "main_risk": "Radiomic features may be unstable across scanners, reconstruction settings, or readers.",
+      "next_test": "Measure feature and segmentation reproducibility across sites and readers before the locked external clinical-only comparison.",
+      "opponent": 167,
+      "outcome": "loss",
+      "reason": "The lung adenocarcinoma question is tightly bounded by stage, imaging, and a pathology endpoint, and it builds on a reported external-cohort result. It has a relatively cheap test of feature reproducibility and decision value; the PET/MRI study faces greater ambiguity in defining consequential mixed pathology.",
+      "target": 165,
+      "timestamp": "2026-12-14T14:24:04.777595+00:00"
+    },
+    {
+      "main_risk": "An independent PET/MRI cohort may not have adequate outcome follow-up for a credible validation.",
+      "next_test": "Audit independent-cohort availability and run the locked participant-level comparison if eligible data exist.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "The PET/MRI study offers a more feasible six-month path using existing participant-level cohorts and a concrete incremental-value test. The spatial virtual-cell project has broader potential, but requires prospective data generation and depends on difficult extrapolation to both unseen perturbations and contexts.",
+      "target": 165,
+      "timestamp": "2026-12-14T14:24:04.777601+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,9 +2845,9 @@
     },
     "117": {
       "draws": 0,
-      "games": 20,
-      "losses": 10,
-      "rating": 1499.9,
+      "games": 21,
+      "losses": 11,
+      "rating": 1487.92,
       "wins": 10
     },
     "118": {
@@ -3132,9 +3132,9 @@
     },
     "155": {
       "draws": 0,
-      "games": 12,
-      "losses": 6,
-      "rating": 1499.74,
+      "games": 13,
+      "losses": 7,
+      "rating": 1488.18,
       "wins": 6
     },
     "156": {
@@ -3202,10 +3202,10 @@
     },
     "165": {
       "draws": 0,
-      "games": 2,
-      "losses": 1,
-      "rating": 1500.4,
-      "wins": 1
+      "games": 7,
+      "losses": 3,
+      "rating": 1510.84,
+      "wins": 4
     },
     "166": {
       "draws": 0,
@@ -3216,10 +3216,10 @@
     },
     "167": {
       "draws": 0,
-      "games": 6,
+      "games": 7,
       "losses": 3,
-      "rating": 1501.24,
-      "wins": 3
+      "rating": 1513.58,
+      "wins": 4
     },
     "168": {
       "draws": 0,
@@ -3230,10 +3230,10 @@
     },
     "169": {
       "draws": 0,
-      "games": 2,
+      "games": 3,
       "losses": 1,
-      "rating": 1501.2,
-      "wins": 1
+      "rating": 1513.98,
+      "wins": 2
     },
     "17": {
       "draws": 0,
@@ -3769,9 +3769,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 26,
-      "losses": 13,
-      "rating": 1499.51,
+      "games": 27,
+      "losses": 14,
+      "rating": 1487.49,
       "wins": 13
     },
     "88": {
