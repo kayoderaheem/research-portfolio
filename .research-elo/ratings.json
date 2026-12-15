@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Support scores may detect distributional or batch similarity rather than prediction reliability under biological shifts.",
-      "next_test": "Run the preregistered 30-condition panel with unseen combinations, doses, and compounds, comparing confidence-ranked selective error against unfiltered baselines.",
-      "opponent": 139,
-      "outcome": "win",
-      "reason": "It has a broader reusable technology payoff, explicit leakage-resistant stress tests, and a relatively cheap prospective abstention test; the competing biological-transfer project is narrower and depends on difficult genotype-by-state extrapolation.",
-      "target": 138,
-      "timestamp": "2026-11-17T03:57:52.116535+00:00"
-    },
-    {
-      "main_risk": "Confidence may identify assay or distributional distance without identifying counterfactual biological error.",
-      "next_test": "Evaluate frozen support scores prospectively on held-out perturbation families and contexts, including independent-cohort calibration and negative controls.",
-      "opponent": 140,
-      "outcome": "win",
-      "reason": "It offers a clearer, more general reliability problem with fewer assay and causal-identification dependencies; the cytosolic-access project requires delivery, target engagement, response, and membrane-damage effects to separate cleanly.",
-      "target": 138,
-      "timestamp": "2026-11-17T03:57:52.116555+00:00"
-    },
-    {
-      "main_risk": "Abstention could improve apparent error only by conservatively rejecting difficult cases without useful coverage.",
-      "next_test": "Conduct the preregistered prospective panel and measure selective risk, coverage, calibration, subgroup stability, and independent-cohort performance.",
-      "opponent": 133,
-      "outcome": "win",
-      "reason": "The virtual-cell reliability question has broader applicability, stronger early stopping criteria, and fewer clinical workflow and scanner-transport dependencies than photon-counting CT, whose lesion gains may not change treatment decisions.",
-      "target": 138,
-      "timestamp": "2026-11-17T03:57:52.116563+00:00"
-    },
-    {
-      "main_risk": "Confidence may fail specifically on biologically novel perturbations despite good aggregate calibration.",
-      "next_test": "Test preregistered confidence and abstention on held-out combinations, compounds, doses, and contexts with patient- or experiment-level splits.",
-      "opponent": 7,
-      "outcome": "win",
-      "reason": "It is more tractable within six months and has a direct early decision test, whereas the KRAS project requires reproducible serial states, temporal precedence, spatial value, and pharmacologic actionability across donors.",
-      "target": 138,
-      "timestamp": "2026-11-17T03:57:52.116569+00:00"
-    },
-    {
-      "main_risk": "The support signal may be driven by batch or assay similarity rather than true counterfactual reliability.",
-      "next_test": "Compare frozen confidence-ranked predictions with prospective held-out responses and calibrated coverage at prespecified abstention levels.",
-      "opponent": 137,
-      "outcome": "win",
-      "reason": "It has greater technical breadth, clearer reusable outputs, and a stronger early validation path; autonomic monitoring faces substantial repeatability, missingness, confounding, and site-transport risks before clinical decision value can be shown.",
-      "target": 138,
-      "timestamp": "2026-11-17T03:57:52.116576+00:00"
-    },
-    {
       "main_risk": "Cytosolic-access measurements may not validly predict target engagement or downstream response across contexts.",
       "next_test": "Blind a small peptide-cargo panel and compare delivery-aware predictions with exposure-only and sequence baselines using orthogonal integrity and target-engagement assays.",
       "opponent": 55,
@@ -2699,6 +2654,51 @@
       "reason": "The PET/MRI study offers a more feasible six-month path using existing participant-level cohorts and a concrete incremental-value test. The spatial virtual-cell project has broader potential, but requires prospective data generation and depends on difficult extrapolation to both unseen perturbations and contexts.",
       "target": 165,
       "timestamp": "2026-12-14T14:24:04.777601+00:00"
+    },
+    {
+      "main_risk": "An eligible independent lung cohort may not support a reliable, site-aware test of radiomic feature reproducibility and decision value.",
+      "next_test": "Audit an independent cohort for eligible scans, clinical predictors, and definitive histology; test segmentation and feature reproducibility before a locked clinical-only versus clinical-plus-radiomics comparison.",
+      "opponent": 167,
+      "outcome": "loss",
+      "reason": "The lung CT problem has a more tractable, defined decision and prior external-cohort discrimination to build on. The myeloma question requires aligned imaging, pathology, cytogenetics, and long-term outcomes, making a decisive independent test harder within six months.",
+      "target": 169,
+      "timestamp": "2026-12-15T12:04:17.809726+00:00"
+    },
+    {
+      "main_risk": "The myeloma cohorts may lack aligned baseline modalities and adjudicable 24-month progression outcomes.",
+      "next_test": "Audit development and independent cohorts for diagnostic-landmark alignment, modality completeness, and progression ascertainment before attempting a locked PET-CT ablation pilot.",
+      "opponent": 160,
+      "outcome": "win",
+      "reason": "The myeloma problem has a clearer patient-level decision and validation path. The HCC proposal depends on several linked findings—reproducible spatial states, regional response measurement, a CYC1 perturbation effect, and donor-level generalization—so a negative or mixed result may be difficult to interpret.",
+      "target": 169,
+      "timestamp": "2026-12-15T12:04:17.809745+00:00"
+    },
+    {
+      "main_risk": "The independent lung cohort may not provide harmonized eligibility and histology labels or sufficiently reproducible CT features.",
+      "next_test": "Check independent-cohort eligibility and pathology definitions, then assess blinded segmentation and feature stability before external decision validation.",
+      "opponent": 154,
+      "outcome": "win",
+      "reason": "The lung CT question has a shorter, more focused validation path. The cervical cancer proposal adds patient-derived model validity, matched drug exposure and radiation, and a clinical association analysis whose data audit alone may take months.",
+      "target": 169,
+      "timestamp": "2026-12-15T12:04:17.809752+00:00"
+    },
+    {
+      "main_risk": "Radiomics may fail to add calibrated decision value beyond clinical predictors in an independent cohort.",
+      "next_test": "Verify eligible independent CT and histology data, then test feature reproducibility and run a locked clinical-only versus radiomics comparison.",
+      "opponent": 130,
+      "outcome": "win",
+      "reason": "The lung CT problem tests a specific incremental decision in a defined population. The congestion proposal has broader potential, but needs to select a drug and target, establish a congestion–exposure relationship, and then demonstrate transportability; the central effect is not yet established.",
+      "target": 169,
+      "timestamp": "2026-12-15T12:04:17.809757+00:00"
+    },
+    {
+      "main_risk": "Handling-induced stress may change overall viability without reproducibly changing drug-sensitivity rankings.",
+      "next_test": "In a small paired patient-specimen pilot, compare immediate, delayed-ischemia, and oxygen-preserving conditions using locked drug-ranking measures, untreated viability, and prespecified stress readouts.",
+      "opponent": 156,
+      "outcome": "loss",
+      "reason": "The ischemia-handling problem tests a broadly reusable assay-reliability question with paired, patient-level measurements and a relatively direct early experiment. The myeloma proposal is more dependent on assembling multiple aligned modalities and an external progression cohort.",
+      "target": 169,
+      "timestamp": "2026-12-15T12:04:17.809763+00:00"
     }
   ],
   "k_factor": 24,
@@ -2950,9 +2950,9 @@
     },
     "130": {
       "draws": 0,
-      "games": 15,
-      "losses": 7,
-      "rating": 1515.86,
+      "games": 16,
+      "losses": 8,
+      "rating": 1504.22,
       "wins": 8
     },
     "131": {
@@ -3125,9 +3125,9 @@
     },
     "154": {
       "draws": 0,
-      "games": 9,
-      "losses": 4,
-      "rating": 1512.97,
+      "games": 10,
+      "losses": 5,
+      "rating": 1501.02,
       "wins": 5
     },
     "155": {
@@ -3139,10 +3139,10 @@
     },
     "156": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 6,
-      "rating": 1515.87,
-      "wins": 7
+      "rating": 1528.63,
+      "wins": 8
     },
     "157": {
       "draws": 0,
@@ -3167,9 +3167,9 @@
     },
     "160": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1514.72,
+      "games": 14,
+      "losses": 7,
+      "rating": 1502.28,
       "wins": 7
     },
     "161": {
@@ -3216,10 +3216,10 @@
     },
     "167": {
       "draws": 0,
-      "games": 7,
+      "games": 8,
       "losses": 3,
-      "rating": 1513.58,
-      "wins": 4
+      "rating": 1525.59,
+      "wins": 5
     },
     "168": {
       "draws": 0,
@@ -3230,10 +3230,10 @@
     },
     "169": {
       "draws": 0,
-      "games": 3,
-      "losses": 1,
-      "rating": 1513.98,
-      "wins": 2
+      "games": 8,
+      "losses": 3,
+      "rating": 1525.24,
+      "wins": 5
     },
     "17": {
       "draws": 0,
