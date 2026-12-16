@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Cytosolic-access measurements may not validly predict target engagement or downstream response across contexts.",
-      "next_test": "Blind a small peptide-cargo panel and compare delivery-aware predictions with exposure-only and sequence baselines using orthogonal integrity and target-engagement assays.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "Clearer observability problem, broader reusable value, leakage-resistant design, and an earlier decision test than the longer biochemical-to-resistance chain in B.",
-      "target": 140,
-      "timestamp": "2026-11-17T16:10:20.550082+00:00"
-    },
-    {
-      "main_risk": "Delivery-aware gains may reflect assay or sequence covariates rather than biologically meaningful intracellular accessibility.",
-      "next_test": "Run the prespecified matched delivery-response experiment with membrane-damage controls and held-out peptide-cargo pairs.",
-      "opponent": 133,
-      "outcome": "win",
-      "reason": "A has a cheaper, earlier, and more decisive test of a general modeling bottleneck, whereas B requires protocol harmonization, reference adjudication, treatment-board effects, and multi-site transport.",
-      "target": 140,
-      "timestamp": "2026-11-17T16:10:20.550099+00:00"
-    },
-    {
-      "main_risk": "The stem-cell panel may not capture regulatory variation general enough for transfer beyond nearby genotypes or states.",
-      "next_test": "Hold out complete lines and cadmium-by-state combinations, then compare interaction-aware models against nearest-neighbor and state-only baselines.",
-      "opponent": 139,
-      "outcome": "loss",
-      "reason": "B is better anchored to an existing matched genetic and state-transition resource and can directly test extrapolation with line-level holdouts; A requires more new measurements and has more linked causal assumptions.",
-      "target": 140,
-      "timestamp": "2026-11-17T16:10:20.550107+00:00"
-    },
-    {
-      "main_risk": "Cytosolic arrival may improve exposure characterization without identifying or predicting the relevant perturbation response.",
-      "next_test": "Measure CHAMP, membrane integrity, target engagement, and downstream response in a blinded small panel before expanding the model.",
-      "opponent": 7,
-      "outcome": "win",
-      "reason": "A offers a more concrete and controllable early test; B combines reproducibility, temporal prediction, spatial value, and pharmacologic actionability, creating several high-risk assumptions with long readouts.",
-      "target": 140,
-      "timestamp": "2026-11-17T16:10:20.550114+00:00"
-    },
-    {
-      "main_risk": "CHAMP may not be sufficiently comparable or predictive across cell types and delivery systems.",
-      "next_test": "Perform the blinded matched delivery, integrity, target-engagement, and response experiment and compare against exposure-only baselines.",
-      "opponent": 137,
-      "outcome": "win",
-      "reason": "A has a more specific biological bottleneck, stronger immediate assay leverage, and a clearer early branch point; B faces substantial repeatability, confounding, endpoint, and clinical decision-value uncertainty.",
-      "target": 140,
-      "timestamp": "2026-11-17T16:10:20.550119+00:00"
-    },
-    {
       "main_risk": "Resistance states may reflect clonal drift or culture adaptation rather than transferable biology.",
       "next_test": "Run the 8-arm prospective factorial with renewed-drug, vehicle, and passage controls, splitting by independently derived line and culture replicate.",
       "opponent": 142,
@@ -2699,6 +2654,51 @@
       "reason": "The ischemia-handling problem tests a broadly reusable assay-reliability question with paired, patient-level measurements and a relatively direct early experiment. The myeloma proposal is more dependent on assembling multiple aligned modalities and an external progression cohort.",
       "target": 169,
       "timestamp": "2026-12-15T12:04:17.809763+00:00"
+    },
+    {
+      "main_risk": "An independent desmoid cohort may lack enough eligible patients, progression/regression events, or standardized blood measurements for meaningful validation.",
+      "next_test": "Audit candidate independent cohorts for patient counts, follow-up, outcomes, and blood-assay availability before modeling.",
+      "opponent": 9,
+      "outcome": "win",
+      "reason": "The desmoid question has a defined surveillance use, patient-level outcome, and a plausible route to test whether accessible blood adds value. The hidradenitis proposal requires spatial-state prediction and treatment relevance to both hold, with greater assay and cohort demands.",
+      "target": 164,
+      "timestamp": "2026-12-16T05:59:32.065356+00:00"
+    },
+    {
+      "main_risk": "Whether independent desmoid data can test incremental blood-marker value with adequate precision.",
+      "next_test": "Check independent-cohort availability and event counts, then compare a prespecified clinical baseline with blood features using patient-level validation.",
+      "opponent": 115,
+      "outcome": "win",
+      "reason": "The desmoid proposal is more anchored to a specific clinical decision and has a simpler validation path. The pancreatic proposal depends on access to MYC-treated patients, spatially resolved tissue, and matched functional models, while separating spatial effects from tumor aggressiveness and proliferation.",
+      "target": 164,
+      "timestamp": "2026-12-16T05:59:32.065372+00:00"
+    },
+    {
+      "main_risk": "Whether blood measurements add reproducible predictive information beyond clinical factors in an independent cohort.",
+      "next_test": "Audit independent desmoid cohorts for eligible patients, longitudinal outcomes, and standardized baseline blood data.",
+      "opponent": 114,
+      "outcome": "win",
+      "reason": "The desmoid question is narrower and its intended use and endpoint are clearer. The DOK3 proposal combines an unverified treatment-associated cell-state transition, spatial T-cell effects, response prediction, and a proposed mechanism; its 25-patient test risks unstable estimates.",
+      "target": 164,
+      "timestamp": "2026-12-16T05:59:32.065378+00:00"
+    },
+    {
+      "main_risk": "Whether a sufficiently large, independent desmoid cohort with blood measurements and consistent outcomes is accessible.",
+      "next_test": "Perform a cohort feasibility audit for patient-level outcomes and assay availability before investing in model development.",
+      "opponent": 40,
+      "outcome": "win",
+      "reason": "The desmoid study targets a concrete surveillance decision and can first establish whether the necessary cohort exists. The virtual-screening proposal spans multiple drugs, doses, schedules, and tumor contexts, and requires prospective validation beyond related cell lines; its broad modeling ambition risks producing benchmark gains without transferable biological insight.",
+      "target": 164,
+      "timestamp": "2026-12-16T05:59:32.065384+00:00"
+    },
+    {
+      "main_risk": "Whether the desmoid blood signal replicates and adds useful information beyond clinical baseline in independent patients.",
+      "next_test": "Identify an independent desmoid cohort and verify patient counts, outcome definitions, follow-up, and blood-sample availability.",
+      "opponent": 109,
+      "outcome": "win",
+      "reason": "The desmoid proposal has a more specific population, endpoint, and decision context. The FFPE-genome proposal spans cancer types, treatments, genomic feature classes, and outcomes, making a coherent, well-powered external test difficult and its incremental clinical value uncertain.",
+      "target": 164,
+      "timestamp": "2026-12-16T05:59:32.065388+00:00"
     }
   ],
   "k_factor": 24,
@@ -2782,9 +2782,9 @@
     },
     "109": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1465.95,
+      "games": 20,
+      "losses": 12,
+      "rating": 1455.52,
       "wins": 8
     },
     "11": {
@@ -2824,16 +2824,16 @@
     },
     "114": {
       "draws": 0,
-      "games": 25,
-      "losses": 14,
-      "rating": 1466.03,
+      "games": 26,
+      "losses": 15,
+      "rating": 1454.85,
       "wins": 11
     },
     "115": {
       "draws": 0,
-      "games": 11,
-      "losses": 7,
-      "rating": 1466.09,
+      "games": 12,
+      "losses": 8,
+      "rating": 1454.51,
       "wins": 4
     },
     "116": {
@@ -3195,10 +3195,10 @@
     },
     "164": {
       "draws": 0,
-      "games": 5,
+      "games": 10,
       "losses": 4,
-      "rating": 1466.25,
-      "wins": 1
+      "rating": 1522.23,
+      "wins": 6
     },
     "165": {
       "draws": 0,
@@ -3412,9 +3412,9 @@
     },
     "40": {
       "draws": 1,
-      "games": 36,
-      "losses": 19,
-      "rating": 1465.99,
+      "games": 37,
+      "losses": 20,
+      "rating": 1455.2,
       "wins": 16
     },
     "41": {
@@ -3790,9 +3790,9 @@
     },
     "9": {
       "draws": 1,
-      "games": 44,
-      "losses": 23,
-      "rating": 1466.11,
+      "games": 45,
+      "losses": 24,
+      "rating": 1454.11,
       "wins": 20
     },
     "90": {
