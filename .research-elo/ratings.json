@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Confidence may detect assay or distributional similarity rather than biological prediction error.",
-      "next_test": "Run the preregistered 30-condition prospective panel with confidence-ranked and abstained predictions against held-out single-cell responses.",
-      "opponent": 84,
-      "outcome": "win",
-      "reason": "Abstention for unsupported virtual-cell extrapolation has broader technological impact, a clear reliability anchor, and useful negative outcomes across multiple perturbation shifts; anesthesia prediction faces a less established clinical endpoint and difficult site transportability.",
-      "target": 138,
-      "timestamp": "2026-11-19T11:50:04.642420+00:00"
-    },
-    {
-      "main_risk": "The required perturbation and context datasets may not support genuinely independent stress tests or prospective validation.",
-      "next_test": "Evaluate locked support scores on patient- and experiment-separated unseen combinations, compounds, doses, and contexts before funding prospective assays.",
-      "opponent": 83,
-      "outcome": "win",
-      "reason": "The virtual-cell problem offers substantially broader reusable insight and stronger competitive leverage, with a direct early test; the natalizumab idea is clinically focused but depends on confounded lymphocyte trajectories, antibody-testing utility, and external calibration.",
-      "target": 138,
-      "timestamp": "2026-11-19T11:50:04.642446+00:00"
-    },
-    {
-      "main_risk": "The support score may be generic distribution-shift detection rather than evidence of counterfactual biological reliability.",
-      "next_test": "Compare confidence-ranked selective risk across strictly separated perturbation families and contexts using existing datasets before prospective experiments.",
-      "opponent": 63,
-      "outcome": "loss",
-      "reason": "The UCHL1 neighborhood hypothesis is biologically differentiated and clinically meaningful, but requires several linked spatial, temporal, causal, and cohort assumptions. Abstention reliability has broader applicability and can produce a useful benchmark even if the hypothesis fails.",
-      "target": 138,
-      "timestamp": "2026-11-19T11:50:04.642455+00:00"
-    },
-    {
-      "main_risk": "No non-circular, transportable reference standard may be sufficiently reliable for small-fiber neuropathy classification.",
-      "next_test": "Run the site-held-out pilot with blinded image-quality adjudication and compare imaging against the strongest clinical and neurophysiological baseline.",
-      "opponent": 31,
-      "outcome": "win",
-      "reason": "Corneal imaging has a concrete clinical decision, an established measurement modality, strong simple baselines, and a feasible site-held-out test. The virtual-cell proposal is broader but depends on multiple difficult extrapolation regimes and a costly prospective panel.",
-      "target": 138,
-      "timestamp": "2026-11-19T11:50:04.642461+00:00"
-    },
-    {
-      "main_risk": "Independent cohorts may be insufficient to separate biological extrapolation failure from dataset and assay shift.",
-      "next_test": "Perform a preregistered, patient- and experiment-separated selective-prediction benchmark across unseen perturbation families, including strong non-abstaining baselines.",
-      "opponent": 17,
-      "outcome": "loss",
-      "reason": "The virtual-cell project addresses a broad and difficult-to-replace reliability gap with informative branches across many perturbation settings. The lymphoma study is rigorous but mainly benchmarks a modest incremental value claim whose external cohort and spatial reproducibility may be limiting.",
-      "target": 138,
-      "timestamp": "2026-11-19T11:50:04.642467+00:00"
-    },
-    {
       "main_risk": "The radiotherapy modalities may add no transportable value beyond stage and clinical variables.",
       "next_test": "Run the prespecified patient- and site-held-out modality-ablation analysis for one locked treatment decision.",
       "opponent": 66,
@@ -2699,6 +2654,51 @@
       "reason": "Cytosolic access is a specific observability problem with broad relevance to interpreting perturbation effects, and the proposed matched delivery, target-engagement, and response test can expose whether the signal is informative. NGLY1 is more disease-anchored but couples context transfer to developmental and inflammatory confounding.",
       "target": 148,
       "timestamp": "2026-12-17T13:21:35.411074+00:00"
+    },
+    {
+      "main_risk": "The selected compounds may not show reproducible, non-cytotoxic dose-dependent transcriptional responses.",
+      "next_test": "Run a small randomized, replicated dose series with vehicle and viability controls; compare frozen predictions on held-out doses against the prespecified baselines.",
+      "opponent": 171,
+      "outcome": "loss",
+      "reason": "The dose-specificity question has a tighter, faster experimental test: randomized replicated dose series, frozen predictions, and explicit interpolation and dose-agnostic baselines. It can establish whether the model adds biological information without first solving a complex donor-allocation design.",
+      "target": 170,
+      "timestamp": "2026-12-17T19:46:59.667953+00:00"
+    },
+    {
+      "main_risk": "Local anchor measurements may not improve predictions for held-out perturbations once donor variation and sampling noise are accounted for.",
+      "next_test": "Pilot a balanced, equal-cell-budget allocation across donors and perturbations; assess replicate reliability and held-out-donor transfer before expanding.",
+      "opponent": 118,
+      "outcome": "loss",
+      "reason": "The donor-transfer project offers a more controlled six-month test of a broadly useful resource-allocation question, with donor-level and target-level holdouts. The breast-cancer niche idea has greater potential clinical impact, but depends on response-linked spatial cohorts and an observational association that may not separate niche value from composition or treatment context.",
+      "target": 170,
+      "timestamp": "2026-12-17T19:46:59.667977+00:00"
+    },
+    {
+      "main_risk": "Patient-derived models may not preserve radiosensitization differences relevant to tumors in patients.",
+      "next_test": "Run the paired radiation-only, platinum-only, and combination experiment at matched exposure in a small set of models, with repeatability and regrowth readouts.",
+      "opponent": 154,
+      "outcome": "win",
+      "reason": "The donor-transfer study can test its central claim through a prespecified equal-budget experiment and has useful outcomes even if local measurements do not help. The cervical-cancer project chains model fidelity, meaningful exposure matching, and harmonized clinical validation; the latter may take most of the investment period and cannot establish treatment causality.",
+      "target": 170,
+      "timestamp": "2026-12-17T19:46:59.667987+00:00"
+    },
+    {
+      "main_risk": "Local anchor perturbations may not provide transferable information beyond donor-specific scale or response noise.",
+      "next_test": "Use a small balanced multi-donor pilot to estimate response reproducibility and compare equal-budget allocation arms on held-out donors and targets.",
+      "opponent": 160,
+      "outcome": "win",
+      "reason": "The donor-transfer project asks a more general, experimentally controlled question and compares allocation strategies directly. The HCC project could yield stronger mechanistic insight, but depends on reproducible regional response measurements, an independent model cohort, and showing spatial context adds beyond CYC1, hypoxia, proliferation, and composition.",
+      "target": 170,
+      "timestamp": "2026-12-17T19:46:59.667993+00:00"
+    },
+    {
+      "main_risk": "Perturbation responses may be too noisy or inconsistent across donors for allocation effects to be identifiable.",
+      "next_test": "Profile a small balanced donor-by-perturbation pilot and estimate donor-level response reliability and precision for the planned allocation comparison.",
+      "opponent": 130,
+      "outcome": "win",
+      "reason": "The donor-transfer proposal has a clearer early decision and a randomized equal-budget comparison. The congestion project has substantial clinical promise, but first requires a drug-specific exposure relationship, reliable serial measurements, and transport across sites; that chain is less likely to resolve within six months.",
+      "target": 170,
+      "timestamp": "2026-12-17T19:46:59.668000+00:00"
     }
   ],
   "k_factor": 24,
@@ -2852,10 +2852,10 @@
     },
     "118": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 7,
-      "rating": 1499.62,
-      "wins": 7
+      "rating": 1511.22,
+      "wins": 8
     },
     "119": {
       "draws": 0,
@@ -2950,9 +2950,9 @@
     },
     "130": {
       "draws": 0,
-      "games": 16,
-      "losses": 8,
-      "rating": 1504.22,
+      "games": 17,
+      "losses": 9,
+      "rating": 1492.13,
       "wins": 8
     },
     "131": {
@@ -3125,9 +3125,9 @@
     },
     "154": {
       "draws": 0,
-      "games": 10,
-      "losses": 5,
-      "rating": 1501.02,
+      "games": 11,
+      "losses": 6,
+      "rating": 1488.17,
       "wins": 5
     },
     "155": {
@@ -3167,9 +3167,9 @@
     },
     "160": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1502.28,
+      "games": 15,
+      "losses": 8,
+      "rating": 1489.83,
       "wins": 7
     },
     "161": {
@@ -3241,6 +3241,20 @@
       "losses": 11,
       "rating": 1562.32,
       "wins": 17
+    },
+    "170": {
+      "draws": 0,
+      "games": 5,
+      "losses": 2,
+      "rating": 1513.79,
+      "wins": 3
+    },
+    "171": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.0,
+      "wins": 1
     },
     "18": {
       "draws": 1,
