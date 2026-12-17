@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The apparent regulatory effects may be cell-identity or donor confounding rather than transferable causal responses.",
-      "next_test": "Hold out one epithelial cell type and donor set, then prospectively test a STAT or receptor perturbation against shared-program and transcript-only baselines.",
-      "opponent": 141,
-      "outcome": "loss",
-      "reason": "Airway interferon effects offer broader biological insight and a more generalizable donor-level problem than a single Caco-2 resistance system, with orthogonal perturbation validation and an early discriminating test.",
-      "target": 142,
-      "timestamp": "2026-11-18T11:52:36.564297+00:00"
-    },
-    {
-      "main_risk": "Urine molecular measurements may not add reproducible, transportable information beyond albuminuria, eGFR, and clinical covariates.",
-      "next_test": "Run a frozen, patient-level, multi-site pilot comparing each compartment and the clinical baseline for calibrated net benefit.",
-      "opponent": 127,
-      "outcome": "loss",
-      "reason": "Atlas-anchored urine compartments address a clinically consequential decision with patient-level validation, flexible modality choice, and a direct test of incremental net benefit beyond routine measures; the Caco-2 project is more tractable but substantially narrower and vulnerable to clonal-history confounding.",
-      "target": 142,
-      "timestamp": "2026-11-18T11:52:36.564318+00:00"
-    },
-    {
-      "main_risk": "State definitions and apparent compositional gains may be dataset or annotation artifacts rather than genuine perturbation extrapolation.",
-      "next_test": "Blindly evaluate target- and donor-held-out perturbations using independently defined states and compare calibrated composition predictions with expression-first and compositional-regression baselines.",
-      "opponent": 39,
-      "outcome": "loss",
-      "reason": "Composition-aware counterfactuals have broader technological utility and a clearer generalization target across perturbations and tissue contexts, with strong composition, retrieval, and null baselines plus orthogonal validation; the Caco-2 problem is narrower and less transferable.",
-      "target": 142,
-      "timestamp": "2026-11-18T11:52:36.564329+00:00"
-    },
-    {
-      "main_risk": "CHAMP signal may not reliably represent productive cytosolic delivery or target engagement across contexts.",
-      "next_test": "Measure CHAMP, membrane integrity, target engagement, and downstream response for a blinded peptide-cargo panel with orthogonal delivery assays.",
-      "opponent": 140,
-      "outcome": "loss",
-      "reason": "Cytosolic access targets a concrete observability bottleneck that can affect many perturbation systems and supports abstention on unattainable interventions; it is more broadly reusable than the single-line resistance setting.",
-      "target": 142,
-      "timestamp": "2026-11-18T11:52:36.564335+00:00"
-    },
-    {
-      "main_risk": "The molecular signal may be driven by site, antibiotic, diet, acute-care, or assay effects rather than transportable biology.",
-      "next_test": "Evaluate a locked compact panel at an independent site with patient-level splitting, blinded outcomes, calibration, and decision-curve comparison against the clinical baseline.",
-      "opponent": 134,
-      "outcome": "loss",
-      "reason": "External validation of gut-brain biomarkers could establish clinically meaningful incremental decision value beyond routine stroke variables, whereas the Caco-2 project has limited clinical or cross-system reach despite better tractability.",
-      "target": 142,
-      "timestamp": "2026-11-18T11:52:36.564340+00:00"
-    },
-    {
       "main_risk": "The held-out genotype-by-state combinations may still be too confounded by batch or broad stress signatures.",
       "next_test": "A preregistered holdout of complete DO lines and cadmium-by-differentiation combinations, evaluated against interaction-free and nearest-neighbor baselines.",
       "opponent": 139,
@@ -2699,6 +2654,51 @@
       "reason": "NMIBC surveillance has a defined high-grade safety endpoint and a concrete decision—whether to defer cystoscopy. PCOS triage has broad potential, but its diagnostic label may be entangled with candidate predictors, and the cited 541-patient dataset does not establish independent transportability.",
       "target": 168,
       "timestamp": "2026-12-16T17:22:06.886344+00:00"
+    },
+    {
+      "main_risk": "A BIS below 40 may not correspond to an actionable warning or intervention.",
+      "next_test": "Ask clinicians to define an action and alarm-cost threshold, then test BIS-only versus multimodal net benefit on a patient- and site-held-out cohort.",
+      "opponent": 84,
+      "outcome": "loss",
+      "reason": "The anesthesia question has a concrete patient- and site-held-out test using available time series, with modality ablations that can quickly reveal whether added signals improve decisions over BIS. The anthracycline question depends on enough events and independently adjudicated outcomes across cohorts.",
+      "target": 166,
+      "timestamp": "2026-12-17T00:16:35.899049+00:00"
+    },
+    {
+      "main_risk": "The methylation signal may reflect blood-cell composition or batch effects rather than risk beyond IPSS-M.",
+      "next_test": "Audit cohort and assay availability, then compare the prespecified score with IPSS-M using patient-level validation and cell-composition and batch controls.",
+      "opponent": 81,
+      "outcome": "loss",
+      "reason": "The fixed methylation score can be tested as a specific addition to an established IPSS-M baseline, with a clear treatment or monitoring decision target. The anthracycline proposal has more dependencies around timing, endpoint adjudication, event counts, and modality completeness.",
+      "target": 166,
+      "timestamp": "2026-12-17T00:16:35.899068+00:00"
+    },
+    {
+      "main_risk": "There may be too few eligible cardiac events or incomplete pre-landmark measurements for a reliable comparison.",
+      "next_test": "Audit timestamps, endpoint components, event counts, and modality completeness; only then test pre-landmark additions against clinical-plus-dose baselines.",
+      "opponent": 75,
+      "outcome": "win",
+      "reason": "The anthracycline proposal’s timestamp and endpoint audit can cheaply expose incorporation bias before committing to model development. The rectal-cancer test requires reconstructing a multimodal workflow and accessing an independent cohort with both MRI and proteomics.",
+      "target": 166,
+      "timestamp": "2026-12-17T00:16:35.899080+00:00"
+    },
+    {
+      "main_risk": "The cardiac endpoint may not be independently adjudicable without reusing predictor measurements.",
+      "next_test": "Map predictor and outcome timestamps and have blinded reviewers assess whether a post-landmark endpoint can be defined in the available cohort.",
+      "opponent": 63,
+      "outcome": "win",
+      "reason": "The anthracycline question has a clearer near-term clinical decision and an early audit that can rule out invalid prediction before expensive work. The HCC proposal requires suitable longitudinal biopsies, spatial assays, independent replication, and evidence that the proposed neighborhood is more than a correlate.",
+      "target": 166,
+      "timestamp": "2026-12-17T00:16:35.899088+00:00"
+    },
+    {
+      "main_risk": "The anthracycline cohort may lack enough independent events and external data to support a locked evaluation.",
+      "next_test": "Audit eligible patients, events, and external-cohort access, then estimate leakage-free incremental value over clinical-plus-dose baselines.",
+      "opponent": 17,
+      "outcome": "win",
+      "reason": "The anthracycline project is anchored to a specific monitoring decision and a comparatively cheap early test. The lymphoma benchmark could yield broader technology insight, but it depends on harmonized response labels and a sufficiently large independent center-held-out cohort, with a risk of producing benchmark gains without actionable biology.",
+      "target": 166,
+      "timestamp": "2026-12-17T00:16:35.899095+00:00"
     }
   ],
   "k_factor": 24,
@@ -3209,10 +3209,10 @@
     },
     "166": {
       "draws": 0,
-      "games": 6,
-      "losses": 0,
-      "rating": 1567.55,
-      "wins": 6
+      "games": 11,
+      "losses": 2,
+      "rating": 1581.57,
+      "wins": 9
     },
     "167": {
       "draws": 0,
@@ -3237,9 +3237,9 @@
     },
     "17": {
       "draws": 0,
-      "games": 27,
-      "losses": 10,
-      "rating": 1574.5,
+      "games": 28,
+      "losses": 11,
+      "rating": 1562.32,
       "wins": 17
     },
     "18": {
@@ -3587,9 +3587,9 @@
     },
     "63": {
       "draws": 0,
-      "games": 20,
-      "losses": 7,
-      "rating": 1570.86,
+      "games": 21,
+      "losses": 8,
+      "rating": 1558.38,
       "wins": 13
     },
     "64": {
@@ -3678,9 +3678,9 @@
     },
     "75": {
       "draws": 0,
-      "games": 14,
-      "losses": 4,
-      "rating": 1569.47,
+      "games": 15,
+      "losses": 5,
+      "rating": 1556.59,
       "wins": 10
     },
     "76": {
@@ -3727,10 +3727,10 @@
     },
     "81": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 4,
-      "rating": 1569.35,
-      "wins": 10
+      "rating": 1580.87,
+      "wins": 11
     },
     "82": {
       "draws": 0,
@@ -3748,10 +3748,10 @@
     },
     "84": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 7,
-      "rating": 1567.54,
-      "wins": 13
+      "rating": 1579.54,
+      "wins": 14
     },
     "85": {
       "draws": 0,
