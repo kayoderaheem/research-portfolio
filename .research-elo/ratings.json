@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The held-out genotype-by-state combinations may still be too confounded by batch or broad stress signatures.",
-      "next_test": "A preregistered holdout of complete DO lines and cadmium-by-differentiation combinations, evaluated against interaction-free and nearest-neighbor baselines.",
-      "opponent": 139,
-      "outcome": "loss",
-      "reason": "Issue 139 has a stronger fixed anchor, a clearer 8-week discriminating experiment, and more informative negative outcomes through a transferability map. It directly separates conserved from context-specific effects with defined baselines and patient-level-style whole-line separation.",
-      "target": 143,
-      "timestamp": "2026-11-18T20:39:25.446429+00:00"
-    },
-    {
-      "main_risk": "Pretreatment and early on-treatment human spatial measurements may be unavailable or insufficiently reproducible.",
-      "next_test": "A patient-level prospective or retrospective 12-week biopsy pilot comparing a predefined spatial score with clinical and composition-only models.",
-      "opponent": 18,
-      "outcome": "loss",
-      "reason": "Issue 18 has a clearer precision-medicine anchor and direct credible patient value: spatial neighborhoods are tested against clinical and composition baselines for gemcitabine response. Its patient-level controls and site-held-out design make a negative or ambiguous result informative.",
-      "target": 143,
-      "timestamp": "2026-11-18T20:39:25.446447+00:00"
-    },
-    {
-      "main_risk": "Sampling composition and anatomical site may explain apparent transitions more than a reproducible resistance trajectory.",
-      "next_test": "A 10-week patient-level matched pre-MRD-to-progression transition test with held-out patients and orthogonal lineage/MAPK validation.",
-      "opponent": 113,
-      "outcome": "loss",
-      "reason": "Issue 113 directly addresses a clinically important minimal-residual-disease prediction problem and has a concrete longitudinal anchor. It may yield a reproducible monitoring or treatment-rule advance, unlike a virtual-cell protocol whose primary scientific identifiability assumptions remain further upstream.",
-      "target": 143,
-      "timestamp": "2026-11-18T20:39:25.446456+00:00"
-    },
-    {
-      "main_risk": "Longitudinal changes may remain indistinguishable from sampling differences, tumor purity, or treatment-induced DNA damage.",
-      "next_test": "A 12-week blinded paired baseline-relapse analysis using a locked model and orthogonal clonality confirmation.",
-      "opponent": 101,
-      "outcome": "loss",
-      "reason": "Issue 101 has the clearest causal timing question and the strongest potential translational consequence: determining pre-existing versus therapy-selected resistance could alter salvage strategy. The paired longitudinal design provides an unusually informative fixed anchor despite data and confounding risks.",
-      "target": 143,
-      "timestamp": "2026-11-18T20:39:25.446461+00:00"
-    },
-    {
-      "main_risk": "Chromatin memory may be nonidentifiable from steady-state measurements or dominated by locus sequence and transcription-factor effects.",
-      "next_test": "Prospectively predict one unseen reader or reactivation combination using held-out loci and compare against initial-state and additive models.",
-      "opponent": 109,
-      "outcome": "win",
-      "reason": "Issue 143 is the stronger general investment because it tests causal counterfactual portability across regulatory contexts rather than incremental annotation of heterogeneous FFPE specimens. Its matched baseline-perturbation anchor and holdout design provide a clearer falsification route.",
-      "target": 143,
-      "timestamp": "2026-11-18T20:39:25.446467+00:00"
-    },
-    {
       "main_risk": "The stem-cell/cadmium panel may not generalize to human disease or broader perturbations.",
       "next_test": "Perform preregistered leave-one-line and leave-one-state-by-perturbation-out tests against interaction-free and nearest-neighbor baselines, including calibration.",
       "opponent": 18,
@@ -2699,6 +2654,51 @@
       "reason": "The anthracycline project is anchored to a specific monitoring decision and a comparatively cheap early test. The lymphoma benchmark could yield broader technology insight, but it depends on harmonized response labels and a sufficiently large independent center-held-out cohort, with a risk of producing benchmark gains without actionable biology.",
       "target": 166,
       "timestamp": "2026-12-17T00:16:35.899095+00:00"
+    },
+    {
+      "main_risk": "Cytosolic arrival may not reliably predict target engagement and downstream response across tested contexts.",
+      "next_test": "Blindly measure cytosolic arrival, membrane integrity, target engagement, and response for a small panel of peptide–cargo pairs; compare with exposure-only and sequence baselines.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access addresses a concrete obstacle to interpreting perturbation effects, and a small matched delivery, target-engagement, and response experiment could yield useful results even if prediction does not improve. The MRI proposal depends more heavily on suitable independent cohorts and a meaningful mixed-pathology outcome.",
+      "target": 165,
+      "timestamp": "2026-12-17T06:10:36.948617+00:00"
+    },
+    {
+      "main_risk": "The longitudinal cognitive outcome may not distinguish clinically consequential mixed pathology from general disease severity.",
+      "next_test": "Audit independent-cohort follow-up and modality completeness, then test whether adding WMH improves a locked clinical-plus-PET baseline in participant-level held-out data.",
+      "opponent": 164,
+      "outcome": "loss",
+      "reason": "The MRI proposal asks a focused incremental-value question for research stratification and specifies leakage-resistant external validation. The desmoid proposal adds several blood modalities in a rare-disease setting, with independent-cohort access and assay transfer both uncertain.",
+      "target": 165,
+      "timestamp": "2026-12-17T06:10:36.948637+00:00"
+    },
+    {
+      "main_risk": "The MRI strata may not correspond to distinct cognitive trajectories rather than severity or site effects.",
+      "next_test": "Check independent-cohort eligibility and outcomes first; if adequate, compare clinical-plus-PET with clinical-plus-PET-plus-WMH using participant-level splits.",
+      "opponent": 112,
+      "outcome": "loss",
+      "reason": "The MRI proposal has a clearer, more bounded comparison than the spatial electrochemotherapy proposal, which requires matched treated and untreated lesions, longitudinal spatial measurements, and regional outcomes. The latter’s spatial signal could be difficult to separate from composition and patient effects.",
+      "target": 165,
+      "timestamp": "2026-12-17T06:10:36.948647+00:00"
+    },
+    {
+      "main_risk": "Adequate independent cohorts may not contain harmonizable PET, MRI, and longitudinal cognitive data.",
+      "next_test": "Audit independent-cohort completeness and follow-up before modeling; proceed only if a locked incremental comparison against clinical-plus-PET is possible.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "The MRI proposal is more directly anchored to a defined research-stratification use, while the HEV–TLS proposal spans breast cancer subtypes, regimens, assays, and response endpoints. Its biological insight is plausible, but the proposed predictive claim risks becoming a forced, heterogeneous application.",
+      "target": 165,
+      "timestamp": "2026-12-17T06:10:36.948655+00:00"
+    },
+    {
+      "main_risk": "The diagnostic reference standard may incorporate the same hormonal features being evaluated, creating circular apparent gains.",
+      "next_test": "Audit predictor provenance and independently adjudicate the diagnostic endpoint, then test modality-specific incremental decision value against a prespecified clinical baseline in patient-level held-out data.",
+      "opponent": 73,
+      "outcome": "loss",
+      "reason": "PCOS triage has a direct potential management consequence and a clear test of whether added measurements change referral decisions beyond routine clinical and reproductive information. The MRI proposal is limited to research enrichment and depends on a specific mixed-pathology outcome and independent imaging cohorts.",
+      "target": 165,
+      "timestamp": "2026-12-17T06:10:36.948662+00:00"
     }
   ],
   "k_factor": 24,
@@ -2810,10 +2810,10 @@
     },
     "112": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 6,
-      "rating": 1512.08,
-      "wins": 7
+      "rating": 1523.22,
+      "wins": 8
     },
     "113": {
       "draws": 0,
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1512.89,
+      "games": 14,
+      "losses": 7,
+      "rating": 1499.62,
       "wins": 7
     },
     "119": {
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 9,
-      "rating": 1510.67,
-      "wins": 10
+      "rating": 1522.68,
+      "wins": 11
     },
     "141": {
       "draws": 1,
@@ -3195,17 +3195,17 @@
     },
     "164": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 5,
-      "rating": 1510.66,
-      "wins": 6
+      "rating": 1522.25,
+      "wins": 7
     },
     "165": {
       "draws": 0,
-      "games": 7,
-      "losses": 3,
-      "rating": 1510.84,
-      "wins": 4
+      "games": 12,
+      "losses": 7,
+      "rating": 1478.2,
+      "wins": 5
     },
     "166": {
       "draws": 0,
@@ -3664,10 +3664,10 @@
     },
     "73": {
       "draws": 0,
-      "games": 23,
+      "games": 24,
       "losses": 11,
-      "rating": 1513.38,
-      "wins": 12
+      "rating": 1524.55,
+      "wins": 13
     },
     "74": {
       "draws": 0,
