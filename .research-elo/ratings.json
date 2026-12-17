@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The stem-cell/cadmium panel may not generalize to human disease or broader perturbations.",
-      "next_test": "Perform preregistered leave-one-line and leave-one-state-by-perturbation-out tests against interaction-free and nearest-neighbor baselines, including calibration.",
-      "opponent": 18,
-      "outcome": "win",
-      "reason": "Issue 139 has a clearer, cheaper early test using an existing matched genetic and state-transition resource, with useful transferability results even if model gains fail. Issue 18 has greater clinical upside but requires difficult multi-site spatial sampling, treatment timing, and external validation.",
-      "target": 139,
-      "timestamp": "2026-11-19T02:37:48.102701+00:00"
-    },
-    {
-      "main_risk": "Held-out genotype-state combinations may test interpolation or baseline similarity rather than true biological extrapolation.",
-      "next_test": "Evaluate interaction-aware transfer on complete held-out lines and state-perturbation combinations, then compare effect ranking and uncertainty with simple baselines.",
-      "opponent": 113,
-      "outcome": "win",
-      "reason": "Issue 139 offers a more tractable six-month discovery study with defined donor-level leakage controls, strong baselines, and an eight-week discriminating test. Issue 113 has higher potential clinical value but depends on scarce matched longitudinal samples, reproducible cross-patient transitions, and external prediction of resistance modes.",
-      "target": 139,
-      "timestamp": "2026-11-19T02:37:48.102724+00:00"
-    },
-    {
-      "main_risk": "Genetic diversity in the embryonic-stem-cell panel may not capture regulatory variation relevant to general transferability.",
-      "next_test": "Estimate genotype-by-perturbation interactions with whole-line holdouts and replicate selected conserved and context-specific effects in independent lines.",
-      "opponent": 101,
-      "outcome": "win",
-      "reason": "Issue 139 has a lower-risk and earlier decision path based on an existing diversity panel. Issue 101 requires paired baseline-relapse material, causal separation of treatment selection from damage and sampling effects, and proof that timing changes salvage decisions—several long-readout assumptions.",
-      "target": 139,
-      "timestamp": "2026-11-19T02:37:48.102737+00:00"
-    },
-    {
-      "main_risk": "The virtual-cell transfer question may yield limited biological insight if genotype and state effects are dominated by baseline expression or batch.",
-      "next_test": "Run the eight-week held-out-line/state experiment with genotype-only, state-only, nearest-neighbor, and interaction-aware models, using calibration and distance-stratified performance.",
-      "opponent": 127,
-      "outcome": "loss",
-      "reason": "Issue 139 is better suited to six months because the core data and validation structure are comparatively accessible and a result remains useful as a transferability map. Issue 127 has substantial clinical value but depends on reproducible multi-compartment urine assays, consistent endpoints, multi-site transportability, and incremental decision benefit.",
-      "target": 139,
-      "timestamp": "2026-11-19T02:37:48.102743+00:00"
-    },
-    {
-      "main_risk": "The proposed interaction model may not recover conserved regulatory effects beyond broad stress or baseline-state signatures.",
-      "next_test": "Predefine transition and perturbation splits, compare interaction-aware predictions with state-only and nearest-neighbor baselines, and assess whether uncertainty tracks transfer failure.",
-      "opponent": 117,
-      "outcome": "win",
-      "reason": "Issue 139 has a sharper anchor, an existing genetically diverse matched resource, and an earlier falsifiable test. Issue 117 is important but requires patient-level replication of treatment-induced transitions across therapies and platforms, with substantial risk that survival, cell cycle, or batch artifacts explain the signal.",
-      "target": 139,
-      "timestamp": "2026-11-19T02:37:48.102749+00:00"
-    },
-    {
       "main_risk": "Confidence may detect assay or distributional similarity rather than biological prediction error.",
       "next_test": "Run the preregistered 30-condition prospective panel with confidence-ranked and abstained predictions against held-out single-cell responses.",
       "opponent": 84,
@@ -2699,6 +2654,51 @@
       "reason": "PCOS triage has a direct potential management consequence and a clear test of whether added measurements change referral decisions beyond routine clinical and reproductive information. The MRI proposal is limited to research enrichment and depends on a specific mixed-pathology outcome and independent imaging cohorts.",
       "target": 165,
       "timestamp": "2026-12-17T06:10:36.948662+00:00"
+    },
+    {
+      "main_risk": "A standardized, predictor-independent PCOS assessment and suitable independent cohorts may not be available.",
+      "next_test": "Audit candidate cohorts for label provenance, patient-level data, modality coverage, and an untouched external site before fitting models.",
+      "opponent": 73,
+      "outcome": "loss",
+      "reason": "PCOS triage has a clearer near-term clinical decision and a direct way to test whether added measurements change referrals. NGLY1 offers broader discovery potential, but requires disentangling developmental, inflammatory, and lineage effects across specialized models.",
+      "target": 148,
+      "timestamp": "2026-12-17T13:21:35.411024+00:00"
+    },
+    {
+      "main_risk": "NGLY1-specific effects may not be distinguishable from generic developmental or inflammatory responses.",
+      "next_test": "Measure matched NGLY1 loss and correction in one independent donor pair under basal and stimulated conditions, with simple matched-pair and additive baselines, before expanding contexts.",
+      "opponent": 169,
+      "outcome": "win",
+      "reason": "NGLY1 context transfer targets a more general discovery question and has observed phenotypes plus isogenic comparisons to anchor an early experiment. The myeloma proposal is clinically focused, but depends on aligned multimodal data and a decision benefit beyond established risk information.",
+      "target": 148,
+      "timestamp": "2026-12-17T13:21:35.411050+00:00"
+    },
+    {
+      "main_risk": "There may be too few independent patients or lesions to establish spatial value beyond composition and patient effects.",
+      "next_test": "Use the existing longitudinal cohort, if eligible, to test a locked baseline spatial feature against composition and clinical baselines with patient-held-out evaluation.",
+      "opponent": 112,
+      "outcome": "loss",
+      "reason": "The spatial project is anchored to longitudinal treated and untreated lesions and directly tests whether organization adds information beyond cell composition. Its patient-level validation and negative controls make the first branch comparatively concrete; NGLY1 requires more distinct biological and model-transfer assumptions.",
+      "target": 148,
+      "timestamp": "2026-12-17T13:21:35.411061+00:00"
+    },
+    {
+      "main_risk": "An eligible independent cohort with harmonizable histology, preoperative CT, and clinical predictors may not be accessible.",
+      "next_test": "Inventory the candidate external cohort and test segmentation and feature reproducibility across readers and acquisition settings before model comparison.",
+      "opponent": 167,
+      "outcome": "loss",
+      "reason": "CT radiomics has a defined review decision and a reported multicenter external-discrimination result to build on; the proposed work asks the important next question of incremental decision value. NGLY1 has broader discovery scope, but its transfer and mechanistic claims require more experimental steps within six months.",
+      "target": 148,
+      "timestamp": "2026-12-17T13:21:35.411067+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-arrival measurements may not predict target engagement or downstream response independently of sequence and membrane damage.",
+      "next_test": "Blindly measure cytosolic arrival, membrane integrity, target engagement, and response for a small panel of held-out peptide–cargo pairs.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a specific observability problem with broad relevance to interpreting perturbation effects, and the proposed matched delivery, target-engagement, and response test can expose whether the signal is informative. NGLY1 is more disease-anchored but couples context transfer to developmental and inflammatory confounding.",
+      "target": 148,
+      "timestamp": "2026-12-17T13:21:35.411074+00:00"
     }
   ],
   "k_factor": 24,
@@ -2810,10 +2810,10 @@
     },
     "112": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 6,
-      "rating": 1523.22,
-      "wins": 8
+      "rating": 1535.27,
+      "wins": 9
     },
     "113": {
       "draws": 0,
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 9,
-      "rating": 1522.68,
-      "wins": 11
+      "rating": 1533.94,
+      "wins": 12
     },
     "141": {
       "draws": 1,
@@ -3076,10 +3076,10 @@
     },
     "148": {
       "draws": 0,
-      "games": 8,
-      "losses": 3,
-      "rating": 1524.25,
-      "wins": 5
+      "games": 13,
+      "losses": 7,
+      "rating": 1489.85,
+      "wins": 6
     },
     "149": {
       "draws": 0,
@@ -3216,10 +3216,10 @@
     },
     "167": {
       "draws": 0,
-      "games": 8,
+      "games": 9,
       "losses": 3,
-      "rating": 1525.59,
-      "wins": 5
+      "rating": 1537.14,
+      "wins": 6
     },
     "168": {
       "draws": 0,
@@ -3230,9 +3230,9 @@
     },
     "169": {
       "draws": 0,
-      "games": 8,
-      "losses": 3,
-      "rating": 1525.24,
+      "games": 9,
+      "losses": 4,
+      "rating": 1512.79,
       "wins": 5
     },
     "17": {
@@ -3664,10 +3664,10 @@
     },
     "73": {
       "draws": 0,
-      "games": 24,
+      "games": 25,
       "losses": 11,
-      "rating": 1524.55,
-      "wins": 13
+      "rating": 1536.54,
+      "wins": 14
     },
     "74": {
       "draws": 0,
