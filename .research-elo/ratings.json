@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Spatial architecture may be reproducible only within sites or patients.",
-      "next_test": "Construct the locked architecture feature set and test incremental prediction against composition and clinical baselines in an external patient cohort.",
-      "opponent": 66,
-      "outcome": "loss",
-      "reason": "Issue 66 has a clearer fixed anchor: incremental transportable spatial information beyond composition. It offers cheaper negative controls and patient-level external validation, whereas 145 requires a large donor factorial and risks correlated mechanisms.",
-      "target": 145,
-      "timestamp": "2026-11-20T20:29:12.592412+00:00"
-    },
-    {
-      "main_risk": "ARG2 perturbation signatures may remain highly correlated or donor-specific.",
-      "next_test": "Run the matched-donor factorial and test whether held-out dose-context predictions improve over the prespecified simple baselines.",
-      "opponent": 117,
-      "outcome": "win",
-      "reason": "Issue 145 provides a faster, more controlled discriminating experiment with knockout, supplementation, inhibition, oxygen, and donor controls. Issue 117 faces longer and harder state-mapping, survival, and cross-cohort reproducibility assumptions.",
-      "target": 145,
-      "timestamp": "2026-11-20T20:29:12.592430+00:00"
-    },
-    {
-      "main_risk": "The human perivascular transition may be neither longitudinally stable nor independently predictive.",
-      "next_test": "In a single multiplex-imaging pilot, test whether the prespecified perivascular transition adds patient-level prediction beyond composition and chemotherapy exposure.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "Issue 145 has stronger experimental identifiability and a six-week factorial test. Issue 122 depends on obtaining matched human biopsies across cohorts and resolving exposure, inflammation, site, regimen, and recruitment effects.",
-      "target": 145,
-      "timestamp": "2026-11-20T20:29:12.592437+00:00"
-    },
-    {
-      "main_risk": "A spatial glycolytic-inflammatory program may only be detectable after composition and site effects are accounted for.",
-      "next_test": "Test the predefined spatial neighborhood score in pretreatment biopsies against composition-only and anatomical-site baselines.",
-      "opponent": 18,
-      "outcome": "win",
-      "reason": "Issue 145 offers a controlled mechanistic falsification with genetic and pharmacologic perturbations. Issue 18 has compelling biological framing but depends on rare, cross-site human spatial data and anatomical confounding.",
-      "target": 145,
-      "timestamp": "2026-11-20T20:29:12.592441+00:00"
-    },
-    {
-      "main_risk": "A lineage-MAPK transition may be distinguishable only retrospectively or in patient-specific genomic contexts.",
-      "next_test": "Build the locked minimal-residual-disease transition map and test it on later resistance modes in held-out patients.",
-      "opponent": 113,
-      "outcome": "win",
-      "reason": "Issue 145 has the more immediate, controlled, and mutually informative outcome test. Issue 113 has substantial clinical value but stronger longitudinal alignment and independent-cohort reproducibility risks.",
-      "target": 145,
-      "timestamp": "2026-11-20T20:29:12.592446+00:00"
-    },
-    {
       "main_risk": "Cross-cohort response relationships may not transport beyond assay- and composition-specific signals.",
       "next_test": "Run the locked drug-disjoint and double-disjoint analysis on an external cohort and orthogonal viability assay before experimental expansion.",
       "opponent": 43,
@@ -2699,15 +2654,60 @@
       "reason": "Issue 171 is a better bounded investment: it tests dose-specific prediction against strong, interpretable baselines in a defined experimental setting. Issue 147’s reliability-gated extrapolation has broad potential, but wholly withheld constituents and contexts create a harder distribution-shift test, with uncertainty calibration itself dependent on adequate data.",
       "target": 171,
       "timestamp": "2026-12-18T17:44:53.499968+00:00"
+    },
+    {
+      "main_risk": "A suitable independent cohort with pretreatment biopsies and consistently adjudicated response may not be available.",
+      "next_test": "Inventory independent pretreatment samples and outcomes, then test a prespecified niche score against clinical-plus-composition baselines with all specimens grouped by patient.",
+      "opponent": 162,
+      "outcome": "win",
+      "reason": "The granulomatous mastitis proposal has patient-derived single-cell and receptor data to motivate a focused follow-up, whereas the esophageal signal comes from only seven samples. Both need independent pretreatment validation, but the latter starts from a more fragile discovery result.",
+      "target": 116,
+      "timestamp": "2026-12-18T22:07:49.332271+00:00"
+    },
+    {
+      "main_risk": "The mastitis cohort may lack enough pretreatment samples for patient-level replication.",
+      "next_test": "Check whether existing independent pretreatment samples support a blinded, patient-level test of a prespecified niche score beyond clinical and composition baselines.",
+      "opponent": 1,
+      "outcome": "win",
+      "reason": "The mastitis question is a more bounded biological and predictive test. The organoid proposal requires assay success and timely results, patient-response correlation, and evidence that results can inform decisions; that chain is unlikely to resolve within six months.",
+      "target": 116,
+      "timestamp": "2026-12-18T22:07:49.332289+00:00"
+    },
+    {
+      "main_risk": "The Schwann-cell niche may not precede or predict the malignant-cell transition once patient-level composition and sampling are controlled.",
+      "next_test": "In existing longitudinal specimens, test a prespecified pretreatment niche score against the transition outcome with patient-level holdouts and clinical-plus-composition baselines.",
+      "opponent": 67,
+      "outcome": "loss",
+      "reason": "The neuroblastoma proposal is better motivated by an existing longitudinal treatment dataset and could reveal a broadly informative mechanism of chemotherapy escape. The mastitis proposal explicitly starts from post-treatment data that cannot establish whether its candidate states pre-existed therapy.",
+      "target": 116,
+      "timestamp": "2026-12-18T22:07:49.332299+00:00"
+    },
+    {
+      "main_risk": "Gut and plasma signals may fail to transport across sites because of exposure, geography, or processing differences.",
+      "next_test": "Use a locked panel in an independent site-held-out cohort to compare clinical, single-modality, and multimodal models for calibration and net benefit.",
+      "opponent": 134,
+      "outcome": "loss",
+      "reason": "The stroke proposal builds on a prospective multimodal cohort and asks a concrete external decision-validation question with a defined three-month outcome. The mastitis proposal requires obtaining paired biopsies in a potentially constrained cohort before its central pretreatment question can be tested.",
+      "target": 116,
+      "timestamp": "2026-12-18T22:07:49.332306+00:00"
+    },
+    {
+      "main_risk": "The mastitis signal may be treatment-induced or reflect severity, biopsy location, or exposure rather than a pretreatment predictor.",
+      "next_test": "Test a prespecified pretreatment niche score in independent patients against clinical and composition baselines, with site-aware patient-level validation.",
+      "opponent": 57,
+      "outcome": "win",
+      "reason": "The mastitis proposal is anchored to a specific disease, treatment, and patient-level question, with patient-tissue observations motivating the work. The bispecific proposal relies chiefly on model-system evidence and leaves tumor type and target broad, making transfer to clinical response uncertain.",
+      "target": 116,
+      "timestamp": "2026-12-18T22:07:49.332313+00:00"
     }
   ],
   "k_factor": 24,
   "ratings": {
     "1": {
       "draws": 0,
-      "games": 45,
-      "losses": 24,
-      "rating": 1474.05,
+      "games": 46,
+      "losses": 25,
+      "rating": 1462.45,
       "wins": 21
     },
     "10": {
@@ -2838,10 +2838,10 @@
     },
     "116": {
       "draws": 0,
-      "games": 8,
-      "losses": 5,
-      "rating": 1473.74,
-      "wins": 3
+      "games": 13,
+      "losses": 7,
+      "rating": 1484.2,
+      "wins": 6
     },
     "117": {
       "draws": 0,
@@ -2978,10 +2978,10 @@
     },
     "134": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 8,
-      "rating": 1474.33,
-      "wins": 6
+      "rating": 1486.68,
+      "wins": 7
     },
     "135": {
       "draws": 0,
@@ -3181,9 +3181,9 @@
     },
     "162": {
       "draws": 0,
-      "games": 14,
-      "losses": 8,
-      "rating": 1473.91,
+      "games": 15,
+      "losses": 9,
+      "rating": 1461.9,
       "wins": 6
     },
     "163": {
@@ -3552,9 +3552,9 @@
     },
     "57": {
       "draws": 0,
-      "games": 35,
-      "losses": 19,
-      "rating": 1473.11,
+      "games": 36,
+      "losses": 20,
+      "rating": 1461.08,
       "wins": 16
     },
     "58": {
@@ -3629,10 +3629,10 @@
     },
     "67": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 11,
-      "rating": 1473.27,
-      "wins": 9
+      "rating": 1486.1,
+      "wins": 10
     },
     "68": {
       "draws": 0,
