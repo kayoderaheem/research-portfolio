@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Pharmacologic inhibition, supplementation, and knockout may differ because of off-target or downstream effects rather than ARG2-specific biology.",
-      "next_test": "Run the prespecified matched-donor oxygen-by-intervention factorial experiment with orthogonal ARG2 activity and functional readouts.",
-      "opponent": 145,
-      "outcome": "loss",
-      "reason": "ARG2 offers broader translational impact and directly tests whether distinct interventions have separable, actionable effects across donor and hypoxia contexts.",
-      "target": 146,
-      "timestamp": "2026-11-20T11:51:01.370042+00:00"
-    },
-    {
-      "main_risk": "The genotype-by-stress interaction may not generalize beyond the mouse conjunctival model or may fail orthogonal validation.",
-      "next_test": "Measure the held-out intermediate stress response in matched knockout and control animals with transcriptomic plus protein or morphology readouts.",
-      "opponent": 18,
-      "outcome": "loss",
-      "reason": "SPDEF has a clearer causal anchor, controlled factorial design, stronger early stopping criteria, and a substantially cheaper route to distinguishing biology from injury and batch effects.",
-      "target": 146,
-      "timestamp": "2026-11-20T11:51:01.370065+00:00"
-    },
-    {
-      "main_risk": "The proposed virtual-cell interpolation may be an unidentifiable endpoint effect rather than a transportable genotype-by-stress program.",
-      "next_test": "Run the factorial intermediate-dose holdout and test prediction against additive and nearest-stress baselines using an orthogonal assay.",
-      "opponent": 113,
-      "outcome": "loss",
-      "reason": "SPDEF permits an early, well-controlled test of interaction identifiability, whereas the EGFR project depends on difficult longitudinal sampling, state alignment, recurrence across patients, and later resistance readouts.",
-      "target": 146,
-      "timestamp": "2026-11-20T11:51:01.370071+00:00"
-    },
-    {
-      "main_risk": "Paired baseline and relapse profiles may not distinguish therapy selection from sampling, purity, and treatment-exposure confounding.",
-      "next_test": "Blind a locked longitudinal classifier on an independent paired cohort and validate selected clonal timing events with targeted deep sequencing.",
-      "opponent": 101,
-      "outcome": "loss",
-      "reason": "SPDEF has a more tractable causal experiment and earlier decision point; lymphoma resistance timing has high clinical value but requires reliable lineage matching and treatment-effect evidence from sparse paired longitudinal cohorts.",
-      "target": 146,
-      "timestamp": "2026-11-20T11:51:01.370076+00:00"
-    },
-    {
-      "main_risk": "DOK3 may only reflect macrophage abundance or interferon exposure rather than an independent reversible resistance state.",
-      "next_test": "In blinded paired biopsies, test whether DOK3 neighborhood features add patient-level predictive value beyond macrophage abundance and T-cell composition.",
-      "opponent": 114,
-      "outcome": "loss",
-      "reason": "SPDEF is better anchored and easier to falsify prospectively, while DOK3-CARD9 requires reproducible patient-level spatial transitions, response prediction, and functional perturbation in heterogeneous tumors.",
-      "target": 146,
-      "timestamp": "2026-11-20T11:51:01.370080+00:00"
-    },
-    {
       "main_risk": "Spatial architecture may be reproducible only within sites or patients.",
       "next_test": "Construct the locked architecture feature set and test incremental prediction against composition and clinical baselines in an external patient cohort.",
       "opponent": 66,
@@ -2699,6 +2654,51 @@
       "reason": "The CD44v9 proposal tests a consequential causal resistance hypothesis and has useful outcomes even if the marker is not a driver. Its short donor-level perturbation test can distinguish treatment interaction from nonspecific toxicity, whereas the transfer study requires a larger, more resource-intensive allocation experiment before its central claim is resolved.",
       "target": 170,
       "timestamp": "2026-12-18T09:47:58.745979+00:00"
+    },
+    {
+      "main_risk": "The chosen compounds may not show reproducible, measurable dose-specific responses distinct from toxicity.",
+      "next_test": "Run a randomized, replicated pilot dose series with viability controls; compare frozen predictions on held-out doses against dose-agnostic and interpolation baselines.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "Issue 171 offers a bounded, near-term test of whether dose-conditioned predictions beat strong baselines, with reusable value across perturbation studies. Issue 106 has greater potential clinical impact, but depends on several uncertain steps from replicate evolution to early prediction, functional actionability, and patient-level transport.",
+      "target": 171,
+      "timestamp": "2026-12-18T17:44:53.499937+00:00"
+    },
+    {
+      "main_risk": "CD44v9 perturbation may not produce a reproducible treatment-specific benefit across independent donor models.",
+      "next_test": "In a small set of independent PDO donors, test CD44v9 perturbation plus treatment against matched controls and measure both viability and regrowth; proceed only if effects replicate across donors and assays.",
+      "opponent": 108,
+      "outcome": "win",
+      "reason": "Issue 171 tests a broadly useful and unresolved capability with explicit baselines and an early decision point. Issue 108 has a compelling causal question, but its specific CD44v9 dependency and treatment interaction must hold across donors before its translational promise is credible.",
+      "target": 171,
+      "timestamp": "2026-12-18T17:44:53.499954+00:00"
+    },
+    {
+      "main_risk": "Dose-conditioned predictions may fail to outperform interpolation because the selected compounds lack sufficiently reproducible dose effects.",
+      "next_test": "Pilot a randomized, replicated dose series with viability controls and frozen predictions, then compare held-out-dose performance with prespecified simple baselines.",
+      "opponent": 152,
+      "outcome": "win",
+      "reason": "Issue 171 is the stronger current investment: it directly tests whether dose inputs identify measured dose-specific biology, has explicit interpolation and dose-agnostic baselines, and can establish a reusable boundary for model use. Issue 152 asks a narrower marker question that relies on several linked assumptions about condensates, drug specificity, and AURKA dependence.",
+      "target": 171,
+      "timestamp": "2026-12-18T17:44:53.499960+00:00"
+    },
+    {
+      "main_risk": "The dose-series measurements may not separate dose-specific transcriptional effects from toxicity and experimental noise.",
+      "next_test": "Measure replicated expression and viability across randomized doses, then test frozen predictions on held-out doses against dose-agnostic and interpolation baselines.",
+      "opponent": 141,
+      "outcome": "win",
+      "reason": "Issue 171 has a more direct, interpretable test of whether model output captures dose-specific effects rather than label sensitivity. Issue 141 aims at broader regulatory insight, but predicting an unseen pathway perturbation from interferon-stimulation profiles makes causal identification and transfer across cell types uncertain.",
+      "target": 171,
+      "timestamp": "2026-12-18T17:44:53.499964+00:00"
+    },
+    {
+      "main_risk": "The apparent dose signal may reflect prompt sensitivity or sampling noise rather than predictive information about biological response.",
+      "next_test": "Run a small randomized replicated dose pilot with frozen predictions; determine whether held-out-dose performance and dose-contrast directions beat dose-agnostic and interpolation baselines.",
+      "opponent": 147,
+      "outcome": "win",
+      "reason": "Issue 171 is a better bounded investment: it tests dose-specific prediction against strong, interpretable baselines in a defined experimental setting. Issue 147’s reliability-gated extrapolation has broad potential, but wholly withheld constituents and contexts create a harder distribution-shift test, with uncertainty calibration itself dependent on adequate data.",
+      "target": 171,
+      "timestamp": "2026-12-18T17:44:53.499968+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1546.48,
+      "games": 13,
+      "losses": 5,
+      "rating": 1534.47,
       "wins": 8
     },
     "107": {
@@ -2775,9 +2775,9 @@
     },
     "108": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1545.01,
+      "games": 13,
+      "losses": 5,
+      "rating": 1533.46,
       "wins": 8
     },
     "109": {
@@ -3027,9 +3027,9 @@
     },
     "141": {
       "draws": 1,
-      "games": 13,
-      "losses": 4,
-      "rating": 1548.78,
+      "games": 14,
+      "losses": 5,
+      "rating": 1537.89,
       "wins": 8
     },
     "142": {
@@ -3069,9 +3069,9 @@
     },
     "147": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1542.51,
+      "games": 13,
+      "losses": 5,
+      "rating": 1532.2,
       "wins": 8
     },
     "148": {
@@ -3111,9 +3111,9 @@
     },
     "152": {
       "draws": 0,
-      "games": 12,
-      "losses": 4,
-      "rating": 1547.31,
+      "games": 13,
+      "losses": 5,
+      "rating": 1536.08,
       "wins": 8
     },
     "153": {
@@ -3251,10 +3251,10 @@
     },
     "171": {
       "draws": 0,
-      "games": 6,
+      "games": 11,
       "losses": 1,
-      "rating": 1546.08,
-      "wins": 5
+      "rating": 1602.07,
+      "wins": 10
     },
     "18": {
       "draws": 1,
