@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Perturbation embeddings may not capture enough functional similarity to explain observed error.",
-      "next_test": "A sealed target-held-out Perturb-seq benchmark stratified by perturbation-neighborhood coverage and calibrated against fixed and nearest-neighbor baselines.",
-      "opponent": 145,
-      "outcome": "win",
-      "reason": "Issue 144 offers a reusable out-of-distribution gate for virtual-cell predictions with a faster, more general benchmark than the donor-dependent, dose-context-specific CAR-T experiment.",
-      "target": 144,
-      "timestamp": "2026-11-20T02:23:26.635983+00:00"
-    },
-    {
-      "main_risk": "Coverage associations may be dataset- or perturbation-family-specific rather than a transferable identifiability signal.",
-      "next_test": "A prospectively locked 8-week target-held-out or mouse-factory external benchmark that measures coverage-error association and calibration before any threshold tuning.",
-      "opponent": 146,
-      "outcome": "win",
-      "reason": "Issue 144 has broader technology leverage and a cleaner observable benchmark; issue 146 is valuable discovery research but is narrower to conjunctival SPDEF biology and more vulnerable to assay and injury confounding.",
-      "target": 144,
-      "timestamp": "2026-11-20T02:23:26.636001+00:00"
-    },
-    {
-      "main_risk": "A coverage signal could reflect perturbation difficulty or assay effects rather than representation identifiability.",
-      "next_test": "A preregistered independent-library replication of coverage-stratified error and fixed-versus-adaptive predictor calibration.",
-      "opponent": 117,
-      "outcome": "win",
-      "reason": "Both are strong reusable discovery investments, but 144 can test a general abstention or selection principle directly without waiting for scarce paired patient residual-disease outcomes.",
-      "target": 144,
-      "timestamp": "2026-11-20T02:23:26.636008+00:00"
-    },
-    {
-      "main_risk": "Held-out perturbations may lack stable coverage strata or sufficient neighborhood diversity.",
-      "next_test": "Audit prospective perturbation-neighborhood coverage and test one sealed held-out library for calibration and error separation.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "Issue 144 tests a general and directly measurable virtual-cell failure mode, whereas 66 depends on patient-specific spatial architecture, external cohort access, and incremental response prediction, with substantial batch and geometry risks.",
-      "target": 144,
-      "timestamp": "2026-11-20T02:23:26.636012+00:00"
-    },
-    {
-      "main_risk": "Embeddings could encode target difficulty, batch, or library structure rather than identifiable response information.",
-      "next_test": "An 8-week target-held-out benchmark with coverage thresholds locked before outcome evaluation and an independent perturbation library for replication.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "Issue 144 is better anchored by a likely available Perturb-seq benchmark and has broader reuse than the highly assumption-heavy, multi-cohort spatial mechanism in 122.",
-      "target": 144,
-      "timestamp": "2026-11-20T02:23:26.636016+00:00"
-    },
-    {
       "main_risk": "Pharmacologic inhibition, supplementation, and knockout may differ because of off-target or downstream effects rather than ARG2-specific biology.",
       "next_test": "Run the prespecified matched-donor oxygen-by-intervention factorial experiment with orthogonal ARG2 activity and functional readouts.",
       "opponent": 145,
@@ -2699,6 +2654,51 @@
       "reason": "171 is the stronger six-month investment because its central question can be tested in a controlled pilot with explicit baselines and a timely decision. 132 has greater potential clinical value, but depends on a large multi-site cohort, comparable outcome ascertainment, and reliable calibration at ICD thresholds; its stated early test may not resolve those risks.",
       "target": 171,
       "timestamp": "2026-12-18T00:44:00.540246+00:00"
+    },
+    {
+      "main_risk": "The apparent benefit of local anchors may be explained by donor-specific scale or sampling noise rather than useful context information.",
+      "next_test": "Run a small, balanced pilot across donors and perturbations to estimate response reproducibility and donor-level precision; proceed only if an equal-budget allocation comparison is feasible.",
+      "opponent": 156,
+      "outcome": "win",
+      "reason": "The donor-allocation question could yield broadly reusable guidance about when local measurements improve transfer, while the ischemia proposal tests a narrower assay-handling effect across difficult-to-match tumor models. The donor- and target-level validation plan also makes the central comparison interpretable.",
+      "target": 170,
+      "timestamp": "2026-12-18T09:47:58.745939+00:00"
+    },
+    {
+      "main_risk": "The perturbation responses may be too irreproducible across donors to distinguish allocation effects from noise.",
+      "next_test": "Pilot a small donor-by-perturbation panel and assess replicate reliability and the fraction of perturbations with reproducible response directions before committing to the full allocation study.",
+      "opponent": 164,
+      "outcome": "loss",
+      "reason": "The perturbation-allocation study has a prospective, experimentally controlled route to generalizable evidence. The desmoid proposal has clearer clinical relevance, but its value depends on access to an independent cohort with enough outcomes and comparable blood assays; the reported 55-patient cohort alone cannot establish external predictive value.",
+      "target": 170,
+      "timestamp": "2026-12-18T09:47:58.745957+00:00"
+    },
+    {
+      "main_risk": "Local anchor measurements may not improve prediction for held-out perturbations once donor effects and cell-sampling noise are controlled.",
+      "next_test": "Use a small balanced donor pilot to estimate reproducibility and donor-level uncertainty; continue only if it supports a powered equal-budget comparison.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "The donor-transfer problem addresses a broadly useful experimental design question. The melanoma proposal is a narrower model-extrapolation test whose value depends on dynamic predictions generalizing across unseen schedules and resistant contexts, with cell-line results alone limiting translational claims.",
+      "target": 170,
+      "timestamp": "2026-12-18T09:47:58.745965+00:00"
+    },
+    {
+      "main_risk": "A sufficiently powered, independent-donor allocation comparison may be infeasible within the available profiling budget.",
+      "next_test": "Audit donor, perturbation, and cell availability, then use pilot response reliability to determine whether the prespecified held-out-donor comparison can be powered.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The perturbation study has a clearer prospective test of a generalizable capability. The atopic-dermatitis proposal is clinically motivated, but an independent cohort with compatible outcomes and assays is a critical unresolved dependency, and a single-cell signature gain would not by itself establish clinical utility.",
+      "target": 170,
+      "timestamp": "2026-12-18T09:47:58.745971+00:00"
+    },
+    {
+      "main_risk": "CD44v9 may mark persistent cells without being a functionally targetable cause of resistance.",
+      "next_test": "In a few independent PDO donors, verify on-target perturbation and compare treatment interaction with matched non-targeting and no-treatment controls; use rescue where feasible before expanding the panel.",
+      "opponent": 108,
+      "outcome": "loss",
+      "reason": "The CD44v9 proposal tests a consequential causal resistance hypothesis and has useful outcomes even if the marker is not a driver. Its short donor-level perturbation test can distinguish treatment interaction from nonspecific toxicity, whereas the transfer study requires a larger, more resource-intensive allocation experiment before its central claim is resolved.",
+      "target": 170,
+      "timestamp": "2026-12-18T09:47:58.745979+00:00"
     }
   ],
   "k_factor": 24,
@@ -2775,10 +2775,10 @@
     },
     "108": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 4,
-      "rating": 1532.41,
-      "wins": 7
+      "rating": 1545.01,
+      "wins": 8
     },
     "109": {
       "draws": 0,
@@ -3083,9 +3083,9 @@
     },
     "149": {
       "draws": 0,
-      "games": 16,
-      "losses": 7,
-      "rating": 1521.48,
+      "games": 17,
+      "losses": 8,
+      "rating": 1509.64,
       "wins": 9
     },
     "15": {
@@ -3139,9 +3139,9 @@
     },
     "156": {
       "draws": 0,
-      "games": 14,
-      "losses": 6,
-      "rating": 1528.63,
+      "games": 15,
+      "losses": 7,
+      "rating": 1516.56,
       "wins": 8
     },
     "157": {
@@ -3153,9 +3153,9 @@
     },
     "158": {
       "draws": 0,
-      "games": 11,
-      "losses": 4,
-      "rating": 1531.79,
+      "games": 12,
+      "losses": 5,
+      "rating": 1520.0,
       "wins": 7
     },
     "159": {
@@ -3195,10 +3195,10 @@
     },
     "164": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 5,
-      "rating": 1522.25,
-      "wins": 7
+      "rating": 1534.81,
+      "wins": 8
     },
     "165": {
       "draws": 0,
@@ -3244,10 +3244,10 @@
     },
     "170": {
       "draws": 0,
-      "games": 6,
-      "losses": 2,
-      "rating": 1526.54,
-      "wins": 4
+      "games": 11,
+      "losses": 4,
+      "rating": 1537.08,
+      "wins": 7
     },
     "171": {
       "draws": 0,
