@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The radiotherapy modalities may add no transportable value beyond stage and clinical variables.",
-      "next_test": "Run the prespecified patient- and site-held-out modality-ablation analysis for one locked treatment decision.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "Radiotherapy decision value has a clearer clinical anchor, stronger baselines, an explicit net-benefit endpoint, and an informative multisite validation path; the glioblastoma architecture problem depends more heavily on unstable spatial features and external assay transportability.",
-      "target": 123,
-      "timestamp": "2026-11-19T20:44:46.446868+00:00"
-    },
-    {
-      "main_risk": "The required longitudinal multisite radiotherapy cohort and consistent treatment-decision labels may not be available.",
-      "next_test": "Audit availability and harmonization of a multisite cohort, then evaluate one prespecified decision using locked patient-level splits.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "The radiotherapy problem offers higher near-term tractability and credible clinical utility with a defined early decision test, whereas the perivascular mechanism requires paired biopsies, cross-regimen reproducibility, and causal perturbation before its value is established.",
-      "target": 123,
-      "timestamp": "2026-11-19T20:44:46.446886+00:00"
-    },
-    {
-      "main_risk": "Additional radiomics, EBV DNA, or longitudinal imaging may fail to improve calibrated net benefit over clinical staging.",
-      "next_test": "Compare the clinical baseline with each modality addition in a frozen, patient- and site-held-out cohort.",
-      "opponent": 141,
-      "outcome": "win",
-      "reason": "Radiotherapy decision value is closer to an actionable, clinically relevant endpoint and has stronger validation safeguards; the virtual-cell proposal has substantial causal-identifiability and prospective perturbation risk despite its scientific potential.",
-      "target": 123,
-      "timestamp": "2026-11-19T20:44:46.446892+00:00"
-    },
-    {
-      "main_risk": "The multimodal radiotherapy signal may be redundant or nontransportable across institutions.",
-      "next_test": "Perform the locked external modality-ablation and calibration analysis for one radiotherapy decision.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "Radiotherapy provides a broader, clinically consequential problem with flexible modality selection and an early decision-value readout; the bioenergetic virtual-cell problem is narrower and requires several difficult measurements to distinguish correlated causal intermediates.",
-      "target": 123,
-      "timestamp": "2026-11-19T20:44:46.446898+00:00"
-    },
-    {
-      "main_risk": "Clinical treatment thresholds and endpoint definitions may not be sufficiently standardized for a valid decision-value test.",
-      "next_test": "Predefine one treatment decision and assess whether any added modality improves external net benefit and calibration over the clinical baseline.",
-      "opponent": 91,
-      "outcome": "win",
-      "reason": "Radiotherapy has a clearer translational anchor, stronger simple baselines, and an explicit utility-based stop rule; kinetic virtual-cell modeling remains dependent on high-risk identifiability of latent transcriptional states and reliable transfer to unseen perturbations.",
-      "target": 123,
-      "timestamp": "2026-11-19T20:44:46.446902+00:00"
-    },
-    {
       "main_risk": "Perturbation embeddings may not capture enough functional similarity to explain observed error.",
       "next_test": "A sealed target-held-out Perturb-seq benchmark stratified by perturbation-neighborhood coverage and calibrated against fixed and nearest-neighbor baselines.",
       "opponent": 145,
@@ -2699,6 +2654,51 @@
       "reason": "The donor-transfer proposal has a clearer early decision and a randomized equal-budget comparison. The congestion project has substantial clinical promise, but first requires a drug-specific exposure relationship, reliable serial measurements, and transport across sites; that chain is less likely to resolve within six months.",
       "target": 170,
       "timestamp": "2026-12-17T19:46:59.668000+00:00"
+    },
+    {
+      "main_risk": "The model’s dose-conditioned predictions may not capture reproducible dose-specific biology.",
+      "next_test": "Run a small randomized, replicated dose-series pilot with viability controls and compare frozen predictions on held-out doses against prespecified baselines.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "171 has a more bounded, experimentally testable question and a credible early comparison against dose-agnostic and interpolation baselines. 118 has greater potential clinical impact, but requires linked response cohorts and evidence that niche maturity adds value beyond composition and clinical factors.",
+      "target": 171,
+      "timestamp": "2026-12-18T00:44:00.540200+00:00"
+    },
+    {
+      "main_risk": "The dose-series experiment may not yield reproducible, non-cytotoxic dose-dependent expression effects.",
+      "next_test": "Audit whether a small compound panel produces reproducible dose responses and whether frozen predictions beat simple baselines on held-out doses.",
+      "opponent": 169,
+      "outcome": "win",
+      "reason": "171 offers a controlled experiment and an early readout; 169 depends on complete, aligned multimodal patient data, adjudicated outcomes, and independent-site decision value, making its key assumptions harder to resolve within six months.",
+      "target": 171,
+      "timestamp": "2026-12-18T00:44:00.540220+00:00"
+    },
+    {
+      "main_risk": "There may be too few reproducible donor-level responses to distinguish allocation effects from sampling noise.",
+      "next_test": "Use a small balanced donor-by-perturbation pilot to estimate reproducibility and donor-level precision before committing to equal-budget allocation arms.",
+      "opponent": 170,
+      "outcome": "loss",
+      "reason": "170 addresses a broadly useful resource-allocation question for donor transfer and directly tests whether local measurements improve predictions at equal profiling budgets. Its outcomes could guide experiments even if gains depend on the prediction objective; 171 is more tractable but narrower in context.",
+      "target": 171,
+      "timestamp": "2026-12-18T00:44:00.540229+00:00"
+    },
+    {
+      "main_risk": "Dose-conditioned predictions may reflect input sensitivity rather than measured dose-specific biology.",
+      "next_test": "Compare frozen predictions with dose-agnostic and interpolation baselines on replicated, held-out doses in a small controlled pilot.",
+      "opponent": 39,
+      "outcome": "win",
+      "reason": "171 isolates a more bounded dose-identifiability question with straightforward baselines and an early experimental branch. 39 combines several difficult claims—unseen-perturbation generalization, stable state definitions, composition measurement, and neighborhood effects—before its central benefit is established.",
+      "target": 171,
+      "timestamp": "2026-12-18T00:44:00.540236+00:00"
+    },
+    {
+      "main_risk": "The pilot may lack enough reproducible dose-dependent responses to establish performance across compounds.",
+      "next_test": "Run a small replicated dose-series pilot with viability controls, then assess held-out-dose performance against prespecified baselines and compound-level uncertainty.",
+      "opponent": 132,
+      "outcome": "win",
+      "reason": "171 is the stronger six-month investment because its central question can be tested in a controlled pilot with explicit baselines and a timely decision. 132 has greater potential clinical value, but depends on a large multi-site cohort, comparable outcome ascertainment, and reliable calibration at ICD thresholds; its stated early test may not resolve those risks.",
+      "target": 171,
+      "timestamp": "2026-12-18T00:44:00.540246+00:00"
     }
   ],
   "k_factor": 24,
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 15,
-      "losses": 7,
-      "rating": 1511.22,
+      "games": 16,
+      "losses": 8,
+      "rating": 1499.25,
       "wins": 8
     },
     "119": {
@@ -2964,9 +2964,9 @@
     },
     "132": {
       "draws": 0,
-      "games": 14,
-      "losses": 6,
-      "rating": 1518.96,
+      "games": 15,
+      "losses": 7,
+      "rating": 1507.5,
       "wins": 8
     },
     "133": {
@@ -3230,9 +3230,9 @@
     },
     "169": {
       "draws": 0,
-      "games": 9,
-      "losses": 4,
-      "rating": 1512.79,
+      "games": 10,
+      "losses": 5,
+      "rating": 1501.18,
       "wins": 5
     },
     "17": {
@@ -3244,17 +3244,17 @@
     },
     "170": {
       "draws": 0,
-      "games": 5,
+      "games": 6,
       "losses": 2,
-      "rating": 1513.79,
-      "wins": 3
+      "rating": 1526.54,
+      "wins": 4
     },
     "171": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.0,
-      "wins": 1
+      "games": 6,
+      "losses": 1,
+      "rating": 1546.08,
+      "wins": 5
     },
     "18": {
       "draws": 1,
@@ -3412,9 +3412,9 @@
     },
     "39": {
       "draws": 0,
-      "games": 34,
-      "losses": 16,
-      "rating": 1516.77,
+      "games": 35,
+      "losses": 17,
+      "rating": 1504.98,
       "wins": 18
     },
     "4": {
