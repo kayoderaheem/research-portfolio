@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Matched resistance states may be confounded by clonal drift or culture history.",
-      "next_test": "Run the prospective factorial parent/resistant-line experiment with replicate-clustered held-out prediction and strong additive baselines.",
-      "opponent": 32,
-      "outcome": "win",
-      "reason": "Issue 142 has a stronger controlled scientific anchor, cheaper prospective falsification, and clearer discovery value. Issue 32's high clinical impact is offset by substantial adjudication, site, treatment-label, and calibration risks.",
-      "target": 142,
-      "timestamp": "2026-11-21T11:17:55.561587+00:00"
-    },
-    {
-      "main_risk": "H2Aub depletion and differentiation results may instead reflect nonspecific stress or state composition.",
-      "next_test": "Run the 8-arm held-out dose and context experiment and compare against additive and nearest-neighbor baselines.",
-      "opponent": 88,
-      "outcome": "loss",
-      "reason": "Both address chromatin-like causal transfer, but 142 is better anchored in a matched Caco-2 system and has a shorter, more interpretable factorial test. Issue 88 has greater assay and developmental-context complexity.",
-      "target": 142,
-      "timestamp": "2026-11-21T11:17:55.561606+00:00"
-    },
-    {
-      "main_risk": "The sarcoma model has several high-risk accessibility and genotype-transfer assumptions, while issue 142's culture history remains the key confounder.",
-      "next_test": "Prospectively measure matched resistant-line responses across held-out dose and differentiation-context combinations.",
-      "opponent": 35,
-      "outcome": "loss",
-      "reason": "Issue 142 has a clearer fixed system and stronger evidence readiness, whereas issue 35 depends on multiple unverified sarcoma transfer assumptions and multimodal measurement integration.",
-      "target": 142,
-      "timestamp": "2026-11-21T11:17:55.561614+00:00"
-    },
-    {
-      "main_risk": "Drug exposure may not be measurable or controllable enough to mediate clinical treatment response.",
-      "next_test": "Test whether held-out resistance-state predictions improve at least 20% over established additive and nearest-neighbor baselines.",
-      "opponent": 103,
-      "outcome": "loss",
-      "reason": "Issue 142 offers faster controlled readout and less dependence on clinical recruitment, PK sampling, and exposure correction. Issue 103 has meaningful patient impact but substantially higher practical and confounding burden.",
-      "target": 142,
-      "timestamp": "2026-11-21T11:17:55.561620+00:00"
-    },
-    {
-      "main_risk": "Cross-species conservation may be identifiable only as generic stress or shared cell-state structure.",
-      "next_test": "Run the matched held-out drug-dose-differentiation factorial test with replicate-level splits.",
-      "opponent": 38,
-      "outcome": "win",
-      "reason": "Issue 142 has a concrete existing line system and a cheap factorial falsification. Issue 38 is broad, with orthology, baseline alignment, species transfer, and uncertainty all as major simultaneous risks.",
-      "target": 142,
-      "timestamp": "2026-11-21T11:17:55.561625+00:00"
-    },
-    {
       "main_risk": "Independent adjudication of occlusion status and calibration across acquisition sites.",
       "next_test": "Run the locked clinician-versus-AI-ECG head-to-head comparison on artifact-prone, clinically discordant encounters.",
       "opponent": 136,
@@ -2699,6 +2654,51 @@
       "reason": "The apoptosis-combination problem has a clearer route to treatment-relevant evidence: compare against single-agent pharmacology and test locked predictions with apoptosis-specific readouts in unseen contexts. SPDEF is experimentally focused, but its impact is narrower and its virtual-cell value depends on demonstrating useful prediction beyond an additive baseline.",
       "target": 146,
       "timestamp": "2026-12-19T05:24:17.720628+00:00"
+    },
+    {
+      "main_risk": "Whether a harmonized TB cohort has enough adjudicated liver-injury cases and matched measurements for a credible site-held-out test.",
+      "next_test": "Audit candidate cohorts for eligible patients, event counts, sampling chronology, and modality completeness before fitting a clinical-only baseline.",
+      "opponent": 79,
+      "outcome": "win",
+      "reason": "TB liver injury has a more clearly defined clinical outcome and an actionable monitoring use. The sepsis proposal adds the harder task of distinguishing treatment benefit from prognosis, alongside several high-risk measurement and timing assumptions.",
+      "target": 124,
+      "timestamp": "2026-12-19T12:25:51.356364+00:00"
+    },
+    {
+      "main_risk": "Whether the intervention contrasts can identify paracrine effects separately from target depletion, survival, and cell-composition changes.",
+      "next_test": "Run the paired intervention pilot with matched cell numbers and target burden; test whether the measured neighbor-cell response differs across conditions.",
+      "opponent": 94,
+      "outcome": "loss",
+      "reason": "The astrocyte proposal offers controlled mono-culture, conditioned-medium, transwell, and contact comparisons that can directly distinguish candidate mechanisms. The TB proposal depends on access to extensive, matched multimodal cohorts and transportable prediction gains.",
+      "target": 124,
+      "timestamp": "2026-12-19T12:25:51.356382+00:00"
+    },
+    {
+      "main_risk": "Whether there are enough consistently adjudicated cases across independent sites to assess calibration and decision value.",
+      "next_test": "Check event counts, endpoint consistency, and modality availability in candidate cohorts, then compare a site-held-out clinical baseline with molecular additions.",
+      "opponent": 74,
+      "outcome": "win",
+      "reason": "TB liver injury provides a more immediate, clinically actionable prediction target than newborn follow-up selection, whose meaningful endpoint and decision impact remain uncertain. Both require external validation, but the TB proposal makes the intended action and outcome more concrete.",
+      "target": 124,
+      "timestamp": "2026-12-19T12:25:51.356392+00:00"
+    },
+    {
+      "main_risk": "Whether a suitable TB cohort supports external validation with enough events and measurements collected before injury.",
+      "next_test": "Perform a cohort feasibility audit for adjudicated outcomes, pre-injury sampling, and independent-site coverage before model development.",
+      "opponent": 32,
+      "outcome": "win",
+      "reason": "TB liver injury has a clearer outcome and monitoring decision. The myocarditis proposal must first establish reproducible treatment or monitoring labels, and its multimodal gains may reflect referral, scan, or treatment-timing differences rather than useful biology.",
+      "target": 124,
+      "timestamp": "2026-12-19T12:25:51.356398+00:00"
+    },
+    {
+      "main_risk": "Whether chromatin-state features transfer to held-out loci or perturbation combinations rather than encoding locus-specific sequence or family effects.",
+      "next_test": "Evaluate existing perturbation data with locus-family-held-out splits against initial-state-only and additive baselines before commissioning new experiments.",
+      "opponent": 143,
+      "outcome": "loss",
+      "reason": "The enhancer-memory proposal can test causal counterfactuals with controlled perturbations and may yield informative results even if transfer fails. The TB proposal has greater direct clinical relevance but hinges on extensive cohort access and transportable multimodal value.",
+      "target": 124,
+      "timestamp": "2026-12-19T12:25:51.356405+00:00"
     }
   ],
   "k_factor": 24,
@@ -2901,10 +2901,10 @@
     },
     "124": {
       "draws": 0,
-      "games": 8,
-      "losses": 7,
-      "rating": 1432.06,
-      "wins": 1
+      "games": 13,
+      "losses": 9,
+      "rating": 1442.53,
+      "wins": 4
     },
     "125": {
       "draws": 0,
@@ -3041,10 +3041,10 @@
     },
     "143": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 9,
-      "rating": 1434.04,
-      "wins": 3
+      "rating": 1446.77,
+      "wins": 4
     },
     "144": {
       "draws": 0,
@@ -3363,9 +3363,9 @@
     },
     "32": {
       "draws": 0,
-      "games": 26,
-      "losses": 16,
-      "rating": 1433.83,
+      "games": 27,
+      "losses": 17,
+      "rating": 1422.17,
       "wins": 10
     },
     "33": {
@@ -3685,9 +3685,9 @@
     },
     "74": {
       "draws": 0,
-      "games": 14,
-      "losses": 10,
-      "rating": 1431.07,
+      "games": 15,
+      "losses": 11,
+      "rating": 1419.09,
       "wins": 4
     },
     "75": {
@@ -3720,9 +3720,9 @@
     },
     "79": {
       "draws": 0,
-      "games": 14,
-      "losses": 10,
-      "rating": 1431.94,
+      "games": 15,
+      "losses": 11,
+      "rating": 1419.94,
       "wins": 4
     },
     "8": {
@@ -3839,10 +3839,10 @@
     },
     "94": {
       "draws": 0,
-      "games": 16,
+      "games": 17,
       "losses": 11,
-      "rating": 1431.44,
-      "wins": 5
+      "rating": 1443.88,
+      "wins": 6
     },
     "95": {
       "draws": 0,
