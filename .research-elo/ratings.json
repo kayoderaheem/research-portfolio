@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Independent adjudication of occlusion status and calibration across acquisition sites.",
-      "next_test": "Run the locked clinician-versus-AI-ECG head-to-head comparison on artifact-prone, clinically discordant encounters.",
-      "opponent": 136,
-      "outcome": "win",
-      "reason": "Issue 126 has a clearer clinical anchor, stronger established baselines, and a direct external-site decision test, whereas 136 depends on incident-outcome follow-up and may mostly duplicate existing risk scores.",
-      "target": 126,
-      "timestamp": "2026-11-21T19:24:12.860346+00:00"
-    },
-    {
-      "main_risk": "The occlusion reference standard may remain confounded or poorly identifiable despite blinded adjudication.",
-      "next_test": "Complete blinded adjudication and a patient-level external comparison of clinician, AI-ECG, and combined decision strategies.",
-      "opponent": 108,
-      "outcome": "win",
-      "reason": "Issue 126 has a more direct, actionable clinical readout and cleaner continue/stop thresholds; 108 is a scientifically important causal test but requires stronger in vivo and immune-context validation to establish dependency.",
-      "target": 126,
-      "timestamp": "2026-11-21T19:24:12.860367+00:00"
-    },
-    {
-      "main_risk": "AI-ECG benefit may disappear when compared with strong clinician and troponin baselines.",
-      "next_test": "Test a frozen AI-ECG pipeline and threshold on an independent hospital system before recalibration.",
-      "opponent": 51,
-      "outcome": "win",
-      "reason": "Issue 126 offers a fixed clinical decision problem with external transport and calibration as decisive outcomes, while 51 is more assay-transport-oriented and may yield only platform-dependent correlations.",
-      "target": 126,
-      "timestamp": "2026-11-21T19:24:12.860376+00:00"
-    },
-    {
-      "main_risk": "Site- and population-specific prevalence or treatment pathways may dominate apparent AI-ECG decision benefit.",
-      "next_test": "Measure missed-occlusion and false-activation rates alongside calibration at prespecified thresholds across major sites and subgroups.",
-      "opponent": 104,
-      "outcome": "win",
-      "reason": "Issue 126 has a more definite clinical endpoint and stronger comparative baselines; 104 is vulnerable to sex-subgroup imbalance, confounding, and assay-batch effects that require substantially better-balanced cohorts.",
-      "target": 126,
-      "timestamp": "2026-11-21T19:24:12.860382+00:00"
-    },
-    {
-      "main_risk": "A virtual spatial response may be fundamentally unidentifiable from source observations in the unseen perturbation-context setting.",
-      "next_test": "Select one unseen perturbation-context pair and compare preregistered localization and abundance predictions with source resampling and spatial transport baselines.",
-      "opponent": 87,
-      "outcome": "win",
-      "reason": "Issue 126 is the stronger near-term investment because its scientific and clinical value is directly measurable and the baseline is explicit; 87's broader virtual-cell framework carries a higher fundamental identifiability risk and may produce benchmark gains without biological falsification.",
-      "target": 126,
-      "timestamp": "2026-11-21T19:24:12.860388+00:00"
-    },
-    {
       "main_risk": "The pretreatment myeloid niche may not predict a reproducible necrosis-to-adaptive trajectory.",
       "next_test": "In paired pretreatment and early-on-treatment specimens, test whether spatial inflammatory niches outperform myeloid abundance under patient-level validation.",
       "opponent": 64,
@@ -2699,6 +2654,51 @@
       "reason": "The enhancer-memory proposal can test causal counterfactuals with controlled perturbations and may yield informative results even if transfer fails. The TB proposal has greater direct clinical relevance but hinges on extensive cohort access and transportable multimodal value.",
       "target": 124,
       "timestamp": "2026-12-19T12:25:51.356405+00:00"
+    },
+    {
+      "main_risk": "Baseline chromatin may add no reproducible predictive information beyond expression and donor or batch effects.",
+      "next_test": "Run a small matched DNMT3A-loss pilot across independent macrophage batches and compare expression-only with expression-plus-chromatin predictions on held-out batches.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "172 is a more tractable six-month investment: it tests a focused, donor-held-out question against strong baselines, while 174 also depends on effective HIVEP2 suppression in fragile donor islets and separating its effects from generic perturbation.",
+      "target": 172,
+      "timestamp": "2026-12-19T19:09:16.164136+00:00"
+    },
+    {
+      "main_risk": "Chromatin features may not improve prediction beyond baseline expression in held-out donors.",
+      "next_test": "Measure baseline chromatin and post-perturbation expression in a small donor-blocked pilot, then compare prespecified nested models on held-out donors or batches.",
+      "opponent": 173,
+      "outcome": "win",
+      "reason": "172 offers a more bounded test of whether baseline measurements improve prediction. 173 additionally relies on a lipid mediator sequence, temporal ordering, rescue specificity, and transfer across perturbation routes, creating more high-risk assumptions to resolve.",
+      "target": 172,
+      "timestamp": "2026-12-19T19:09:16.164157+00:00"
+    },
+    {
+      "main_risk": "The macrophage DNMT3A response or its chromatin predictors may not reproduce across donor backgrounds.",
+      "next_test": "Test prespecified locus responses and incremental chromatin-model performance across independent macrophage differentiation batches.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "118 has potentially greater clinical reach, but its value depends on linked treatment outcomes, transportable spatial scores, and separating niche maturity from composition and response-associated inflammation. 172 has a narrower but clearer experimental question and an earlier discriminating test.",
+      "target": 172,
+      "timestamp": "2026-12-19T19:09:16.164165+00:00"
+    },
+    {
+      "main_risk": "An accessible, well-aligned external myeloma cohort could show PET-CT provides meaningful decision value and change the priority.",
+      "next_test": "Run the matched macrophage pilot and determine whether chromatin improves held-out prediction over expression-only baselines.",
+      "opponent": 169,
+      "outcome": "win",
+      "reason": "172 is the stronger near-term research investment: it targets a specific biological identifiability question with an experimental pilot. 169 has a defined clinical use, but its incremental value depends on aligned multimodal records and external net benefit beyond established risk variables—evidence not established in the proposal.",
+      "target": 172,
+      "timestamp": "2026-12-19T19:09:16.164172+00:00"
+    },
+    {
+      "main_risk": "172 may yield a context-specific result that does not generalize across donors or macrophage models.",
+      "next_test": "Use a small donor-blocked pilot to assess response reproducibility and incremental chromatin value, with prespecified continue, refine, or stop criteria.",
+      "opponent": 39,
+      "outcome": "win",
+      "reason": "39 has broader potential, but its proposed capability spans unseen targets, contexts, state definitions, and neighborhood effects, with substantial validation demands. 172 is a more focused six-month bet with a concrete early test and interpretable outcomes even if the favored prediction fails.",
+      "target": 172,
+      "timestamp": "2026-12-19T19:09:16.164178+00:00"
     }
   ],
   "k_factor": 24,
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 16,
-      "losses": 8,
-      "rating": 1499.25,
+      "games": 17,
+      "losses": 9,
+      "rating": 1488.09,
       "wins": 8
     },
     "119": {
@@ -3230,9 +3230,9 @@
     },
     "169": {
       "draws": 0,
-      "games": 10,
-      "losses": 5,
-      "rating": 1501.18,
+      "games": 11,
+      "losses": 6,
+      "rating": 1490.34,
       "wins": 5
     },
     "17": {
@@ -3255,6 +3255,27 @@
       "losses": 1,
       "rating": 1602.07,
       "wins": 10
+    },
+    "172": {
+      "draws": 0,
+      "games": 5,
+      "losses": 0,
+      "rating": 1556.19,
+      "wins": 5
+    },
+    "173": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.41,
+      "wins": 0
+    },
+    "174": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "18": {
       "draws": 1,
@@ -3412,9 +3433,9 @@
     },
     "39": {
       "draws": 0,
-      "games": 35,
-      "losses": 17,
-      "rating": 1504.98,
+      "games": 36,
+      "losses": 18,
+      "rating": 1494.38,
       "wins": 18
     },
     "4": {
