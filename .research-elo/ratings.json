@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The pretreatment myeloid niche may not predict a reproducible necrosis-to-adaptive trajectory.",
-      "next_test": "In paired pretreatment and early-on-treatment specimens, test whether spatial inflammatory niches outperform myeloid abundance under patient-level validation.",
-      "opponent": 64,
-      "outcome": "loss",
-      "reason": "The osteosarcoma STING problem has a clearer patient-level anchor, credible clinical value, and stronger spatial mechanism test. The virtual-cell project has broader discovery value but depends on multiple difficult identifiability and transfer assumptions.",
-      "target": 143,
-      "timestamp": "2026-11-22T01:24:01.437872+00:00"
-    },
-    {
-      "main_risk": "Metabolic signals may add no decision value beyond developmental history and behavioral assessment.",
-      "next_test": "Compare incremental net benefit and calibration of the locked multimodal panel against the strongest clinical triage baseline in an external diagnostic site.",
-      "opponent": 128,
-      "outcome": "loss",
-      "reason": "Issue 143 provides a more general, falsifiable perturbation framework and clearer matched causal tests. The autism panel is exposed to substantial diagnostic, confounding, collection, and referral-bias risks that could produce site-specific rather than biological value.",
-      "target": 143,
-      "timestamp": "2026-11-22T01:24:01.437891+00:00"
-    },
-    {
-      "main_risk": "Fibroblast context may mark aggressiveness or burden rather than causally modify MYC-inhibitor response.",
-      "next_test": "Measure the spatial interaction and MYC target engagement in 30 specimens, then compare matched fibroblast-preserving and fibroblast-disrupted explants.",
-      "opponent": 115,
-      "outcome": "loss",
-      "reason": "Issue 115 has a more concrete precision-medicine anchor and a relatively cheap 12-week spatial explant test. Issue 143 has broader reusable value but more assumptions about counterfactual identifiability and transferable chromatin state.",
-      "target": 143,
-      "timestamp": "2026-11-22T01:24:01.437901+00:00"
-    },
-    {
-      "main_risk": "The ERK/Fra-1 persistence may be a generic stress or pre-existing-state effect rather than a treatment-induced niche transition.",
-      "next_test": "Use matched untreated and MCL1-inhibited specimens with live ERK/Fra-1 imaging, cell tracking, and fibroblast-distance annotations.",
-      "opponent": 62,
-      "outcome": "win",
-      "reason": "Issue 62 has a tighter eight-week readout, strong matched longitudinal controls, and an explicit causal fibroblast-FGFR branch test. Issue 143 asks for broader model transfer across loci and contexts before a similarly clear mechanism is established.",
-      "target": 143,
-      "timestamp": "2026-11-22T01:24:01.437908+00:00"
-    },
-    {
-      "main_risk": "A rare-disease cohort may not support stable calibration or external transport after patient-level partitioning.",
-      "next_test": "Compare GFAP-only, MRI-only, genotype-only, clinical, and multimodal models in nested patient-level validation for 12-month functional change.",
-      "opponent": 82,
-      "outcome": "win",
-      "reason": "Issue 143 has a shorter, more directly falsifiable perturbation test and can produce informative negative, timing, and transfer outcomes. Issue 82 is clinically important but depends on rare-cohort access, 12-month outcomes, scanner portability, and disentangling treatment-modified GFAP.",
-      "target": 143,
-      "timestamp": "2026-11-22T01:24:01.437915+00:00"
-    },
-    {
       "main_risk": "Whether pathogen and host-response states reflect treatment benefit rather than prognosis or timing.",
       "next_test": "Lock the treatment pathway and utility threshold, then run a short repeated-measurement pilot against severity and pathogen baselines.",
       "opponent": 79,
@@ -2699,6 +2654,51 @@
       "reason": "39 has broader potential, but its proposed capability spans unseen targets, contexts, state definitions, and neighborhood effects, with substantial validation demands. 172 is a more focused six-month bet with a concrete early test and interpretable outcomes even if the favored prediction fails.",
       "target": 172,
       "timestamp": "2026-12-19T19:09:16.164178+00:00"
+    },
+    {
+      "main_risk": "SCD perturbation may not produce reproducible lipid and state changes across independent donors.",
+      "next_test": "Run the prespecified donor-blocked SCD perturbation/rescue pilot, checking viability, lipid and pathway changes, and state-marker reproducibility before evaluating prediction against simple baselines.",
+      "opponent": 155,
+      "outcome": "win",
+      "reason": "The SCD question has a focused mechanistic anchor, matched perturbation and rescue controls, and a donor-blocked pilot that can test the core biology before model claims. The organoid project has greater direct clinical relevance, but depends on sufficient regimen-matched patient records, assay consistency, and an external underrepresented cohort—an uncertain chain for six months.",
+      "target": 173,
+      "timestamp": "2026-12-19T23:55:01.233836+00:00"
+    },
+    {
+      "main_risk": "The SCD lipid and mTORC1 measurements may be correlated consequences rather than informative mediators of the state response.",
+      "next_test": "Use a donor-blocked SCD perturbation/rescue pilot with prespecified lipid, pathway, viability, and state readouts; stop or refine if the mediator changes or state effect is not reproducible.",
+      "opponent": 154,
+      "outcome": "win",
+      "reason": "The SCD project offers an earlier, more interpretable test of a defined mechanism. The cervical-cancer project must establish meaningful exposure matching and tumor-model radiosensitization, then harmonize an independent clinical cohort; retrospective clinical association would still not establish treatment benefit.",
+      "target": 173,
+      "timestamp": "2026-12-19T23:55:01.233857+00:00"
+    },
+    {
+      "main_risk": "SCD perturbation may not yield a reproducible state change or measurable mediator shift across donors.",
+      "next_test": "Conduct the donor-blocked SCD perturbation/rescue pilot and require reproducible effects beyond mean-shift and expression-only baselines before investing in cross-route prediction.",
+      "opponent": 118,
+      "outcome": "loss",
+      "reason": "The HEV–TLS question could have broader treatment-stratification impact, but requires spatial scores to add information beyond immune composition and subtype and to replicate across patients, cohorts, and potentially platforms. The SCD project has a more bounded mechanistic test and clearer outcomes if the favored prediction hypothesis fails.",
+      "target": 173,
+      "timestamp": "2026-12-19T23:55:01.233865+00:00"
+    },
+    {
+      "main_risk": "SCD-associated lipid and mTORC1 changes may not precede or explain the macrophage-state response.",
+      "next_test": "Run the short, donor-blocked SCD perturbation/rescue pilot with time-resolved mediator and state measurements, retaining simple prediction baselines.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "Both are focused causal perturbation questions with donor-level validation. SCD has a stronger built-in contrast—upstream lipogenesis perturbation and mTORC1 rescue—that can distinguish pathway-specific explanations; HIVEP2 depends on successful suppression in human islets and a reproducible occupancy-defined target set.",
+      "target": 173,
+      "timestamp": "2026-12-19T23:55:01.233870+00:00"
+    },
+    {
+      "main_risk": "SCD-dependent lipid and state effects may not replicate across donors or perturbation routes.",
+      "next_test": "Test the prespecified SCD lipid, pathway, and state effects in a donor-blocked pilot with rescue and controls; proceed to held-out-route prediction only if those effects are reproducible.",
+      "opponent": 117,
+      "outcome": "win",
+      "reason": "The gastric transition project has substantial discovery potential, but needs paired patient tumors after epigenetic therapy and must separate true state transitions from survival, proliferation, and batch effects before testing residual-disease prediction. The SCD project offers a more contained experimental decision within the investment horizon and useful mechanistic outcomes even if prediction fails.",
+      "target": 173,
+      "timestamp": "2026-12-19T23:55:01.233876+00:00"
     }
   ],
   "k_factor": 24,
@@ -2845,17 +2845,17 @@
     },
     "117": {
       "draws": 0,
-      "games": 21,
-      "losses": 11,
-      "rating": 1487.92,
+      "games": 22,
+      "losses": 12,
+      "rating": 1476.71,
       "wins": 10
     },
     "118": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 9,
-      "rating": 1488.09,
-      "wins": 8
+      "rating": 1500.91,
+      "wins": 9
     },
     "119": {
       "draws": 0,
@@ -3125,16 +3125,16 @@
     },
     "154": {
       "draws": 0,
-      "games": 11,
-      "losses": 6,
-      "rating": 1488.17,
+      "games": 12,
+      "losses": 7,
+      "rating": 1476.59,
       "wins": 5
     },
     "155": {
       "draws": 0,
-      "games": 13,
-      "losses": 7,
-      "rating": 1488.18,
+      "games": 14,
+      "losses": 8,
+      "rating": 1476.19,
       "wins": 6
     },
     "156": {
@@ -3265,16 +3265,16 @@
     },
     "173": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.41,
-      "wins": 0
+      "games": 6,
+      "losses": 2,
+      "rating": 1521.98,
+      "wins": 4
     },
     "174": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
+      "games": 2,
+      "losses": 2,
+      "rating": 1476.39,
       "wins": 0
     },
     "18": {
