@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Cross-cohort response relationships may not transport beyond assay- and composition-specific signals.",
-      "next_test": "Run the locked drug-disjoint and double-disjoint analysis on an external cohort and orthogonal viability assay before experimental expansion.",
-      "opponent": 43,
-      "outcome": "loss",
-      "reason": "Issue 43 has broader precision-medicine and discovery impact, stronger evidence readiness, and a fixed anchor spanning transportability, while its primary failure modes are explicit and testable.",
-      "target": 144,
-      "timestamp": "2026-11-21T02:25:21.167041+00:00"
-    },
-    {
-      "main_risk": "Perturbation embeddings may merely proxy difficult perturbations or dataset artifacts rather than identifiable support.",
-      "next_test": "Evaluate a pre-registered, sealed target-held-out split against fixed and neighbor baselines, with a second independent perturbation library.",
-      "opponent": 138,
-      "outcome": "win",
-      "reason": "Issue 144 has the narrower, cheaper scientific anchor and can test a reusable coverage signal across perturbation families; issue 138 spreads risk across combinations, doses, compounds, contexts, and prospective assays.",
-      "target": 144,
-      "timestamp": "2026-11-21T02:25:21.167056+00:00"
-    },
-    {
-      "main_risk": "A corneal imaging signal could be confounded by diabetes severity, tissue quality, site, or reader effects.",
-      "next_test": "Compare the frozen imaging and clinical nested models in one patient-held-out independent site with blinded adjudication.",
-      "opponent": 31,
-      "outcome": "win",
-      "reason": "Issue 144 offers a direct 8-week discriminating test and reusable virtual-cell safeguard, whereas issue 31 must solve reference-standard circularity, device harmonization, incremental value, and site recalibration for patient-level benefit.",
-      "target": 144,
-      "timestamp": "2026-11-21T02:25:21.167071+00:00"
-    },
-    {
-      "main_risk": "The difficult-airway endpoint may not be reproducible or may leak procedure-derived information.",
-      "next_test": "Run a pre-registered patient-level nested comparison of clinical versus clinical-plus-ultrasound at the fixed preparation threshold.",
-      "opponent": 78,
-      "outcome": "win",
-      "reason": "Issue 144 has fewer operational and validation dependencies and can yield a transferable abstention benchmark. Issue 78 has credible clinical impact but substantial endpoint, operator, consent, missingness, and subgroup-calibration risks.",
-      "target": 144,
-      "timestamp": "2026-11-21T02:25:21.167075+00:00"
-    },
-    {
-      "main_risk": "HEV-TLS maturity may be only a proxy for lymphocyte composition or pretreatment inflammation.",
-      "next_test": "Compare blinded patient-level HEV-TLS niche scores against composition and clinical baselines in pretreatment response-linked sections.",
-      "opponent": 118,
-      "outcome": "win",
-      "reason": "Issue 144 provides a cheaper and more general test of representation-based extrapolation, while issue 118 must establish that spatial maturity adds independent value beyond immune abundance, subtype, tissue quality, and treatment selection.",
-      "target": 144,
-      "timestamp": "2026-11-21T02:25:21.167078+00:00"
-    },
-    {
       "main_risk": "Matched resistance states may be confounded by clonal drift or culture history.",
       "next_test": "Run the prospective factorial parent/resistant-line experiment with replicate-clustered held-out prediction and strong additive baselines.",
       "opponent": 32,
@@ -2699,6 +2654,51 @@
       "reason": "The mastitis proposal is anchored to a specific disease, treatment, and patient-level question, with patient-tissue observations motivating the work. The bispecific proposal relies chiefly on model-system evidence and leaves tumor type and target broad, making transfer to clinical response uncertain.",
       "target": 116,
       "timestamp": "2026-12-18T22:07:49.332313+00:00"
+    },
+    {
+      "main_risk": "The SPDEF interaction may be nonspecific injury or batch effects rather than a reproducible genotype-dependent program.",
+      "next_test": "Run a small, mouse-level WT/knockout factorial pilot across control and stress, checking batch balance and whether the interaction reproduces in one orthogonal barrier or inflammatory readout.",
+      "opponent": 23,
+      "outcome": "win",
+      "reason": "SPDEF has a narrower, more directly testable causal question, defined baselines, and an early orthogonal-readout test. The knee project has greater clinical reach, but depends on first specifying a deliverable rehabilitation decision and assembling cross-site prospective evidence.",
+      "target": 146,
+      "timestamp": "2026-12-19T05:24:17.720575+00:00"
+    },
+    {
+      "main_risk": "The observed SPDEF-by-stress effect may not replicate independently of injury severity.",
+      "next_test": "Test the prespecified SPDEF-by-stress interaction in a small independent factorial cohort, with an orthogonal protein or morphology endpoint.",
+      "opponent": 88,
+      "outcome": "win",
+      "reason": "SPDEF offers a more contained experiment and an earlier decision point. The chromatin project could yield broader mechanistic insight, but requires interpretable acute perturbation, temporal resolution, and transfer to an unseen developmental context before its counterfactual claims are credible.",
+      "target": 146,
+      "timestamp": "2026-12-19T05:24:17.720597+00:00"
+    },
+    {
+      "main_risk": "Termination-factor perturbation may cause pleiotropic stress rather than isolate a reversible safeguard for re-entry fidelity.",
+      "next_test": "Before building the dynamic model, test whether independent depletion and restoration produce a reproducible, non-toxic change in cohesin organization and re-entry in tracked lineages.",
+      "opponent": 41,
+      "outcome": "win",
+      "reason": "The SPDEF question is more tightly bounded and has a simpler early falsification path. The yeast project’s potentially broad insight into reversible chromatin states rests on several linked assumptions about perturbation specificity, causal ordering, lineage selection, and schedule coverage.",
+      "target": 146,
+      "timestamp": "2026-12-19T05:24:17.720607+00:00"
+    },
+    {
+      "main_risk": "The SPDEF interaction may disappear across independent animals or orthogonal measurements.",
+      "next_test": "First verify batch balance and replicate the genotype-by-stress effect in a small independent cohort using one prespecified orthogonal endpoint.",
+      "opponent": 109,
+      "outcome": "win",
+      "reason": "SPDEF is the stronger six-month scientific investment because it tests a specific biological interaction with an early experimental readout. The genome project has potential clinical value, but incremental response prediction depends on adequate matched outcome data, reliable structural calls, and external validation that are not established in the proposal.",
+      "target": 146,
+      "timestamp": "2026-12-19T05:24:17.720614+00:00"
+    },
+    {
+      "main_risk": "Combination effects may not transfer beyond training-like models or outperform single-agent pharmacology and simple synergy baselines.",
+      "next_test": "Run a blinded, small dose-matrix pilot in one unseen differentiation or p53 context, comparing the strongest baseline with viability and a direct apoptosis readout.",
+      "opponent": 40,
+      "outcome": "loss",
+      "reason": "The apoptosis-combination problem has a clearer route to treatment-relevant evidence: compare against single-agent pharmacology and test locked predictions with apoptosis-specific readouts in unseen contexts. SPDEF is experimentally focused, but its impact is narrower and its virtual-cell value depends on demonstrating useful prediction beyond an additive baseline.",
+      "target": 146,
+      "timestamp": "2026-12-19T05:24:17.720628+00:00"
     }
   ],
   "k_factor": 24,
@@ -2782,9 +2782,9 @@
     },
     "109": {
       "draws": 0,
-      "games": 20,
-      "losses": 12,
-      "rating": 1455.52,
+      "games": 21,
+      "losses": 13,
+      "rating": 1444.73,
       "wins": 8
     },
     "11": {
@@ -3062,10 +3062,10 @@
     },
     "146": {
       "draws": 0,
-      "games": 8,
-      "losses": 6,
-      "rating": 1455.9,
-      "wins": 2
+      "games": 13,
+      "losses": 7,
+      "rating": 1487.89,
+      "wins": 6
     },
     "147": {
       "draws": 0,
@@ -3293,9 +3293,9 @@
     },
     "23": {
       "draws": 0,
-      "games": 32,
-      "losses": 18,
-      "rating": 1455.98,
+      "games": 33,
+      "losses": 19,
+      "rating": 1443.98,
       "wins": 14
     },
     "24": {
@@ -3426,16 +3426,16 @@
     },
     "40": {
       "draws": 1,
-      "games": 37,
+      "games": 38,
       "losses": 20,
-      "rating": 1455.2,
-      "wins": 16
+      "rating": 1468.79,
+      "wins": 17
     },
     "41": {
       "draws": 0,
-      "games": 30,
-      "losses": 17,
-      "rating": 1456.26,
+      "games": 31,
+      "losses": 18,
+      "rating": 1445.06,
       "wins": 13
     },
     "42": {
@@ -3790,9 +3790,9 @@
     },
     "88": {
       "draws": 0,
-      "games": 16,
-      "losses": 10,
-      "rating": 1456.0,
+      "games": 17,
+      "losses": 11,
+      "rating": 1444.41,
       "wins": 6
     },
     "89": {
