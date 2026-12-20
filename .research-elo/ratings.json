@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Training-only reliability may fail to calibrate or generalize to wholly withheld constituents and contexts.",
-      "next_test": "Cross-fitted calibration and matched-coverage additive-versus-residual comparison across constituents held completely out of development.",
-      "opponent": 148,
-      "outcome": "win",
-      "reason": "Issue 147 has broader reusable value across perturbation modalities and contexts, with a clearer eight-week factorial test and more informative abstention rules. Issue 148 is compelling but depends on separating NGLY1-specific biology from generic developmental and inflammatory effects in a rarer model system.",
-      "target": 147,
-      "timestamp": "2026-11-23T01:48:09.372753+00:00"
-    },
-    {
-      "main_risk": "Reliability or uncertainty may track measurement noise rather than genuine interaction identifiability.",
-      "next_test": "An eight-week factorial screen comparing abstention error and calibration against additive baselines for combinations sharing and withholding constituents.",
-      "opponent": 149,
-      "outcome": "win",
-      "reason": "Issue 147 offers more general and reusable scientific value for combination perturbation modeling, while issue 149 has similar modeling risk but narrower melanoma-context applicability and a slower discriminating experiment.",
-      "target": 147,
-      "timestamp": "2026-11-23T01:48:09.372774+00:00"
-    },
-    {
-      "main_risk": "Architecture features may encode patient, site, composition, or sampling geometry rather than transportable treatment-response biology.",
-      "next_test": "Locked leave-one-patient-out stability test for architecture features after exact composition and clinical-covariate adjustment.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "Issue 147 has a more tractable fixed anchor and clearer null branch. Issue 66 could have stronger direct clinical value, but spatial reproducibility, batch effects, endpoint harmonization, and incremental gain across patients create several simultaneous high-risk assumptions.",
-      "target": 147,
-      "timestamp": "2026-11-23T01:48:09.372781+00:00"
-    },
-    {
-      "main_risk": "GTP depletion may be correlated with and non-identifiable from ATP or membrane-potential stress, preventing causal ranking.",
-      "next_test": "A short time course measuring ATP synthase inhibition, exchange rescue, GTP rescue, membrane potential, and translation in matched preparations.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "Issue 147 is better positioned: it has a broader application, a shorter discriminating experiment, and can be falsified by a single additive baseline. Issue 93 has potentially deeper mechanistic value, but matrix GTP observability and unique mechanism identification are both high-risk and hard to read out.",
-      "target": 147,
-      "timestamp": "2026-11-23T01:48:09.372785+00:00"
-    },
-    {
-      "main_risk": "Combinatorial reliability gains may only reflect memorized additive effects or calibration rather than identifiable interactions.",
-      "next_test": "A factorial pair screen that withholds entire constituents and estimates matched-coverage improvement and calibration over a strong additive model.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "Issue 147 has wider utility and an earlier, more direct stop-or-pivot test. Issue 122 has a credible patient-level endpoint but substantial barriers from multicohort timing, regimen heterogeneity, site effects, tissue annotation, and expensive mechanistic validation.",
-      "target": 147,
-      "timestamp": "2026-11-23T01:48:09.372790+00:00"
-    },
-    {
       "main_risk": "The DOK3 transition may be fully explained by macrophage abundance or tumor burden.",
       "next_test": "Run the locked paired-baseline/on-treatment imaging panel in 25 patients, blinded to outcome, and compare against composition-only models.",
       "opponent": 114,
@@ -2699,6 +2654,51 @@
       "reason": "172 offers a controlled perturbation test with a clearer route to separating baseline-state information from response. 61 has strong potential clinical value, but its spatial biomarker requires scarce outcome-linked tissue and observational response prediction alone may not establish treatment-specific benefit.",
       "target": 172,
       "timestamp": "2026-12-20T12:32:21.392216+00:00"
+    },
+    {
+      "main_risk": "The lipid and mTORC1 changes may be correlated consequences rather than mediators of the state change.",
+      "next_test": "Run the matched SCD perturbation and rescue pilot, checking reproducibility of the state, lipid, and pathway changes across donors.",
+      "opponent": 131,
+      "outcome": "win",
+      "reason": "The SCD project offers a more focused causal question and an early donor-blocked test; the diagnostic project’s clinical value depends on a difficult-to-define reference standard and later external validation.",
+      "target": 173,
+      "timestamp": "2026-12-20T19:23:00.502688+00:00"
+    },
+    {
+      "main_risk": "The SCD mediator measurements may not add predictive information beyond expression and simple baselines.",
+      "next_test": "Audit donor and assay feasibility, then run the prespecified SCD pilot against expression-only and mean-shift baselines.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The SCD project has a more direct experimental path and a near-term falsification test. The dupilumab project depends on compatible patient-level outcomes and an independent cohort, both uncertain prerequisites for a credible prediction claim.",
+      "target": 173,
+      "timestamp": "2026-12-20T19:23:00.502707+00:00"
+    },
+    {
+      "main_risk": "Handling-induced stress may change viability or model establishment without materially changing drug-sensitivity rankings.",
+      "next_test": "In a small paired specimen pilot, compare immediate, delayed, and oxygen-preserving conditions for stress markers, viability, and ranking concordance.",
+      "opponent": 156,
+      "outcome": "win",
+      "reason": "The paired handling comparison can directly test whether a potentially general assay artifact changes drug rankings, with informative results even if oxygen preservation has no effect. The SCD project has more high-risk assumptions about mediator timing and causal interpretation.",
+      "target": 173,
+      "timestamp": "2026-12-20T19:23:00.502717+00:00"
+    },
+    {
+      "main_risk": "The SCD lipid and pathway signals may not explain or improve prediction of the state change.",
+      "next_test": "Test the SCD perturbation and rescue in donor-blocked samples against simple prediction baselines before expanding to model extrapolation.",
+      "opponent": 147,
+      "outcome": "win",
+      "reason": "The SCD question is more biologically anchored and can yield interpretable results even if the proposed mediator sequence fails. Reliability-gated combination prediction requires demanding prospective data and may yield benchmark gains without establishing useful extrapolation.",
+      "target": 173,
+      "timestamp": "2026-12-20T19:23:00.502724+00:00"
+    },
+    {
+      "main_risk": "The reported SCD rescue may reflect broad mTORC1 effects rather than the proposed lipid-mediated mechanism.",
+      "next_test": "Measure prespecified lipid, mTORC1, and state changes under matched SCD perturbation and rescue across independent donor preparations.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "The SCD proposal describes a more developed perturbation-and-rescue rationale and a bounded test. HIVEP2 has disease-relevant context, but its evidence is presently occupancy and expression association, and suppression in human islets is a major feasibility dependency.",
+      "target": 173,
+      "timestamp": "2026-12-20T19:23:00.502730+00:00"
     }
   ],
   "k_factor": 24,
@@ -2957,9 +2957,9 @@
     },
     "131": {
       "draws": 0,
-      "games": 10,
-      "losses": 4,
-      "rating": 1520.3,
+      "games": 11,
+      "losses": 5,
+      "rating": 1508.36,
       "wins": 6
     },
     "132": {
@@ -3069,9 +3069,9 @@
     },
     "147": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1532.2,
+      "games": 14,
+      "losses": 6,
+      "rating": 1521.04,
       "wins": 8
     },
     "148": {
@@ -3139,9 +3139,9 @@
     },
     "156": {
       "draws": 0,
-      "games": 15,
-      "losses": 7,
-      "rating": 1516.56,
+      "games": 16,
+      "losses": 8,
+      "rating": 1505.56,
       "wins": 8
     },
     "157": {
@@ -3153,9 +3153,9 @@
     },
     "158": {
       "draws": 0,
-      "games": 12,
-      "losses": 5,
-      "rating": 1520.0,
+      "games": 13,
+      "losses": 6,
+      "rating": 1508.48,
       "wins": 7
     },
     "159": {
@@ -3265,16 +3265,16 @@
     },
     "173": {
       "draws": 0,
-      "games": 6,
+      "games": 11,
       "losses": 2,
-      "rating": 1521.98,
-      "wins": 4
+      "rating": 1578.39,
+      "wins": 9
     },
     "174": {
       "draws": 0,
-      "games": 7,
-      "losses": 2,
-      "rating": 1532.44,
+      "games": 8,
+      "losses": 3,
+      "rating": 1521.65,
       "wins": 5
     },
     "18": {
