@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Accessibility and expression associations may only reflect stable cell identity rather than direct interferon effects.",
-      "next_test": "Perturb a held-out STAT or receptor target in an omitted epithelial cell type and compare counterfactual error with shared and transcript-only baselines.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "Issue 141 has a clearer scientific anchor and an 8-week prospective causal test, whereas issue 66 depends on reproducible spatial structure and external patient-level transfer across many high-risk assumptions.",
-      "target": 141,
-      "timestamp": "2026-11-22T19:47:52.107506+00:00"
-    },
-    {
-      "main_risk": "Matrix GTP or nucleotide-exchange states may remain unobservable and insufficiently separated from ATP and membrane-potential changes.",
-      "next_test": "Run a matched time course with ATP synthase inhibition, GTP rescue, exchange rescue, and controls; test whether rescue predictions improve on state and expression baselines.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "Issue 141 combines general regulatory discovery with matched multiomic readouts and prospective validation, while issue 93 requires several individually difficult mediator measurements and cross-condition mechanistic identifiability.",
-      "target": 141,
-      "timestamp": "2026-11-22T19:47:52.107529+00:00"
-    },
-    {
-      "main_risk": "For 141, stable cell identity may substitute for a mechanistic mechanism; for 91, initiation and pause-turnover parameters may remain statistically non-identifiable.",
-      "next_test": "Compare replicate-aware held-out predictions from dense early time courses against the best steady-state baseline under one initiation and one pause-turnover perturbation.",
-      "opponent": 91,
-      "outcome": "draw",
-      "reason": "Both address fundamental kinetic or counterfactual identifiability with genuinely causal, time-resolved tests. Issue 91 has a slightly more established readout chain, while issue 141 offers broader regulatory transfer but greater cell-state confounding.",
-      "target": 141,
-      "timestamp": "2026-11-22T19:47:52.107541+00:00"
-    },
-    {
-      "main_risk": "SECmere RNA could represent yield, isolation batch, or contamination rather than a distinct biological compartment.",
-      "next_test": "Run blinded paired particle-fraction technical replicates and compare incremental triage benefit to clinical and small-EV baselines.",
-      "opponent": 85,
-      "outcome": "win",
-      "reason": "Issue 141 has stronger mechanistic clarity, cheaper discrimination, and residual value in identifying direct versus confounded effects. Issue 85 faces substantial assay reproducibility, cohort calibration, and competing-fraction risks before a credible clinical decision claim.",
-      "target": 141,
-      "timestamp": "2026-11-22T19:47:52.107549+00:00"
-    },
-    {
-      "main_risk": "A multimodal gain may disappear after accounting for site, treatment selection, disease severity, and competing clinical risk.",
-      "next_test": "Perform a locked patient-level ablation with site-held-out evaluation and measure incremental net benefit and calibration at a prespecified ICD threshold.",
-      "opponent": 132,
-      "outcome": "loss",
-      "reason": "Issue 141 offers a faster mechanistic discriminator and reusable scientific insight across epithelial perturbations. Issue 132 has greater immediate clinical value, but it requires multi-site outcome adjudication and may lose decision benefit after calibration and ascertainment controls.",
-      "target": 141,
-      "timestamp": "2026-11-22T19:47:52.107558+00:00"
-    },
-    {
       "main_risk": "Training-only reliability may fail to calibrate or generalize to wholly withheld constituents and contexts.",
       "next_test": "Cross-fitted calibration and matched-coverage additive-versus-residual comparison across constituents held completely out of development.",
       "opponent": 148,
@@ -2699,6 +2654,51 @@
       "reason": "The autism triage panel has meaningful potential clinical value, but faces substantial confounding, cross-site calibration, reference-standard, and external-validation requirements. HIVEP2 is a narrower, more directly testable scientific problem with a clear early branch point.",
       "target": 174,
       "timestamp": "2026-12-20T05:14:40.540342+00:00"
+    },
+    {
+      "main_risk": "The macrophage model may not reproduce DNMT3A-loss responses across donor backgrounds.",
+      "next_test": "Run a small matched pilot across independent differentiation batches and test whether baseline chromatin improves held-out-batch prediction over expression alone.",
+      "opponent": 145,
+      "outcome": "win",
+      "reason": "172 is a more focused, donor-aware test of a defined biological question. 145 combines several interventions, hypoxia conditions, and phenotypic outcomes, making a six-month readout less dependable.",
+      "target": 172,
+      "timestamp": "2026-12-20T12:32:21.392175+00:00"
+    },
+    {
+      "main_risk": "An independent cohort with compatible pretreatment MRI, proteomics, and consistently defined outcomes may not be available.",
+      "next_test": "Audit candidate external cohorts for patient-level modality coverage and endpoint compatibility before reconstructing or unlocking the model.",
+      "opponent": 75,
+      "outcome": "win",
+      "reason": "75 tests whether a reported multimodal signal survives independent clinical validation and changes treatment decisions—a potentially direct clinical contribution. 172 offers a more bounded discovery question but less immediate patient-level value.",
+      "target": 172,
+      "timestamp": "2026-12-20T12:32:21.392196+00:00"
+    },
+    {
+      "main_risk": "The airway endpoint may be inconsistent or partly determined by clinician actions rather than pre-induction risk.",
+      "next_test": "Before modeling, pilot blinded endpoint adjudication and ultrasound reproducibility at one site; stop or narrow scope if either is poor.",
+      "opponent": 78,
+      "outcome": "win",
+      "reason": "172 has a tighter biological anchor and a more contained early experiment. 78 has substantial clinical importance, but its broad populations, operator-dependent ultrasound, and difficult-airway endpoint make a reliable six-month test less certain.",
+      "target": 172,
+      "timestamp": "2026-12-20T12:32:21.392204+00:00"
+    },
+    {
+      "main_risk": "Nascent-RNA and polymerase-occupancy measurements may not uniquely identify kinetic parameters under replicate-aware analysis.",
+      "next_test": "Use replicate-aware parameter-recovery simulations with realistic assay noise to determine whether the proposed time course can distinguish the kinetic states before collecting it.",
+      "opponent": 91,
+      "outcome": "loss",
+      "reason": "91 addresses a more general mechanistic problem—whether kinetic states can be identified from time-resolved measurements—and its held-out perturbation test can yield useful evidence even if the favored model fails. 172 is more biologically specific but depends on several baseline chromatin assays adding signal beyond expression.",
+      "target": 172,
+      "timestamp": "2026-12-20T12:32:21.392210+00:00"
+    },
+    {
+      "main_risk": "A spatial competence-interface score may not add reproducible patient-level information beyond tumor expression and CD8 abundance.",
+      "next_test": "Test assay reproducibility and incremental value over those non-spatial baselines in a small patient-level pilot, including randomized spatial-label controls.",
+      "opponent": 61,
+      "outcome": "loss",
+      "reason": "172 offers a controlled perturbation test with a clearer route to separating baseline-state information from response. 61 has strong potential clinical value, but its spatial biomarker requires scarce outcome-linked tissue and observational response prediction alone may not establish treatment-specific benefit.",
+      "target": 172,
+      "timestamp": "2026-12-20T12:32:21.392216+00:00"
     }
   ],
   "k_factor": 24,
@@ -3055,9 +3055,9 @@
     },
     "145": {
       "draws": 0,
-      "games": 15,
-      "losses": 5,
-      "rating": 1555.92,
+      "games": 16,
+      "losses": 6,
+      "rating": 1543.93,
       "wins": 10
     },
     "146": {
@@ -3258,10 +3258,10 @@
     },
     "172": {
       "draws": 0,
-      "games": 5,
-      "losses": 0,
-      "rating": 1556.19,
-      "wins": 5
+      "games": 10,
+      "losses": 2,
+      "rating": 1565.06,
+      "wins": 8
     },
     "173": {
       "draws": 0,
@@ -3608,10 +3608,10 @@
     },
     "61": {
       "draws": 0,
-      "games": 23,
+      "games": 24,
       "losses": 9,
-      "rating": 1557.77,
-      "wins": 14
+      "rating": 1570.46,
+      "wins": 15
     },
     "62": {
       "draws": 0,
@@ -3713,9 +3713,9 @@
     },
     "75": {
       "draws": 0,
-      "games": 15,
-      "losses": 5,
-      "rating": 1556.59,
+      "games": 16,
+      "losses": 6,
+      "rating": 1544.99,
       "wins": 10
     },
     "76": {
@@ -3734,9 +3734,9 @@
     },
     "78": {
       "draws": 0,
-      "games": 23,
-      "losses": 9,
-      "rating": 1556.65,
+      "games": 24,
+      "losses": 10,
+      "rating": 1545.45,
       "wins": 14
     },
     "79": {
@@ -3839,10 +3839,10 @@
     },
     "91": {
       "draws": 1,
-      "games": 31,
+      "games": 32,
       "losses": 13,
-      "rating": 1555.3,
-      "wins": 17
+      "rating": 1568.53,
+      "wins": 18
     },
     "92": {
       "draws": 0,
