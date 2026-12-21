@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The DOK3 transition may be fully explained by macrophage abundance or tumor burden.",
-      "next_test": "Run the locked paired-baseline/on-treatment imaging panel in 25 patients, blinded to outcome, and compare against composition-only models.",
-      "opponent": 114,
-      "outcome": "loss",
-      "reason": "The patient-level macrophage transition directly tests a potentially reversible checkpoint-resistance state and has stronger clinical utility than controlled virtual-cell extrapolation.",
-      "target": 149,
-      "timestamp": "2026-11-23T13:03:50.195891+00:00"
-    },
-    {
-      "main_risk": "Generic developmental, inflammatory, or lineage effects may reproduce the NGLY1 perturbation signature.",
-      "next_test": "Test matched loss/correction and RUNX1 perturbations across basal and inflammatory 2D microglial conditions in an isogenic donor pair.",
-      "opponent": 148,
-      "outcome": "loss",
-      "reason": "The isogenic NGLY1 anchor provides a cleaner causal counterfactual and faster four-context readout than melanoma resistance-context virtual-cell extrapolation.",
-      "target": 149,
-      "timestamp": "2026-11-23T13:03:50.195916+00:00"
-    },
-    {
-      "main_risk": "Acute and chronic effects may not generalize across melanoma resistance contexts.",
-      "next_test": "Run the prospective acute/chronic factorial assay and reserve one dose and exposure schedule as a counterfactual held-out prediction.",
-      "opponent": 101,
-      "outcome": "win",
-      "reason": "The melanoma experiment has a clearer in vitro causal anchor, shorter readout, and explicit branch thresholds, whereas longitudinal resistance timing is more confounded and expensive.",
-      "target": 149,
-      "timestamp": "2026-11-23T13:03:50.195926+00:00"
-    },
-    {
-      "main_risk": "The dynamic model may only capture culture adaptation or shared transcriptional signatures.",
-      "next_test": "Complete the prospective held-out dose-duration and resistant-lineage prediction with matched viability and cell-death endpoints.",
-      "opponent": 66,
-      "outcome": "win",
-      "reason": "Melanoma dose-duration and resistance-context dynamics offer a reproducible controlled readout, while glioblastoma spatial architecture requires larger, harder-to-standardize cohorts and may remain patient-specific.",
-      "target": 149,
-      "timestamp": "2026-11-23T13:03:50.195934+00:00"
-    },
-    {
-      "main_risk": "Resistance-state responses may be conserved only within individual melanoma lineages.",
-      "next_test": "Measure unseen doses and continuous exposure histories in one held-out melanoma resistance lineage against trajectory and mixed-effect baselines.",
-      "opponent": 117,
-      "outcome": "win",
-      "reason": "The melanoma proposal has a stronger fixed perturbation anchor and shorter controlled falsification test; gastric transition claims are more vulnerable to survival, cell-cycle, and mapping artifacts.",
-      "target": 149,
-      "timestamp": "2026-11-23T13:03:50.195941+00:00"
-    },
-    {
       "main_risk": "The DOK3-associated transition may merely reflect tumor burden or macrophage abundance rather than an independent treatment-response state.",
       "next_test": "Profile 25 paired biopsies blinded to outcome and test whether the locked transition score predicts response beyond macrophage abundance and clinical baselines.",
       "opponent": 114,
@@ -2699,6 +2654,51 @@
       "reason": "The SCD proposal describes a more developed perturbation-and-rescue rationale and a bounded test. HIVEP2 has disease-relevant context, but its evidence is presently occupancy and expression association, and suppression in human islets is a major feasibility dependency.",
       "target": 173,
       "timestamp": "2026-12-20T19:23:00.502730+00:00"
+    },
+    {
+      "main_risk": "HIVEP2 suppression may be infeasible or compromise islet viability and cell identity.",
+      "next_test": "Run the donor-blocked cytokine-by-suppression pilot with non-targeting controls, viability checks, and prespecified targets.",
+      "opponent": 147,
+      "outcome": "win",
+      "reason": "The HIVEP2 question is a focused causal test with a clear donor-blocked pilot and useful conclusions even if the hypothesis fails. The combination project has broader potential, but depends on reliable extrapolation to wholly unseen constituents and a substantial prospective screen.",
+      "target": 174,
+      "timestamp": "2026-12-21T00:27:32.848462+00:00"
+    },
+    {
+      "main_risk": "There may be too few independent PDX models or studies for leakage-resistant external validation.",
+      "next_test": "Audit measurement schedules, controls, missingness, and eligible independent models; then lock a prediction landmark and run the grouped baseline comparison.",
+      "opponent": 153,
+      "outcome": "loss",
+      "reason": "The PDX proposal starts from a described longitudinal resource and has a low-cost audit followed by a grouped test of incremental value over simple baselines. HIVEP2 offers more direct causal insight but first requires a technically demanding primary-islet perturbation.",
+      "target": 174,
+      "timestamp": "2026-12-21T00:27:32.848480+00:00"
+    },
+    {
+      "main_risk": "HIVEP2 suppression may not produce interpretable effects separate from viability or cell-composition changes.",
+      "next_test": "Test suppression, viability, and prespecified cytokine-response genes in a small donor-blocked islet pilot.",
+      "opponent": 136,
+      "outcome": "win",
+      "reason": "HIVEP2 has a bounded causal question and an early perturbation test. The retinal project has greater potential clinical reach, but credible incremental decision value requires linked incident outcomes, diverse multi-site imaging, and external calibration—substantial dependencies for six months.",
+      "target": 174,
+      "timestamp": "2026-12-21T00:27:32.848488+00:00"
+    },
+    {
+      "main_risk": "The islet perturbation may be technically unsuccessful or confounded by nonspecific damage.",
+      "next_test": "Run a donor-blocked HIVEP2 suppression pilot with cytokine and control arms before expanding to independent validation.",
+      "opponent": 2,
+      "outcome": "win",
+      "reason": "The HIVEP2 proposal has a more tractable early branch. The matched-therapy proposal could have major patient value, but differential treatment benefit across institutions requires adequate randomized subgroup sizes, harmonized modalities, and independent validation that are not established in the text.",
+      "target": 174,
+      "timestamp": "2026-12-21T00:27:32.848493+00:00"
+    },
+    {
+      "main_risk": "CD44v9 may mark drug-tolerant survivors rather than drive resistance, or perturbation effects may be nonspecific.",
+      "next_test": "In independent PDO donors, compare treatment with and without CD44v9 perturbation using viability and post-washout regrowth, with matched perturbation controls.",
+      "opponent": 108,
+      "outcome": "loss",
+      "reason": "The CD44v9 proposal reports persistent cells in patient-derived material and tests functional dependence across independent PDAC models, with orthogonal response measures and a useful marker-focused branch if causality fails. HIVEP2 is more narrowly scoped but has a less developed evidentiary starting point in the supplied text.",
+      "target": 174,
+      "timestamp": "2026-12-21T00:27:32.848498+00:00"
     }
   ],
   "k_factor": 24,
@@ -2775,10 +2775,10 @@
     },
     "108": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 5,
-      "rating": 1533.46,
-      "wins": 8
+      "rating": 1545.89,
+      "wins": 9
     },
     "109": {
       "draws": 0,
@@ -2992,9 +2992,9 @@
     },
     "136": {
       "draws": 0,
-      "games": 11,
-      "losses": 4,
-      "rating": 1532.97,
+      "games": 12,
+      "losses": 5,
+      "rating": 1520.58,
       "wins": 7
     },
     "137": {
@@ -3069,9 +3069,9 @@
     },
     "147": {
       "draws": 0,
-      "games": 14,
-      "losses": 6,
-      "rating": 1521.04,
+      "games": 15,
+      "losses": 7,
+      "rating": 1509.06,
       "wins": 8
     },
     "148": {
@@ -3118,10 +3118,10 @@
     },
     "153": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 4,
-      "rating": 1532.62,
-      "wins": 7
+      "rating": 1544.65,
+      "wins": 8
     },
     "154": {
       "draws": 0,
@@ -3272,10 +3272,10 @@
     },
     "174": {
       "draws": 0,
-      "games": 8,
-      "losses": 3,
-      "rating": 1521.65,
-      "wins": 5
+      "games": 13,
+      "losses": 5,
+      "rating": 1533.54,
+      "wins": 8
     },
     "18": {
       "draws": 1,
@@ -3293,9 +3293,9 @@
     },
     "2": {
       "draws": 0,
-      "games": 35,
-      "losses": 16,
-      "rating": 1533.33,
+      "games": 36,
+      "losses": 17,
+      "rating": 1521.35,
       "wins": 19
     },
     "21": {
