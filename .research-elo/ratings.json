@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The DOK3-associated transition may merely reflect tumor burden or macrophage abundance rather than an independent treatment-response state.",
-      "next_test": "Profile 25 paired biopsies blinded to outcome and test whether the locked transition score predicts response beyond macrophage abundance and clinical baselines.",
-      "opponent": 114,
-      "outcome": "loss",
-      "reason": "Issue 114 has greater and more credible clinical impact through a patient-level response biomarker, while retaining a clear spatial-state anchor and prespecified negative controls.",
-      "target": 148,
-      "timestamp": "2026-11-24T02:16:55.959486+00:00"
-    },
-    {
-      "main_risk": "Generic inflammatory and lineage signatures may make the NGLY1-specific effect impossible to isolate from batch and developmental history.",
-      "next_test": "Run the matched isogenic loss/correction and RUNX1 panel across basal and inflammatory conditions, reserving an independent donor pair for prediction.",
-      "opponent": 149,
-      "outcome": "win",
-      "reason": "Issue 148 has a clearer genetic counterfactual and stronger context-generalization objective, whereas 149 mainly extrapolates from melanoma culture histories that may be line-specific.",
-      "target": 148,
-      "timestamp": "2026-11-24T02:16:55.959508+00:00"
-    },
-    {
-      "main_risk": "Matrix GTP, membrane potential, and mitochondrial translation may be insufficiently separable in 93, making the proposed causal mechanism non-identifiable.",
-      "next_test": "Measure the ATP-synthase inhibition and both rescue interventions in independent preparations before fitting 93's mechanistic model.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "Issue 148 offers a more accessible 8-week falsification and a concrete rare-disease biological anchor, with sufficient flexibility across assay and 2D/3D contexts.",
-      "target": 148,
-      "timestamp": "2026-11-24T02:16:55.959517+00:00"
-    },
-    {
-      "main_risk": "SECmere RNA could still establish major triage value, and issue 85 would deserve priority if it passes paired technical reproducibility and external calibration.",
-      "next_test": "Complete the blinded isogenic 2D panel and held-out donor test, including shuffled perturbation controls.",
-      "opponent": 85,
-      "outcome": "win",
-      "reason": "Issue 148 has a cheaper, better-controlled isogenic test and fewer collection-dependent assumptions, while 85 requires a calibrated multicenter clinical validation and faces major pre-analytic and spectrum risks.",
-      "target": 148,
-      "timestamp": "2026-11-24T02:16:55.959524+00:00"
-    },
-    {
-      "main_risk": "Confounding developmental and inflammatory states could erase the apparent NGLY1 transfer signal in 148.",
-      "next_test": "Measure isogenic correction and RUNX1 perturbation in basal and stimulated contexts, reserving one complete donor pair for frozen validation.",
-      "opponent": 91,
-      "outcome": "win",
-      "reason": "Issue 148 has a stronger fixed biological perturbation anchor and more prospective validation branches than 91, whose kinetic states may remain weakly identifiable despite favorable time resolution.",
-      "target": 148,
-      "timestamp": "2026-11-24T02:16:55.959531+00:00"
-    },
-    {
       "main_risk": "The prospective perturbation results may not generalize to combinations with wholly unseen constituents.",
       "next_test": "On an existing dataset, test train-only reliability estimates on patient- or experiment-level held-out constituents, against additive and interaction-aware baselines, before committing to a prospective screen.",
       "opponent": 78,
@@ -2699,6 +2654,51 @@
       "reason": "The CD44v9 proposal reports persistent cells in patient-derived material and tests functional dependence across independent PDAC models, with orthogonal response measures and a useful marker-focused branch if causality fails. HIVEP2 is more narrowly scoped but has a less developed evidentiary starting point in the supplied text.",
       "target": 174,
       "timestamp": "2026-12-21T00:27:32.848498+00:00"
+    },
+    {
+      "main_risk": "Autonomic measures may be too confounded or unreliable to add decision value beyond routine recovery assessment.",
+      "next_test": "In a held-out patient cohort, test repeatability and incremental calibration or net benefit over clinical and functional baselines.",
+      "opponent": 85,
+      "outcome": "win",
+      "reason": "Autonomic monitoring has a narrower, more directly testable link to a defined rehabilitation decision. The Alzheimer’s proposal first has to establish that SECmere measurements are reproducible and biologically distinct before clinical performance can be trusted.",
+      "target": 137,
+      "timestamp": "2026-12-21T10:47:50.275414+00:00"
+    },
+    {
+      "main_risk": "Context-specific effects may not transfer to independent donor-derived models beyond related cell lines.",
+      "next_test": "Freeze a small set of combination predictions and test them in blinded, independent models against single-agent and standard synergy baselines.",
+      "opponent": 40,
+      "outcome": "loss",
+      "reason": "The germ-cell-tumor problem offers a more direct experimental route to learn whether biological context predicts combination response, with dose-response and orthogonal apoptosis readouts. Its predictions can be prospectively challenged rather than relying chiefly on observational prediction.",
+      "target": 137,
+      "timestamp": "2026-12-21T10:47:50.275432+00:00"
+    },
+    {
+      "main_risk": "Autonomic measurements may not improve rehabilitation decisions beyond standard functional assessment.",
+      "next_test": "Measure repeatability and held-out incremental decision value at a prespecified recovery endpoint and triage threshold.",
+      "opponent": 76,
+      "outcome": "win",
+      "reason": "The autonomic proposal is more focused and has a clearer early test. The pediatric MASLD idea covers many modalities and population shifts, but its broad scope and unspecified cohort make a useful six-month comparison less certain.",
+      "target": 137,
+      "timestamp": "2026-12-21T10:47:50.275440+00:00"
+    },
+    {
+      "main_risk": "The autonomic signal may primarily reflect medications, rhythm, or postoperative conditions rather than recovery.",
+      "next_test": "Run a patient-held-out repeatability and incremental-prediction test with prespecified confounders and standard clinical baselines.",
+      "opponent": 35,
+      "outcome": "win",
+      "reason": "The autonomic question is more tightly anchored to a measurable clinical decision. The ATRX proposal requires perturbation data and causal validation not established by the cited observational resources, while also assuming that imaging and chromatin measurements can be integrated meaningfully.",
+      "target": 137,
+      "timestamp": "2026-12-21T10:47:50.275446+00:00"
+    },
+    {
+      "main_risk": "The apparent histone interaction may reflect assay scaling or cell-state effects rather than biochemical cooperation.",
+      "next_test": "Test one preregistered held-out perturbation pair, including Bre2-interface disruption, with matched chromatin and expression measurements against an additive baseline.",
+      "opponent": 98,
+      "outcome": "loss",
+      "reason": "The histone-code proposal has a specific mechanistic axis and a direct held-out perturbation test, which can distinguish cooperation from additive effects. The autonomic proposal’s predictive association would not by itself establish that monitoring improves patient outcomes.",
+      "target": 137,
+      "timestamp": "2026-12-21T10:47:50.275452+00:00"
     }
   ],
   "k_factor": 24,
@@ -2999,10 +2999,10 @@
     },
     "137": {
       "draws": 0,
-      "games": 9,
-      "losses": 6,
-      "rating": 1469.14,
-      "wins": 3
+      "games": 14,
+      "losses": 8,
+      "rating": 1479.58,
+      "wins": 6
     },
     "138": {
       "draws": 0,
@@ -3405,9 +3405,9 @@
     },
     "35": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1469.73,
+      "games": 20,
+      "losses": 12,
+      "rating": 1458.11,
       "wins": 8
     },
     "36": {
@@ -3447,10 +3447,10 @@
     },
     "40": {
       "draws": 1,
-      "games": 38,
+      "games": 39,
       "losses": 20,
-      "rating": 1468.79,
-      "wins": 17
+      "rating": 1481.22,
+      "wins": 18
     },
     "41": {
       "draws": 0,
@@ -3720,9 +3720,9 @@
     },
     "76": {
       "draws": 0,
-      "games": 23,
-      "losses": 13,
-      "rating": 1469.6,
+      "games": 24,
+      "losses": 14,
+      "rating": 1457.57,
       "wins": 10
     },
     "77": {
@@ -3790,9 +3790,9 @@
     },
     "85": {
       "draws": 0,
-      "games": 24,
-      "losses": 13,
-      "rating": 1469.25,
+      "games": 25,
+      "losses": 14,
+      "rating": 1457.25,
       "wins": 11
     },
     "86": {
@@ -3888,10 +3888,10 @@
     },
     "98": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 11,
-      "rating": 1469.89,
-      "wins": 8
+      "rating": 1482.67,
+      "wins": 9
     },
     "99": {
       "draws": 0,
