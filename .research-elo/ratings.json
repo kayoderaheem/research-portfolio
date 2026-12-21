@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The prospective perturbation results may not generalize to combinations with wholly unseen constituents.",
-      "next_test": "On an existing dataset, test train-only reliability estimates on patient- or experiment-level held-out constituents, against additive and interaction-aware baselines, before committing to a prospective screen.",
-      "opponent": 78,
-      "outcome": "win",
-      "reason": "Reliability-gated combination prediction has a focused, broadly useful question and a direct test against additive baselines. The airway proposal has meaningful clinical potential, but depends on reproducible endpoint adjudication, ultrasound acquisition, and multi-site patient data across several modalities.",
-      "target": 147,
-      "timestamp": "2026-11-24T13:52:55.153859+00:00"
-    },
-    {
-      "main_risk": "Unseen interactions may be too novel to predict from constituent reliability or training-distribution structure.",
-      "next_test": "Compare reliability-gated and additive predictions on a leakage-resistant held-out-constituent split, checking whether reliability separates accurate from inaccurate predictions at matched coverage.",
-      "opponent": 138,
-      "outcome": "win",
-      "reason": "The constituent-reliability question ties abstention to a specific failure mode in combinatorial predictions and preserves useful residual-interaction analyses. The broader support-score proposal risks becoming a benchmark of generic confidence signals without establishing what makes combinations identifiable.",
-      "target": 147,
-      "timestamp": "2026-11-24T13:52:55.153878+00:00"
-    },
-    {
-      "main_risk": "The perturbation data may not support reliable extrapolation to combinations without observed constituents.",
-      "next_test": "First test constituent-level reproducibility and held-out-constituent calibration in an existing perturbation dataset; proceed only if reliability separates errors beyond simple additive baselines.",
-      "opponent": 121,
-      "outcome": "loss",
-      "reason": "The perturbation proposal offers a more bounded route to a decision and broader reusable value. The endocrine project could yield clinically relevant biology, but its central claim requires spatial measurements to add patient-level predictive value beyond composition and clinical factors, with suitable pretreatment cohorts and external validation.",
-      "target": 147,
-      "timestamp": "2026-11-24T13:52:55.153887+00:00"
-    },
-    {
-      "main_risk": "Reliability estimates may track batch or measurement noise rather than biological prediction error.",
-      "next_test": "Use a held-out perturbation dataset to test whether reliability predicts error after controlling for replicate uncertainty and batch, with additive and fixed-weight baselines.",
-      "opponent": 61,
-      "outcome": "loss",
-      "reason": "The reliability-gating problem is broader and has a clearer staged test than the TNBC biomarker proposal, which requires a spatial assay, adequate patient-level outcomes, orthogonal validation, and eventual cross-platform transport. The TNBC question has greater direct clinical specificity but more linked feasibility risks for a six-month investment.",
-      "target": 147,
-      "timestamp": "2026-11-24T13:52:55.153894+00:00"
-    },
-    {
-      "main_risk": "A factorial perturbation test may show that reliability gating does not help on genuinely withheld constituents.",
-      "next_test": "Before a new screen, run a preregistered held-out-constituent analysis with training-only calibration and compare matched-coverage error and calibration against additive baselines.",
-      "opponent": 2,
-      "outcome": "win",
-      "reason": "The pancreatic proposal targets high clinical value, but credible treatment-benefit prediction depends on access to sufficiently powered randomized and independent cohorts, plus transportable multimodal measurements. The perturbation question has broader potential use and a more direct near-term falsification path.",
-      "target": 147,
-      "timestamp": "2026-11-24T13:52:55.153900+00:00"
-    },
-    {
       "main_risk": "Matrix GTP effects may not be separable from ATP depletion or membrane-potential changes.",
       "next_test": "Run a small, replicated ATP-synthase inhibition and rescue time course measuring ATP, GTP, membrane potential, and mitochondrial translation; check whether the interventions distinguish the proposed mechanisms.",
       "opponent": 93,
@@ -2699,6 +2654,51 @@
       "reason": "The histone-code proposal has a specific mechanistic axis and a direct held-out perturbation test, which can distinguish cooperation from additive effects. The autonomic proposal’s predictive association would not by itself establish that monitoring improves patient outcomes.",
       "target": 137,
       "timestamp": "2026-12-21T10:47:50.275452+00:00"
+    },
+    {
+      "main_risk": "Exposure correction may not produce a measurable tumor response distinct from adherence, disease burden, or tumor biology.",
+      "next_test": "Audit whether an existing cohort contains linked pharmacokinetic, medication, and early molecular-response data; test the exposure–response association before launching prospective sampling.",
+      "opponent": 18,
+      "outcome": "win",
+      "reason": "Separating exposure-mediated failure from tumor resistance has a clearer, potentially actionable clinical consequence than testing a spatial signature derived partly from cell-line findings. Both depend on specialized longitudinal samples, but the spatial proposal additionally requires cross-site transfer and evidence that neighborhood features add beyond composition.",
+      "target": 103,
+      "timestamp": "2026-12-21T21:08:52.785438+00:00"
+    },
+    {
+      "main_risk": "The autism panel may have no transportable signal beyond clinical assessment, changing the choice if a prespecified panel already has independent validation data.",
+      "next_test": "Check whether a defined blood–urine panel and independent diagnostic cohort already exist; compare its calibrated referral value with the clinical baseline.",
+      "opponent": 128,
+      "outcome": "win",
+      "reason": "The FGFR proposal specifies a mechanistic distinction and a possible corrective action. The autism proposal has broader potential, but the panel is not clearly defined and must first show added calibrated referral value beyond behavioral assessment despite acknowledged biomarker inconsistency.",
+      "target": 103,
+      "timestamp": "2026-12-21T21:08:52.785457+00:00"
+    },
+    {
+      "main_risk": "AT1 mechanosensing may not causally determine persistent endothelial changes, making the proposed model target unidentifiable.",
+      "next_test": "Before model development, run a small controlled restriction–recovery perturbation with injury and viability measures to test whether AT1-directed perturbation changes the endothelial state.",
+      "opponent": 97,
+      "outcome": "win",
+      "reason": "The virtual-cell proposal risks making model performance the centerpiece without establishing that mechanotransduction, rather than injury or composition, drives the persistent state. The exposure-classification question has a more direct route to a clinically consequential distinction, though it is also data-intensive.",
+      "target": 103,
+      "timestamp": "2026-12-21T21:08:52.785464+00:00"
+    },
+    {
+      "main_risk": "Apparent transitions may reflect sampling site, purity, or treatment timing rather than a reproducible patient-level trajectory.",
+      "next_test": "In an existing longitudinal cohort, test a prespecified transition definition in held-out patients without using their progression samples to construct the classifier.",
+      "opponent": 113,
+      "outcome": "loss",
+      "reason": "The longitudinal lineage-transition question has a stated basis in existing matched profiles and can test cross-patient reproducibility against explicit baselines. The FGFR proposal needs linked genotype, interaction, pharmacokinetic, and response data, plus evidence that correcting exposure changes outcome.",
+      "target": 103,
+      "timestamp": "2026-12-21T21:08:52.785469+00:00"
+    },
+    {
+      "main_risk": "The perivascular transition may be specific to the source model and fail to appear in human tumors.",
+      "next_test": "First verify that a cohort links pharmacokinetics, interaction records, and early response during FGFR therapy; if available, test the exposure–response relationship in those data.",
+      "opponent": 122,
+      "outcome": "win",
+      "reason": "Exposure-mediated failure offers a direct, potentially actionable clinical distinction. The perivascular proposal extrapolates a model-derived mechanism to human response and requires matched spatial samples plus orthogonal causal evidence, creating a longer chain before a useful result.",
+      "target": 103,
+      "timestamp": "2026-12-21T21:08:52.785473+00:00"
     }
   ],
   "k_factor": 24,
@@ -2740,10 +2740,10 @@
     },
     "103": {
       "draws": 0,
-      "games": 9,
-      "losses": 6,
-      "rating": 1466.85,
-      "wins": 3
+      "games": 14,
+      "losses": 7,
+      "rating": 1499.73,
+      "wins": 7
     },
     "104": {
       "draws": 0,
@@ -2817,10 +2817,10 @@
     },
     "113": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 10,
-      "rating": 1467.42,
-      "wins": 7
+      "rating": 1480.6,
+      "wins": 8
     },
     "114": {
       "draws": 0,
@@ -2887,9 +2887,9 @@
     },
     "122": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1467.53,
+      "games": 20,
+      "losses": 12,
+      "rating": 1456.25,
       "wins": 8
     },
     "123": {
@@ -2929,9 +2929,9 @@
     },
     "128": {
       "draws": 0,
-      "games": 13,
-      "losses": 8,
-      "rating": 1466.43,
+      "games": 14,
+      "losses": 9,
+      "rating": 1454.86,
       "wins": 5
     },
     "129": {
@@ -3279,9 +3279,9 @@
     },
     "18": {
       "draws": 1,
-      "games": 40,
-      "losses": 21,
-      "rating": 1467.06,
+      "games": 41,
+      "losses": 22,
+      "rating": 1455.05,
       "wins": 18
     },
     "19": {
@@ -3881,9 +3881,9 @@
     },
     "97": {
       "draws": 0,
-      "games": 13,
-      "losses": 8,
-      "rating": 1467.32,
+      "games": 14,
+      "losses": 9,
+      "rating": 1456.12,
       "wins": 5
     },
     "98": {
