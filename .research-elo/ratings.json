@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The available perturbation data may not identify a real interaction separately from cell-state or assay effects.",
-      "next_test": "Test one prespecified held-out perturbation pair against an additive baseline using independent biological replicates and matched chromatin and expression measurements.",
-      "opponent": 98,
-      "outcome": "loss",
-      "reason": "The cooperative histone-perturbation question has a clearer mechanistic anchor and could yield useful evidence about causal identifiability even if predictive generalization fails. The drug-exposure proposal lacks a selected drug and decision target, making its clinical value harder to establish at the outset.",
-      "target": 130,
-      "timestamp": "2026-11-25T08:45:34.458134+00:00"
-    },
-    {
-      "main_risk": "Congestion may not measurably alter exposure or pharmacodynamic response for a drug with a usable clinical target.",
-      "next_test": "Run a one-drug pilot with timed concentrations and serial congestion measurements during decongestion, comparing against routine clinical and laboratory variables.",
-      "opponent": 88,
-      "outcome": "win",
-      "reason": "The drug-specific exposure question has a narrower early readout than predicting causal chromatin effects across both an unseen perturbation and an unseen developmental context. A focused pilot could establish whether there is a reproducible signal worth pursuing.",
-      "target": 130,
-      "timestamp": "2026-11-25T08:45:34.458152+00:00"
-    },
-    {
-      "main_risk": "Observed exposure changes may reflect illness severity, treatment intensity, or sampling time rather than congestion.",
-      "next_test": "Use a focused one-drug pilot with prespecified sampling times and congestion strata to test for a reproducible exposure association beyond routine variables.",
-      "opponent": 41,
-      "outcome": "win",
-      "reason": "The proposed yeast project depends on resolving temporal causality, lineage selection, and reversibility across unseen schedules; several difficult assumptions must hold before the model can be informative. The drug-exposure project offers a more bounded first test and a clearer stop-or-pivot readout.",
-      "target": 130,
-      "timestamp": "2026-11-25T08:45:34.458160+00:00"
-    },
-    {
-      "main_risk": "Active or progressive disease may not be adjudicable independently of the MRI findings being evaluated.",
-      "next_test": "Check whether an existing consecutive cohort can support blinded outcome adjudication using longitudinal outcomes and microbiology or pathology where available, without relying on residual MRI alone.",
-      "opponent": 77,
-      "outcome": "loss",
-      "reason": "The tuberculoma question targets a direct clinical decision—whether persistent MRI lesions warrant treatment extension—and compares against a clear MRI-only baseline. That patient-facing value makes it a stronger investment, provided a credible outcome standard and cohort can be secured.",
-      "target": 130,
-      "timestamp": "2026-11-25T08:45:34.458167+00:00"
-    },
-    {
-      "main_risk": "The selected cardiovascular drug may lack a meaningful, congestion-sensitive exposure-response target.",
-      "next_test": "Validate assay performance and target definition for one candidate drug, then test incremental exposure prediction in a small serial-sampling pilot.",
-      "opponent": 23,
-      "outcome": "win",
-      "reason": "The drug-exposure proposal has a more direct early discriminating experiment. The knee-rehabilitation proposal additionally needs to specify a deliverable recovery decision and show that predicted risk identifies differential benefit from a rehabilitation strategy, not just delayed recovery.",
-      "target": 130,
-      "timestamp": "2026-11-25T08:45:34.458172+00:00"
-    },
-    {
       "main_risk": "The retinal signal may not add reproducible net benefit beyond the clinical baseline in independent populations or sites.",
       "next_test": "Check that a patient-level, external-site cohort has sufficient incident events and linked retinal images; then compare a locked clinical baseline with retinal models at prespecified treatment thresholds.",
       "opponent": 136,
@@ -2699,6 +2654,51 @@
       "reason": "Idea 139 has a shorter route to an informative result using a described matched resource. Idea 106 has potentially important resistance implications, but its proposal requires reproducible early trajectories, functional confirmation, actionable alternatives, and transport to independent patient cohorts—several high-risk steps with longer readouts.",
       "target": 139,
       "timestamp": "2026-12-22T02:43:29.416013+00:00"
+    },
+    {
+      "main_risk": "The selected cell type and perturbations may not produce reproducible responses across donors.",
+      "next_test": "Run a small balanced donor-by-perturbation pilot and estimate donor-level response reproducibility before committing to allocation arms.",
+      "opponent": 170,
+      "outcome": "loss",
+      "reason": "The donor-allocation question could guide scarce single-cell profiling across many perturbation studies, and equal-budget comparisons can distinguish useful local measurements from simply more data. Its assumptions are substantial, but the proposal has a direct early pilot and donor-level validation plan.",
+      "target": 167,
+      "timestamp": "2026-12-22T10:25:04.188778+00:00"
+    },
+    {
+      "main_risk": "An independent, eligible CT cohort may not be available with harmonizable histology labels and predictors.",
+      "next_test": "Audit independent-cohort eligibility and pathology definitions, then test segmentation and feature reproducibility before any external model comparison.",
+      "opponent": 60,
+      "outcome": "win",
+      "reason": "The CT proposal is more decision-focused and has a shorter readout; the HCC idea could yield broader biological and clinical insight, but depends on reproducible spatial assays, incremental topology signal, and transport across cohorts. Those stacked risks make it less compelling for a six-month commitment on the evidence given.",
+      "target": 167,
+      "timestamp": "2026-12-22T10:25:04.188802+00:00"
+    },
+    {
+      "main_risk": "An independent CT cohort with preoperative scans, clinical predictors, and definitive histology may not be available.",
+      "next_test": "Inventory candidate external cohorts and verify eligibility and endpoint coverage without examining model performance.",
+      "opponent": 90,
+      "outcome": "loss",
+      "reason": "The regenerative-history question has greater discovery potential, but it combines a causal biological claim with history-aware model extrapolation to unseen schedules and functional outcomes. CT decision validation has a narrower but clearer endpoint and a faster, genuinely decision-changing external test.",
+      "target": 167,
+      "timestamp": "2026-12-22T10:25:04.188810+00:00"
+    },
+    {
+      "main_risk": "Radiomic features may be unstable across scanners, reconstruction settings, or readers.",
+      "next_test": "Audit independent-cohort eligibility and run blinded repeat segmentation and feature extraction on a small subset.",
+      "opponent": 73,
+      "outcome": "win",
+      "reason": "The CT question has a more bounded intended use and is grounded in a reported multicenter study, whereas the PCOS proposal first needs a label independent of candidate predictors and then credible cross-site calibration. The PCOS work may be broader, but its label and cohort assumptions make the near-term decision less secure.",
+      "target": 167,
+      "timestamp": "2026-12-22T10:25:04.188816+00:00"
+    },
+    {
+      "main_risk": "A clinically useful reference standard for small-fiber neuropathy may be difficult to define without circularity or inconsistent ascertainment.",
+      "next_test": "Conduct a blinded reference-standard feasibility audit and duplicate-scan/re-read pilot across sites before fitting predictive models.",
+      "opponent": 31,
+      "outcome": "loss",
+      "reason": "Corneal imaging could support a broader small-fiber neuropathy pathway, and the proposal explicitly tests incremental value against clinical and neurophysiological baselines with site-held-out validation. The CT idea is more narrowly limited to a preoperative review decision and requires radiomic reproducibility before its incremental value matters.",
+      "target": 167,
+      "timestamp": "2026-12-22T10:25:04.188821+00:00"
     }
   ],
   "k_factor": 24,
@@ -3216,10 +3216,10 @@
     },
     "167": {
       "draws": 0,
-      "games": 9,
-      "losses": 3,
-      "rating": 1537.14,
-      "wins": 6
+      "games": 14,
+      "losses": 6,
+      "rating": 1525.87,
+      "wins": 8
     },
     "168": {
       "draws": 0,
@@ -3244,10 +3244,10 @@
     },
     "170": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 4,
-      "rating": 1537.08,
-      "wins": 7
+      "rating": 1549.08,
+      "wins": 8
     },
     "171": {
       "draws": 0,
@@ -3377,10 +3377,10 @@
     },
     "31": {
       "draws": 0,
-      "games": 34,
+      "games": 35,
       "losses": 15,
-      "rating": 1536.54,
-      "wins": 19
+      "rating": 1548.59,
+      "wins": 20
     },
     "32": {
       "draws": 0,
@@ -3601,9 +3601,9 @@
     },
     "60": {
       "draws": 0,
-      "games": 19,
-      "losses": 8,
-      "rating": 1537.31,
+      "games": 20,
+      "losses": 9,
+      "rating": 1524.89,
       "wins": 11
     },
     "61": {
@@ -3699,9 +3699,9 @@
     },
     "73": {
       "draws": 0,
-      "games": 25,
-      "losses": 11,
-      "rating": 1536.54,
+      "games": 26,
+      "losses": 12,
+      "rating": 1524.16,
       "wins": 14
     },
     "74": {
@@ -3832,10 +3832,10 @@
     },
     "90": {
       "draws": 1,
-      "games": 18,
+      "games": 19,
       "losses": 7,
-      "rating": 1536.86,
-      "wins": 10
+      "rating": 1548.88,
+      "wins": 11
     },
     "91": {
       "draws": 1,
