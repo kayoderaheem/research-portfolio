@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Matrix GTP effects may not be separable from ATP depletion or membrane-potential changes.",
-      "next_test": "Run a small, replicated ATP-synthase inhibition and rescue time course measuring ATP, GTP, membrane potential, and mitochondrial translation; check whether the interventions distinguish the proposed mechanisms.",
-      "opponent": 93,
-      "outcome": "loss",
-      "reason": "The bioenergetic project tests a specific causal mechanism with rescue interventions and orthogonal readouts; even a negative result could distinguish competing explanations. The melanoma project’s value depends more heavily on demonstrating model gains across several dimensions of generalization.",
-      "target": 149,
-      "timestamp": "2026-11-24T23:56:06.141340+00:00"
-    },
-    {
-      "main_risk": "Independent melanoma models may not share response dynamics, limiting transfer beyond the tested lineages.",
-      "next_test": "First verify assay repeatability and acute-versus-chronic response separation in a small set of matched naive and resistant melanoma models.",
-      "opponent": 122,
-      "outcome": "win",
-      "reason": "The melanoma project offers a more controlled, near-term test in cell models. The breast-cancer project needs paired patient biopsies, reproducible early spatial transitions, and incremental response prediction across sites or cohorts, making its six-month outcome more dependent on data access and several linked assumptions.",
-      "target": 149,
-      "timestamp": "2026-11-24T23:56:06.141362+00:00"
-    },
-    {
-      "main_risk": "The dynamic model may not outperform simple dose-time baselines on held-out resistant contexts or phenotypic outcomes.",
-      "next_test": "In a few independent melanoma models, test whether a held-out dose-duration schedule produces reproducible transcriptional and viability responses beyond an additive baseline.",
-      "opponent": 18,
-      "outcome": "win",
-      "reason": "The melanoma study can prospectively test response dynamics in controlled models. The cholangiocarcinoma proposal depends on scarce paired human biopsies and on spatial features adding predictive information beyond clinical factors, site, and cell composition; its supporting resistance observation is from cell lines.",
-      "target": 149,
-      "timestamp": "2026-11-24T23:56:06.141370+00:00"
-    },
-    {
-      "main_risk": "The observed melanoma response may be lineage-specific rather than transferable across independent models.",
-      "next_test": "Test the prespecified acute/chronic response contrast in independent naive and resistant melanoma models before fitting a transfer model.",
-      "opponent": 113,
-      "outcome": "win",
-      "reason": "The melanoma project has a more tractable prospective readout. The lung-cancer project requires matched pretreatment, residual-disease, and progression samples, then patient-level validation of a reproducible transition; cohort availability and sampling alignment could consume the investment before the core claim is tested.",
-      "target": 149,
-      "timestamp": "2026-11-24T23:56:06.141376+00:00"
-    },
-    {
-      "main_risk": "Measured melanoma cell-state changes may not predict viability or other relevant phenotypic outcomes.",
-      "next_test": "Run a small dose-duration pilot with matched transcriptional and viability readouts to check repeatability and whether the two outcomes move together.",
-      "opponent": 9,
-      "outcome": "win",
-      "reason": "The melanoma project has a contained experimental anchor and a direct early test. The hidradenitis proposal requires a standardized treatment-response cohort and assumes both that tunnel states replicate across patients and that spatial features add value beyond tunnel burden, inflammation, and clinical covariates.",
-      "target": 149,
-      "timestamp": "2026-11-24T23:56:06.141381+00:00"
-    },
-    {
       "main_risk": "The available perturbation data may not identify a real interaction separately from cell-state or assay effects.",
       "next_test": "Test one prespecified held-out perturbation pair against an additive baseline using independent biological replicates and matched chromatin and expression measurements.",
       "opponent": 98,
@@ -2699,6 +2654,51 @@
       "reason": "Exposure-mediated failure offers a direct, potentially actionable clinical distinction. The perivascular proposal extrapolates a model-derived mechanism to human response and requires matched spatial samples plus orthogonal causal evidence, creating a longer chain before a useful result.",
       "target": 103,
       "timestamp": "2026-12-21T21:08:52.785473+00:00"
+    },
+    {
+      "main_risk": "The panel may not contain enough independent lines and held-out genotype–state combinations to distinguish extrapolation from interpolation.",
+      "next_test": "Using existing panel data, predefine line- and state–perturbation-held-out splits and compare interaction-aware predictions with nearest-neighbor and state-only baselines.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The Diversity Outbred panel offers a concrete, matched setting to test a broadly useful boundary on perturbation transfer, with a comparatively direct path from existing measurements to a decision. Idea 140 has a compelling observability problem, but its proposed scope spans delivery systems, cell types, cargos, and response assays, and requires several measurements to be matched.",
+      "target": 139,
+      "timestamp": "2026-12-22T02:43:29.415980+00:00"
+    },
+    {
+      "main_risk": "Held-out combinations may not provide enough independent biological variation for a meaningful test of extrapolation.",
+      "next_test": "Run a locked line-held-out and state–perturbation-held-out comparison against the strongest simple baselines, with calibration assessed on held-out lines.",
+      "opponent": 51,
+      "outcome": "win",
+      "reason": "The matched genotype, state, and cadmium resource supports a focused test of transferability with useful outcomes even if interaction-aware models fail. Idea 51 depends on comparable response labels and phosphoproteomic signals across independent cohorts and platforms, creating a longer, riskier chain before transportability can be judged.",
+      "target": 139,
+      "timestamp": "2026-12-22T02:43:29.415998+00:00"
+    },
+    {
+      "main_risk": "The Diversity Outbred data may not support reliable held-out genotype–state evaluation because of limited independent lines or combinations.",
+      "next_test": "Test the prespecified transferability question on line-held-out data against state-only and nearest-neighbor baselines before expanding the modeling scope.",
+      "opponent": 104,
+      "outcome": "win",
+      "reason": "Idea 139 has a concrete matched resource and an early, bounded test of a general discovery question. Idea 104 has credible potential clinical value, but treatment-benefit prediction, sex-specific calibration, and spatial-feature gains all depend on adequate external cohorts and careful control of confounding; its proposed evidence chain is less certain within six months.",
+      "target": 139,
+      "timestamp": "2026-12-22T02:43:29.416005+00:00"
+    },
+    {
+      "main_risk": "The panel may lack sufficient independent lines and held-out combinations to estimate transferability robustly.",
+      "next_test": "Check line-level replication and run the locked held-out comparison against simple baselines; proceed only if the existing data support a credible test.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "Idea 139 is better positioned for a six-month investment because it can first test a focused question using a described existing matched resource, while retaining value as a transferability map. Idea 174 offers a sharper causal question, but its first decisive result depends on achieving effective, non-disruptive HIVEP2 suppression in donor-derived human islets and separating that effect from donor variability.",
+      "target": 139,
+      "timestamp": "2026-12-22T02:43:29.416009+00:00"
+    },
+    {
+      "main_risk": "The panel may not have enough independent lines or combinations to support a valid extrapolation test.",
+      "next_test": "Evaluate line-held-out transfer on existing data against nearest-neighbor and state-only baselines, and determine whether the result supports a genuine extrapolation claim.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "Idea 139 has a shorter route to an informative result using a described matched resource. Idea 106 has potentially important resistance implications, but its proposal requires reproducible early trajectories, functional confirmation, actionable alternatives, and transport to independent patient cohorts—several high-risk steps with longer readouts.",
+      "target": 139,
+      "timestamp": "2026-12-22T02:43:29.416013+00:00"
     }
   ],
   "k_factor": 24,
@@ -2747,9 +2747,9 @@
     },
     "104": {
       "draws": 0,
-      "games": 9,
-      "losses": 3,
-      "rating": 1534.14,
+      "games": 10,
+      "losses": 4,
+      "rating": 1522.94,
       "wins": 6
     },
     "105": {
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1534.47,
+      "games": 14,
+      "losses": 6,
+      "rating": 1524.02,
       "wins": 8
     },
     "107": {
@@ -3013,16 +3013,16 @@
     },
     "139": {
       "draws": 0,
-      "games": 9,
+      "games": 14,
       "losses": 3,
-      "rating": 1533.9,
-      "wins": 6
+      "rating": 1589.92,
+      "wins": 11
     },
     "140": {
       "draws": 0,
-      "games": 21,
-      "losses": 9,
-      "rating": 1533.94,
+      "games": 22,
+      "losses": 10,
+      "rating": 1521.94,
       "wins": 12
     },
     "141": {
@@ -3272,9 +3272,9 @@
     },
     "174": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1533.54,
+      "games": 14,
+      "losses": 6,
+      "rating": 1522.75,
       "wins": 8
     },
     "18": {
@@ -3531,9 +3531,9 @@
     },
     "51": {
       "draws": 0,
-      "games": 17,
-      "losses": 7,
-      "rating": 1533.73,
+      "games": 18,
+      "losses": 8,
+      "rating": 1522.15,
       "wins": 10
     },
     "52": {
