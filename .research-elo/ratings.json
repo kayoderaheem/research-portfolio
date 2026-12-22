@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The retinal signal may not add reproducible net benefit beyond the clinical baseline in independent populations or sites.",
-      "next_test": "Check that a patient-level, external-site cohort has sufficient incident events and linked retinal images; then compare a locked clinical baseline with retinal models at prespecified treatment thresholds.",
-      "opponent": 136,
-      "outcome": "loss",
-      "reason": "Retinal imaging targets a defined clinical decision and explicitly tests calibrated, external decision value beyond established risk factors. The cytosolic-access idea has broader discovery potential, but depends on delivery measurements predicting target engagement and response across varied contexts.",
-      "target": 140,
-      "timestamp": "2026-11-25T19:22:49.828433+00:00"
-    },
-    {
-      "main_risk": "CD44v9 may mark persistent cells without being a functional driver of resistance.",
-      "next_test": "In independent PDO donors, test CD44v9 perturbation plus treatment against treatment-only and non-targeting controls, measuring viability and post-washout regrowth.",
-      "opponent": 108,
-      "outcome": "loss",
-      "reason": "The CD44v9 proposal tests a focused causal resistance hypothesis with perturbation, treatment interaction, and donor-level readouts; results could redirect mechanism or therapeutic work even if negative. The cytosolic-access proposal requires several links from assay signal to target engagement to response.",
-      "target": 140,
-      "timestamp": "2026-11-25T19:22:49.828451+00:00"
-    },
-    {
-      "main_risk": "Cytosolic arrival may not predict target engagement or downstream response, even when measured accurately.",
-      "next_test": "Blind a small CPP–cargo panel and measure cytosolic arrival, membrane integrity, target engagement, and response; test whether delivery adds value over sequence and exposure baselines.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "The cytosolic-access proposal has a relatively compact early test and could clarify a general measurement prerequisite for interpreting perturbation effects. The urine proposal depends on technically reproducible assays, multi-site longitudinal outcomes, and incremental clinical value, making its early decision more resource- and data-dependent.",
-      "target": 140,
-      "timestamp": "2026-11-25T19:22:49.828457+00:00"
-    },
-    {
-      "main_risk": "A CHAMP signal may not establish that the perturbing cargo engaged its target or caused the measured response.",
-      "next_test": "Use a blinded CPP–cargo panel with orthogonal delivery and target-engagement measurements, membrane-damage controls, and a prespecified downstream response.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The cytosolic-access question targets a foundational observability problem and proposes an early assay-level test with negative-control failure criteria. The stroke proposal has plausible clinical relevance, but requires transportable molecular signals across cohorts despite substantial exposure, site, and assay confounding.",
-      "target": 140,
-      "timestamp": "2026-11-25T19:22:49.828462+00:00"
-    },
-    {
-      "main_risk": "Apparent gains may reflect unstable state definitions or dataset-specific abundance patterns rather than generalizable perturbation effects.",
-      "next_test": "Blindly hold out perturbation targets and donors, compare against the specified baselines, and verify predicted large state shifts with targeted imaging or flow cytometry.",
-      "opponent": 39,
-      "outcome": "loss",
-      "reason": "Composition-aware counterfactuals directly address whether perturbations change which cell states are present, and the proposal specifies strong compositional, expression-first, retrieval, and null baselines plus orthogonal validation. This is a more directly testable scientific objective than the broader claim that cytosolic-access measurements improve predictions across diverse contexts.",
-      "target": 140,
-      "timestamp": "2026-11-25T19:22:49.828466+00:00"
-    },
-    {
       "main_risk": "The CAR-T intervention signatures may not be separable from donor variation or drug off-target effects.",
       "next_test": "Run a small matched-donor oxygen-by-intervention pilot with ARG2 activity, viability, and serial-killing readouts before building the virtual-cell model.",
       "opponent": 118,
@@ -2699,6 +2654,51 @@
       "reason": "Corneal imaging could support a broader small-fiber neuropathy pathway, and the proposal explicitly tests incremental value against clinical and neurophysiological baselines with site-held-out validation. The CT idea is more narrowly limited to a preoperative review decision and requires radiomic reproducibility before its incremental value matters.",
       "target": 167,
       "timestamp": "2026-12-22T10:25:04.188821+00:00"
+    },
+    {
+      "main_risk": "Sex-linked effects may disappear after adjustment for clinical, assay, and cohort composition.",
+      "next_test": "Run the prespecified 10-week locked external-cohort calibration and discrimination analysis.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "Issue 104 has broader clinical impact and a cleaner transportability question with usable sex and external-cohort outcomes, whereas issue 174 depends on scarce donor preparations and a difficult perturbation readout.",
+      "target": 104,
+      "timestamp": "2026-12-22T19:26:36.658449+00:00"
+    },
+    {
+      "main_risk": "Assay or platform artifacts may dominate the apparent kinase or sex-associated response signal.",
+      "next_test": "Cross-platform or cross-cohort test of the prespecified signal before building any larger model.",
+      "opponent": 51,
+      "outcome": "draw",
+      "reason": "Both address transportable prediction of drug response with strong baselines and orthogonal validation. Issue 104 has more established clinical relevance, while issue 51 has a stronger fixed signaling anchor but greater platform and assay-transport risk.",
+      "target": 104,
+      "timestamp": "2026-12-22T19:26:36.658470+00:00"
+    },
+    {
+      "main_risk": "Sex and response differences may remain confounded by treatment selection and cohort composition.",
+      "next_test": "Evaluate a prespecified immune feature set in two independent checkpoint-treated cohorts.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "Issue 104 offers a stronger patient-level discovery and treatment-selection problem, while issue 140 depends on whether cytosolic access causally predicts many responses and may mainly improve exposure-aware prediction.",
+      "target": 104,
+      "timestamp": "2026-12-22T19:26:36.658477+00:00"
+    },
+    {
+      "main_risk": "External sex-cohort calibration may be unstable or the apparent sex effect may be confounded.",
+      "next_test": "Retrospective locked external-cohort testing of the response signal, calibration, and sex-stratified decision benefit.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "Issue 104 has a cheaper, more direct transportability test and can yield an informative confounding result. Issue 106 combines high-risk early-trajectory prediction, longitudinal patient validation, recurrence, and functional targeting assumptions.",
+      "target": 104,
+      "timestamp": "2026-12-22T19:26:36.658482+00:00"
+    },
+    {
+      "main_risk": "The PCOS adjudication endpoint may depend on candidate predictors or differ across sites.",
+      "next_test": "Lock a standardized PCOS endpoint, then compare nested clinical, hormonal, and lifestyle models for external net benefit.",
+      "opponent": 73,
+      "outcome": "loss",
+      "reason": "Issue 73 is a direct and clinically actionable triage problem with a clearly measurable incremental-benefit test and a simple early decision. Issue 104 has broader discovery value but more expensive and confounded translational data.",
+      "target": 104,
+      "timestamp": "2026-12-22T19:26:36.658486+00:00"
     }
   ],
   "k_factor": 24,
@@ -2746,11 +2746,11 @@
       "wins": 7
     },
     "104": {
-      "draws": 0,
-      "games": 10,
-      "losses": 4,
-      "rating": 1522.94,
-      "wins": 6
+      "draws": 1,
+      "games": 15,
+      "losses": 5,
+      "rating": 1544.16,
+      "wins": 9
     },
     "105": {
       "draws": 0,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 14,
-      "losses": 6,
-      "rating": 1524.02,
+      "games": 15,
+      "losses": 7,
+      "rating": 1512.78,
       "wins": 8
     },
     "107": {
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 22,
-      "losses": 10,
-      "rating": 1521.94,
+      "games": 23,
+      "losses": 11,
+      "rating": 1510.37,
       "wins": 12
     },
     "141": {
@@ -3272,9 +3272,9 @@
     },
     "174": {
       "draws": 0,
-      "games": 14,
-      "losses": 6,
-      "rating": 1522.75,
+      "games": 15,
+      "losses": 7,
+      "rating": 1510.76,
       "wins": 8
     },
     "18": {
@@ -3530,10 +3530,10 @@
       "wins": 9
     },
     "51": {
-      "draws": 0,
-      "games": 18,
+      "draws": 1,
+      "games": 19,
       "losses": 8,
-      "rating": 1522.15,
+      "rating": 1522.59,
       "wins": 10
     },
     "52": {
@@ -3699,10 +3699,10 @@
     },
     "73": {
       "draws": 0,
-      "games": 26,
+      "games": 27,
       "losses": 12,
-      "rating": 1524.16,
-      "wins": 14
+      "rating": 1537.3,
+      "wins": 15
     },
     "74": {
       "draws": 0,
