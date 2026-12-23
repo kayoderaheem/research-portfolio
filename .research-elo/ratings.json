@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Matched drug exposure and timed phosphoproteomic measurements may not reliably represent target engagement in the tumor.",
-      "next_test": "Check whether a single treatment cohort has paired early samples, usable drug-level measurements, and later response outcomes; if so, test a prespecified target-proximal signal against exposure-only and clinical baselines.",
-      "opponent": 49,
-      "outcome": "loss",
-      "reason": "Exposure-adjusted target engagement could distinguish actionable pharmacologic failure from biological resistance and yield mechanistic insight; the attribution is more informative than a metabolite panel whose value depends on improving clinical triage beyond established assessment.",
-      "target": 128,
-      "timestamp": "2026-11-26T17:01:31.940662+00:00"
-    },
-    {
-      "main_risk": "Metabolite measurements may add no calibrated referral value beyond developmental history and standardized behavioral assessment.",
-      "next_test": "In a small paired-sample pilot, compare prespecified blood-only, urine-only, and combined models with the clinical baseline using child-level splits and realistic assay-failure rules.",
-      "opponent": 8,
-      "outcome": "win",
-      "reason": "The autism proposal has a clearer patient-facing decision and explicitly tests added value over clinical assessment. The ALK proposal has a focused discovery question, but its central claim requires spatial features to predict response beyond site and composition, not merely distinguish metastatic tissues.",
-      "target": 128,
-      "timestamp": "2026-11-26T17:01:31.940677+00:00"
-    },
-    {
-      "main_risk": "The metabolite panel may reflect diet, medication, comorbidity, or referral patterns rather than add autism-specific decision value.",
-      "next_test": "Test a prespecified panel against the clinical baseline in paired specimens with patient-level separation, focusing first on calibration and referral net benefit.",
-      "opponent": 52,
-      "outcome": "win",
-      "reason": "The autism proposal defines a specific triage decision, strong clinical baselines, and an independent-site test. The isoform proposal spans cancers, drugs, and resistance states without specifying a candidate switch, making its causal and predictive assumptions difficult to resolve within six months.",
-      "target": 128,
-      "timestamp": "2026-11-26T17:01:31.940683+00:00"
-    },
-    {
-      "main_risk": "Spatial context may mark aggressive or proliferative disease rather than modify MYC-inhibitor response.",
-      "next_test": "Compare MYC inhibition with proliferation-matched controls in patient-derived explants, testing whether response tracks the hybrid state and fibroblast context.",
-      "opponent": 115,
-      "outcome": "loss",
-      "reason": "The PDAC proposal is anchored to a specific malignant state and a testable spatial-context hypothesis, with matched explants offering a useful early mechanistic branch. The autism panel has greater potential breadth but depends on difficult transportability and incremental-value claims before it can affect triage.",
-      "target": 128,
-      "timestamp": "2026-11-26T17:01:31.940687+00:00"
-    },
-    {
-      "main_risk": "Suitable paired pretreatment and early-treatment osteosarcoma specimens may be unavailable or too few to distinguish spatial organization from myeloid abundance.",
-      "next_test": "First establish whether paired specimens and patient-level outcomes exist; if they do, test a prespecified early-response signal against abundance-only and clinical baselines.",
-      "opponent": 64,
-      "outcome": "win",
-      "reason": "The STING proposal links a stated response-associated myeloid observation to a temporally ordered, testable necrosis-to-adaptive-response mechanism. The autism proposal has a clearer clinical endpoint but a long chain from metabolite association to calibrated, transportable triage benefit.",
-      "target": 128,
-      "timestamp": "2026-11-26T17:01:31.940690+00:00"
-    },
-    {
       "main_risk": "RAS alteration may not predict a treatment-specific benefit across independent resistant models.",
       "next_test": "Run a blinded dose-response comparison of BRAF inhibition versus the combination in independent RAS-altered and RAS-wild-type resistant models, with ERK pharmacodynamics.",
       "opponent": 151,
@@ -2699,6 +2654,51 @@
       "reason": "The paired handling experiment can directly establish whether a potentially general assay pre-analytic factor changes within-patient drug rankings, with informative results even if rankings prove robust. The sensitizer proposal depends on finding suitable independent models for a specific genotype–drug pair.",
       "target": 175,
       "timestamp": "2026-12-23T01:27:58.912891+00:00"
+    },
+    {
+      "main_risk": "The FTO-high senescence-like state or its TP53-conditioned response may not reproduce across independent models.",
+      "next_test": "In a small panel of independent, TP53-annotated models, compare chemotherapy with and without genetic FTO perturbation; measure state abundance, mTOR translation, apoptosis, and growth with orthogonal state assays.",
+      "opponent": 146,
+      "outcome": "win",
+      "reason": "The FTO–mTOR question is a more direct, experimentally testable causal problem, with a short path to a meaningful continue-or-stop decision. The SPDEF proposal depends on both a reproducible interaction and credible prediction at an unseen stress dose, adding a demanding counterfactual-modeling step.",
+      "target": 177,
+      "timestamp": "2026-12-23T10:19:55.630132+00:00"
+    },
+    {
+      "main_risk": "Correcting low exposure may not produce a measurable tumor response, or may be limited by toxicity.",
+      "next_test": "First verify that an existing cohort contains temporally linked pharmacokinetic, co-medication, and response data sufficient to test exposure correction against tumor response; otherwise the proposed early clinical test is not feasible.",
+      "opponent": 103,
+      "outcome": "win",
+      "reason": "The FTO–mTOR mechanism has a bounded, near-term experimental test and useful outcomes even if the favored mechanism fails. The pharmacogenomic proposal has greater potential clinical impact, but depends on linked patient-level genotype, medication, pharmacokinetic, molecular-response, and safety data, then on exposure correction improving response.",
+      "target": 177,
+      "timestamp": "2026-12-23T10:19:55.630150+00:00"
+    },
+    {
+      "main_risk": "The FTO-high state and its proposed TP53-dependent, FTO-mediated sensitization may not reproduce across independent models.",
+      "next_test": "Test chemotherapy with and without genetic FTO perturbation in independent TP53-annotated models, separating state-specific effects from general growth suppression and measuring the proposed pathway and apoptosis.",
+      "opponent": 87,
+      "outcome": "win",
+      "reason": "The FTO–mTOR project asks a focused biological question with a feasible perturbation-and-rescue route. The spatial virtual-cell proposal has broad potential, but requires reliable paired spatial and abundance measurements and successful prediction across both unseen perturbations and unseen contexts—several demanding assumptions for a six-month investment.",
+      "target": 177,
+      "timestamp": "2026-12-23T10:19:55.630163+00:00"
+    },
+    {
+      "main_risk": "FTO inhibition may not selectively affect the proposed state through mTOR translation rather than nonspecific cytotoxicity.",
+      "next_test": "Run a small, independent-model chemotherapy-by-FTO-perturbation experiment with growth-aware controls and orthogonal measurements of cell state, mTOR translation, and apoptosis.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "The FTO–mTOR question can be tested directly in independent models, whereas the HEV–TLS proposal needs response-linked spatial samples and must show incremental, transportable value beyond clinical factors and immune composition. The atlas observation alone does not establish that the required validation data are available.",
+      "target": 177,
+      "timestamp": "2026-12-23T10:19:55.630169+00:00"
+    },
+    {
+      "main_risk": "The FTO-high senescence-like state may be assay-dependent or fail to predict selective sensitization across models.",
+      "next_test": "Test chemotherapy with and without FTO perturbation in independent TP53-annotated models, using orthogonal state and apoptosis assays and comparing state-specific effects with simple growth and treatment baselines.",
+      "opponent": 134,
+      "outcome": "win",
+      "reason": "The FTO–mTOR problem offers a direct mechanistic test and informative branches within the investment horizon. The stroke proposal addresses an important clinical decision, but relies on comparable multi-site cognitive outcomes, reproducible molecular assays, and external decision value beyond clinical predictors; those linked data and validation are not established in the text.",
+      "target": 177,
+      "timestamp": "2026-12-23T10:19:55.630174+00:00"
     }
   ],
   "k_factor": 24,
@@ -2740,9 +2740,9 @@
     },
     "103": {
       "draws": 0,
-      "games": 15,
-      "losses": 8,
-      "rating": 1487.73,
+      "games": 16,
+      "losses": 9,
+      "rating": 1476.15,
       "wins": 7
     },
     "104": {
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 19,
-      "losses": 10,
-      "rating": 1489.28,
+      "games": 20,
+      "losses": 11,
+      "rating": 1478.43,
       "wins": 9
     },
     "119": {
@@ -2978,9 +2978,9 @@
     },
     "134": {
       "draws": 0,
-      "games": 15,
-      "losses": 8,
-      "rating": 1486.68,
+      "games": 16,
+      "losses": 9,
+      "rating": 1476.29,
       "wins": 7
     },
     "135": {
@@ -3062,9 +3062,9 @@
     },
     "146": {
       "draws": 0,
-      "games": 13,
-      "losses": 7,
-      "rating": 1487.89,
+      "games": 14,
+      "losses": 8,
+      "rating": 1475.89,
       "wins": 6
     },
     "147": {
@@ -3293,10 +3293,10 @@
     },
     "177": {
       "draws": 0,
-      "games": 1,
+      "games": 6,
       "losses": 1,
-      "rating": 1488.0,
-      "wins": 0
+      "rating": 1543.99,
+      "wins": 5
     },
     "18": {
       "draws": 1,
@@ -3825,9 +3825,9 @@
     },
     "87": {
       "draws": 0,
-      "games": 27,
-      "losses": 14,
-      "rating": 1487.49,
+      "games": 28,
+      "losses": 15,
+      "rating": 1476.32,
       "wins": 13
     },
     "88": {
