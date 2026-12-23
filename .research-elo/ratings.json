@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "RAS alteration may not predict a treatment-specific benefit across independent resistant models.",
-      "next_test": "Run a blinded dose-response comparison of BRAF inhibition versus the combination in independent RAS-altered and RAS-wild-type resistant models, with ERK pharmacodynamics.",
-      "opponent": 151,
-      "outcome": "win",
-      "reason": "The RAS project tests a more clearly specified, treatment-linked vulnerability with a direct response readout; the PAK1 project first has to establish a timing-specific effect distinct from general fitness.",
-      "target": 150,
-      "timestamp": "2026-11-27T01:47:01.636352+00:00"
-    },
-    {
-      "main_risk": "The combination benefit may be restricted to particular models or unrelated to acquired RAS status.",
-      "next_test": "Test the prespecified treatment contrast in independent resistant models stratified by acquired RAS status, with matched baseline controls and ERK measurements.",
-      "opponent": 85,
-      "outcome": "win",
-      "reason": "The RAS project has a focused, relatively early preclinical test. The Alzheimer’s project could have greater clinical impact, but depends on technically reproducible particle measurements, an independently adjudicated endpoint, and transportable site-level calibration.",
-      "target": 150,
-      "timestamp": "2026-11-27T01:47:01.636372+00:00"
-    },
-    {
-      "main_risk": "Acquired RAS status may fail to identify models with a reproducible, specific combination benefit.",
-      "next_test": "Compare combination response in independent RAS-altered and RAS-wild-type resistant models, confirming pathway suppression.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "The RAS question is a bounded intervention-and-response test, while the virtual-cell proposal depends on distinguishing correlated bioenergetic mediators and predicting an unseen rescue from measurements that may not identify those mechanisms.",
-      "target": 150,
-      "timestamp": "2026-11-27T01:47:01.636380+00:00"
-    },
-    {
-      "main_risk": "The RAS-associated response difference may not reproduce across independent models.",
-      "next_test": "Run a blinded, model-level dose-response pilot with the combination and comparator treatments, measuring ERK suppression.",
-      "opponent": 91,
-      "outcome": "win",
-      "reason": "The RAS project offers a more direct and tractable six-month decision. The kinetic virtual-cell project has broad potential, but requires time-resolved multimodal data to identify latent states and demonstrate transfer to unseen perturbations.",
-      "target": 150,
-      "timestamp": "2026-11-27T01:47:01.636386+00:00"
-    },
-    {
-      "main_risk": "Acquired RAS status may not distinguish combination-sensitive from other resistant models.",
-      "next_test": "Test the RAS-stratified treatment effect across independent acquired-resistant models with pathway and baseline-growth controls.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "The RAS project has a narrower, faster-to-test preclinical claim. The macrophage project has stronger potential patient relevance, but requires paired biopsies, reliable spatial state measurement, and response associations beyond tumor composition before its proposed transition is established.",
-      "target": 150,
-      "timestamp": "2026-11-27T01:47:01.636391+00:00"
-    },
-    {
       "main_risk": "PAK1’s apparent resistance effect may be explained by baseline growth impairment or fail to reproduce across independent models.",
       "next_test": "Compare pre-treatment versus during-treatment PAK1 perturbation in a small set of independent models, with target-engagement, untreated-growth, and drug-only controls.",
       "opponent": 85,
@@ -2699,6 +2654,51 @@
       "reason": "The FTO–mTOR problem offers a direct mechanistic test and informative branches within the investment horizon. The stroke proposal addresses an important clinical decision, but relies on comparable multi-site cognitive outcomes, reproducible molecular assays, and external decision value beyond clinical predictors; those linked data and validation are not established in the text.",
       "target": 177,
       "timestamp": "2026-12-23T10:19:55.630174+00:00"
+    },
+    {
+      "main_risk": "The candidate effects may not reproduce across independent myeloma models or may reflect general fitness rather than carfilzomib-specific resistance.",
+      "next_test": "Perturb each candidate in two independent myeloma models; compare vehicle-adjusted growth, apoptosis, and early mechanism readouts under carfilzomib and comparator drugs.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "176 tests specific, previously reported resistance candidates with a short, controlled experiment and a clear distinction between drug-specific resistance and general fitness. 106 depends on many more steps—from estimating evolutionary recurrence to proving early prediction, functional actionability, and patient-level transportability.",
+      "target": 176,
+      "timestamp": "2026-12-23T19:05:35.972600+00:00"
+    },
+    {
+      "main_risk": "The candidate gene effects may fail to replicate or may be explained by baseline fitness rather than drug-specific resistance.",
+      "next_test": "Run a two-model perturbation pilot with baseline growth controls and matched carfilzomib and comparator-drug responses.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "176 has a more direct path from reported candidates to a decision-relevant test of drug-specific resistance, with independent model replication and a six-week first readout. 174 asks a focused causal question in human islets, but its impact depends on a less established target and successful perturbation in donor preparations.",
+      "target": 176,
+      "timestamp": "2026-12-23T19:05:35.972622+00:00"
+    },
+    {
+      "main_risk": "The reported 176 screen hits may not yield reproducible, drug-specific effects in independent models.",
+      "next_test": "Test the three prespecified perturbations in two independent myeloma models against carfilzomib, a comparator proteasome inhibitor, and vehicle, controlling for baseline growth.",
+      "opponent": 175,
+      "outcome": "win",
+      "reason": "176 names specific resistance candidates and a bounded test of distinct mechanisms and carfilzomib specificity. 175 could have broader biomarker value, but its supplied evidence leaves the candidate genotype–drug pair and independent validation resources less established, while requiring a transportable interaction beyond growth and tumor context.",
+      "target": 176,
+      "timestamp": "2026-12-23T19:05:35.972632+00:00"
+    },
+    {
+      "main_risk": "The 176 candidate effects may not replicate across models or separate from general fitness effects.",
+      "next_test": "In two myeloma models, measure baseline growth and matched carfilzomib and comparator responses after independent perturbations of the candidate genes.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "176 is a more tractable six-month investment: its central claim can be challenged with targeted perturbations and matched drug responses. 140 combines delivery measurement, target engagement, downstream response, and prediction across held-out cargos and cell contexts, making success depend on several linked assumptions before the biological contribution is clear.",
+      "target": 176,
+      "timestamp": "2026-12-23T19:05:35.972638+00:00"
+    },
+    {
+      "main_risk": "The candidate effects may be context-specific or reflect general fitness rather than carfilzomib-specific resistance.",
+      "next_test": "Perturb the candidates in two independent myeloma models and compare vehicle-adjusted response to carfilzomib and comparator treatments.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "176 prioritizes a concrete resistance-mechanism question with a short experimental readout and a potential route to distinguishing treatment response from prognosis. 149 requires reliable dynamic predictions across dose, duration, and resistance contexts, with useful gains over strong trajectory baselines and validation beyond the tested lineages.",
+      "target": 176,
+      "timestamp": "2026-12-23T19:05:35.972645+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 15,
-      "losses": 7,
-      "rating": 1512.78,
+      "games": 16,
+      "losses": 8,
+      "rating": 1500.77,
       "wins": 8
     },
     "107": {
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 23,
-      "losses": 11,
-      "rating": 1510.37,
+      "games": 24,
+      "losses": 12,
+      "rating": 1499.63,
       "wins": 12
     },
     "141": {
@@ -3083,9 +3083,9 @@
     },
     "149": {
       "draws": 0,
-      "games": 17,
-      "losses": 8,
-      "rating": 1509.64,
+      "games": 18,
+      "losses": 9,
+      "rating": 1499.29,
       "wins": 9
     },
     "15": {
@@ -3272,24 +3272,24 @@
     },
     "174": {
       "draws": 0,
-      "games": 15,
-      "losses": 7,
-      "rating": 1510.76,
+      "games": 16,
+      "losses": 8,
+      "rating": 1499.23,
       "wins": 8
     },
     "175": {
       "draws": 0,
-      "games": 5,
-      "losses": 2,
-      "rating": 1510.61,
+      "games": 6,
+      "losses": 3,
+      "rating": 1499.48,
       "wins": 3
     },
     "176": {
       "draws": 0,
-      "games": 1,
+      "games": 6,
       "losses": 0,
-      "rating": 1512.41,
-      "wins": 1
+      "rating": 1568.17,
+      "wins": 6
     },
     "177": {
       "draws": 0,
