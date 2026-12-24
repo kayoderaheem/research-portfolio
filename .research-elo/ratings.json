@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "There may be too few independent PDX models or studies for meaningful external validation.",
-      "next_test": "Audit eligible PDX models, studies, measurement schedules, and response labels, then confirm a complete study or cohort can be held out before modeling.",
-      "opponent": 152,
-      "outcome": "win",
-      "reason": "The PDX question has a concrete, low-cost route to a leakage-resistant test using reportedly harmonized longitudinal data; the AURKA–condensate project has greater mechanistic upside but depends on several costly experimental links before an independent marker claim is credible.",
-      "target": 153,
-      "timestamp": "2026-11-28T07:58:20.049815+00:00"
-    },
-    {
-      "main_risk": "The PDX data may not support independent study-level validation after accounting for repeated models and experiments.",
-      "next_test": "Count eligible PDX models and studies and verify that treatment-control curves and terminal labels can be reconstructed consistently.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "The kidney project could have greater clinical value, but it requires a large multi-site cohort with several urine assays and adjudicated outcomes. The PDX proposal describes an existing data resource and has a faster, clearer early decision test.",
-      "target": 153,
-      "timestamp": "2026-11-28T07:58:20.049836+00:00"
-    },
-    {
-      "main_risk": "Study-specific effects or inconsistent PDX response definitions may overwhelm any transportable trajectory signal.",
-      "next_test": "Audit PDX study coverage and label consistency, then run a prespecified model-grouped comparison with one entire study held out if feasible.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The stroke project needs independent cohorts, standardized cognitive follow-up, and reproducible multi-assay measurements; those dependencies make a six-month decision uncertain. The PDX proposal offers a cheaper initial test of a focused question against strong baselines.",
-      "target": 153,
-      "timestamp": "2026-11-28T07:58:20.049843+00:00"
-    },
-    {
-      "main_risk": "Cytosolic-arrival measurements may not establish target engagement or distinguish causal delivery from membrane damage and other exposure effects.",
-      "next_test": "Blind a small CPP–cargo panel and compare cytosolic-arrival measurements with orthogonal delivery, membrane-integrity, target-engagement, and response assays.",
-      "opponent": 140,
-      "outcome": "win",
-      "reason": "The cytosolic-access question targets a general interpretability problem: whether a perturbation reaches the compartment needed to produce its claimed effect. The PDX question is more immediately testable, but its likely contribution is narrower and predictive rather than mechanistic.",
-      "target": 153,
-      "timestamp": "2026-11-28T07:58:20.049848+00:00"
-    },
-    {
-      "main_risk": "There may be insufficient independent PDX studies for transport assessment, making apparent trajectory value study-specific.",
-      "next_test": "Verify the number of eligible independent PDX studies and whether a whole study can be reserved for external evaluation.",
-      "opponent": 118,
-      "outcome": "loss",
-      "reason": "The HEV–TLS proposal has potentially important tissue biology, but its predictive claim depends on linked treatment-response cohorts and reproducible spatial measurements across platforms. The PDX proposal has a more direct early test against established endpoints using a reportedly available resource.",
-      "target": 153,
-      "timestamp": "2026-11-28T07:58:20.049852+00:00"
-    },
-    {
       "main_risk": "RAS-altered models may not show a reproducible combination benefit beyond differences in baseline sensitivity.",
       "next_test": "Run a blinded dose-response pilot in independent RAS-altered and RAS-wild-type resistant models, with matched controls and ERK pharmacodynamics.",
       "opponent": 61,
@@ -2699,6 +2654,51 @@
       "reason": "The NGLY1 project has isogenic perturbation and correction comparisons plus functional endpoints, allowing useful mechanistic evidence even if cross-context prediction fails. The thyroid project’s central patient-level comparison depends on a difficult-to-secure paired cohort.",
       "target": 179,
       "timestamp": "2026-12-24T10:35:44.707936+00:00"
+    },
+    {
+      "main_risk": "Patient-derived organoid regrowth may be irreproducible or fail to reflect patient-level drug response.",
+      "next_test": "Run the blinded paired viability and washout-regrowth pilot, measuring patient-level assay completion and replicate agreement.",
+      "opponent": 164,
+      "outcome": "win",
+      "reason": "The organoid question has a concrete, near-term assay test and a clear scientific distinction between transient response and durable control. The desmoid proposal has credible clinical relevance, but depends heavily on access to an adequate independent cohort and standardized longitudinal outcomes.",
+      "target": 178,
+      "timestamp": "2026-12-24T18:53:27.186304+00:00"
+    },
+    {
+      "main_risk": "Post-washout regrowth may add little reliable information beyond early viability.",
+      "next_test": "In a small patient-derived organoid panel, compare early viability with blinded replicate regrowth after standardized washout.",
+      "opponent": 112,
+      "outcome": "win",
+      "reason": "The organoid proposal offers a more direct early test of its core biological question. The spatial project has potentially valuable insight, but depends on enough independent patients and lesions to establish incremental value beyond composition and clinical factors.",
+      "target": 178,
+      "timestamp": "2026-12-24T18:53:27.186327+00:00"
+    },
+    {
+      "main_risk": "Organoid regrowth may not represent durable tumor control in patients.",
+      "next_test": "Test replicate agreement and the early-viability/regrowth relationship in a small set of patient-derived organoids.",
+      "opponent": 152,
+      "outcome": "win",
+      "reason": "The organoid project asks a focused, experimentally testable question with a short assay readout. The AURKA–condensate proposal layers drug-specific effects, temporal mechanism, genetic support, and cross-model biomarker prediction, making its success chain riskier.",
+      "target": 178,
+      "timestamp": "2026-12-24T18:53:27.186336+00:00"
+    },
+    {
+      "main_risk": "There may not be enough patient-linked organoid data with both endpoints and an independent cohort to test the relationship.",
+      "next_test": "Audit available organoid cases and run a paired pilot to establish endpoint completion, regrowth reproducibility, and patient-level association.",
+      "opponent": 73,
+      "outcome": "win",
+      "reason": "The organoid question targets a distinct biological gap—whether early response reflects durable control—rather than primarily testing whether added predictors improve a diagnostic model. The PCOS proposal has actionable intent, but its value depends on an independent endpoint and validation that avoid label leakage and benchmark-only gains.",
+      "target": 178,
+      "timestamp": "2026-12-24T18:53:27.186343+00:00"
+    },
+    {
+      "main_risk": "Post-washout regrowth may be a culture-specific measure rather than a meaningful indicator of durable control.",
+      "next_test": "Measure blinded replicate regrowth alongside early viability in a small patient-derived organoid panel before expanding to prediction.",
+      "opponent": 141,
+      "outcome": "win",
+      "reason": "The organoid proposal has a more bounded experimental question and an early assay readout. The virtual-cell project aims for broad counterfactual transfer but relies on separating causal effects from cell identity and then validating an unseen perturbation context, a demanding chain for six months.",
+      "target": 178,
+      "timestamp": "2026-12-24T18:53:27.186349+00:00"
     }
   ],
   "k_factor": 24,
@@ -2810,9 +2810,9 @@
     },
     "112": {
       "draws": 0,
-      "games": 15,
-      "losses": 6,
-      "rating": 1535.27,
+      "games": 16,
+      "losses": 7,
+      "rating": 1523.57,
       "wins": 9
     },
     "113": {
@@ -3027,9 +3027,9 @@
     },
     "141": {
       "draws": 1,
-      "games": 14,
-      "losses": 5,
-      "rating": 1537.89,
+      "games": 15,
+      "losses": 6,
+      "rating": 1527.27,
       "wins": 8
     },
     "142": {
@@ -3111,9 +3111,9 @@
     },
     "152": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1536.08,
+      "games": 14,
+      "losses": 6,
+      "rating": 1524.76,
       "wins": 8
     },
     "153": {
@@ -3195,9 +3195,9 @@
     },
     "164": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1534.81,
+      "games": 14,
+      "losses": 6,
+      "rating": 1522.71,
       "wins": 8
     },
     "165": {
@@ -3300,10 +3300,10 @@
     },
     "178": {
       "draws": 0,
-      "games": 5,
+      "games": 10,
       "losses": 1,
-      "rating": 1531.93,
-      "wins": 4
+      "rating": 1588.64,
+      "wins": 9
     },
     "179": {
       "draws": 0,
@@ -3734,9 +3734,9 @@
     },
     "73": {
       "draws": 0,
-      "games": 27,
-      "losses": 12,
-      "rating": 1537.3,
+      "games": 28,
+      "losses": 13,
+      "rating": 1526.33,
       "wins": 15
     },
     "74": {

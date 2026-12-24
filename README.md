@@ -124,47 +124,47 @@ Ratings organize attention; the scientific reasoning and earliest decision-chang
 | 19 | [#157 — [Idea] Separate cell-intrinsic cytotoxic activation from cell-composition shifts in CD276-ADC response](https://github.com/kayoderaheem/research-portfolio/issues/157) | **1590** | 10 | 9W / 0D / 1L |
 | 20 | [#102 — [Idea] External validation of ratiometric combination-response signals in pediatric leukemia](https://github.com/kayoderaheem/research-portfolio/issues/102) | **1590** | 10 | 9W / 0D / 1L |
 | 21 | [#36 — [Idea] Reference-invariant identification of direct perturbation effects in single-cell models](https://github.com/kayoderaheem/research-portfolio/issues/36) | **1589** | 14 | 11W / 0D / 3L |
-| 22 | [#25 — [Idea] Treatment-specific multimodal validation of lupus nephritis response programs](https://github.com/kayoderaheem/research-portfolio/issues/25) | **1586** | 24 | 15W / 1D / 8L |
-| 23 | [#56 — [Idea] Exposure-normalized mechanisms of HER2 antibody-drug-conjugate sensitivity and resistance](https://github.com/kayoderaheem/research-portfolio/issues/56) | **1584** | 13 | 10W / 0D / 3L |
-| 24 | [#42 — [Idea] Longitudinal MRD-state signatures that distinguish response from refractory escape in multiple myeloma](https://github.com/kayoderaheem/research-portfolio/issues/42) | **1582** | 17 | 12W / 0D / 5L |
-| 25 | [#166 — [Idea] Validate pre-event multimodal prediction of anthracycline cardiac dysfunction](https://github.com/kayoderaheem/research-portfolio/issues/166) | **1582** | 11 | 9W / 0D / 2L |
-| 26 | [#81 — [Idea] Incremental methylation decision value beyond IPSS-M for myelodysplastic neoplasm progression](https://github.com/kayoderaheem/research-portfolio/issues/81) | **1581** | 15 | 11W / 0D / 4L |
-| 27 | [#123 — [Idea] Decision-value decomposition of radiomics and EBV DNA for adaptive nasopharyngeal radiotherapy](https://github.com/kayoderaheem/research-portfolio/issues/123) | **1580** | 11 | 9W / 0D / 2L |
-| 28 | [#84 — [Idea] Decision value of vital-sign and medication signals beyond BIS for early deep-anesthesia warnings](https://github.com/kayoderaheem/research-portfolio/issues/84) | **1580** | 21 | 14W / 0D / 7L |
-| 29 | [#168 — [Idea] Urine tumor DNA for cystoscopy de-escalation in non-muscle-invasive bladder cancer](https://github.com/kayoderaheem/research-portfolio/issues/168) | **1579** | 11 | 9W / 0D / 2L |
-| 30 | [#173 — [Idea] Testing lipid-mediator counterfactuals in SCD-perturbed macrophages](https://github.com/kayoderaheem/research-portfolio/issues/173) | **1578** | 11 | 9W / 0D / 2L |
-| 31 | [#43 — [Idea] Transportability limits of multimodal drug-response prediction under unseen-drug and unseen-tumor shifts](https://github.com/kayoderaheem/research-portfolio/issues/43) | **1577** | 25 | 16W / 0D / 9L |
-| 32 | [#151 — [Idea] Test whether time-gated PAK1 perturbation separates squamous cancer resistance from growth effects](https://github.com/kayoderaheem/research-portfolio/issues/151) | **1577** | 11 | 9W / 0D / 2L |
-| 33 | [#61 — [Idea] Spatially resolved IGF2BP3–MHC-I competence as an incremental checkpoint-response predictor in triple-negative breast cancer](https://github.com/kayoderaheem/research-portfolio/issues/61) | **1570** | 24 | 15W / 0D / 9L |
-| 34 | [#91 — [Idea] Kinetic identifiability of acute transcriptional perturbations in virtual cells](https://github.com/kayoderaheem/research-portfolio/issues/91) | **1569** | 32 | 18W / 1D / 13L |
-| 35 | [#176 — [Idea] Separate gene-specific mechanisms of carfilzomib resistance in multiple myeloma](https://github.com/kayoderaheem/research-portfolio/issues/176) | **1568** | 6 | 6W / 0D / 0L |
-| 36 | [#172 — [Idea] Chromatin-state gates for DNMT3A-loss response prediction in macrophages](https://github.com/kayoderaheem/research-portfolio/issues/172) | **1565** | 10 | 8W / 0D / 2L |
-| 37 | [#17 — [Idea] Patient-level tissue-context gain over composition for multimodal lymphoma treatment-response prediction](https://github.com/kayoderaheem/research-portfolio/issues/17) | **1562** | 28 | 17W / 0D / 11L |
-| 38 | [#121 — [Idea] Spatially anchored endocrine-response states in ER-positive breast cancer](https://github.com/kayoderaheem/research-portfolio/issues/121) | **1560** | 15 | 10W / 0D / 5L |
-| 39 | [#63 — [Idea] UCHL1-defined dendritic-cell–Treg neighborhoods as a resistance mechanism to Atezo/Bev in hepatocellular carcinoma](https://github.com/kayoderaheem/research-portfolio/issues/63) | **1558** | 21 | 13W / 0D / 8L |
-| 40 | [#170 — [Idea] Find when local perturbation measurements improve transfer to new donors](https://github.com/kayoderaheem/research-portfolio/issues/170) | **1549** | 12 | 8W / 0D / 4L |
-| 41 | [#90 — [Idea] Prospective limits of virtual-cell extrapolation across regenerative history](https://github.com/kayoderaheem/research-portfolio/issues/90) | **1549** | 19 | 11W / 1D / 7L |
-| 42 | [#31 — [Idea] Site-transportable multimodal validation of corneal nerve imaging for small-fiber neuropathy](https://github.com/kayoderaheem/research-portfolio/issues/31) | **1549** | 35 | 20W / 0D / 15L |
-| 43 | [#108 — [Idea] Causal testing of CD44v9 persistence as a reversible driver of pancreatic cancer drug resistance](https://github.com/kayoderaheem/research-portfolio/issues/108) | **1546** | 14 | 9W / 0D / 5L |
-| 44 | [#78 — [Idea] Incremental decision value of ultrasound-enhanced airway risk stratification across clinical populations](https://github.com/kayoderaheem/research-portfolio/issues/78) | **1545** | 24 | 14W / 0D / 10L |
-| 45 | [#75 — [Idea] External clinical-use validation of MRI-proteomic response prediction in rectal cancer](https://github.com/kayoderaheem/research-portfolio/issues/75) | **1545** | 16 | 10W / 0D / 6L |
-| 46 | [#153 — [Idea] Test whether early PDX growth trajectories improve drug-response prediction beyond terminal tumor inhibition](https://github.com/kayoderaheem/research-portfolio/issues/153) | **1545** | 12 | 8W / 0D / 4L |
-| 47 | [#104 — [Idea] Sex-stratified transportability of immune-response signals under checkpoint therapy](https://github.com/kayoderaheem/research-portfolio/issues/104) | **1544** | 15 | 9W / 1D / 5L |
-| 48 | [#177 — [Idea] Test the FTO–mTOR stress switch in 5-FU/LV-resistant colorectal cancer](https://github.com/kayoderaheem/research-portfolio/issues/177) | **1544** | 6 | 5W / 0D / 1L |
-| 49 | [#145 — [Idea] Falsifying hypoxia-aware ARG2 counterfactuals in engineered T cells](https://github.com/kayoderaheem/research-portfolio/issues/145) | **1544** | 16 | 10W / 0D / 6L |
-| 50 | [#27 — [Idea] Decision-value and site-transportable calibration of temporal multimodal deterioration risk in ICU care](https://github.com/kayoderaheem/research-portfolio/issues/27) | **1542** | 33 | 18W / 0D / 15L |
-| 51 | [#45 — [Idea] Incremental treatment-decision value of functional drug screening beyond genomic matching in pediatric brain tumors](https://github.com/kayoderaheem/research-portfolio/issues/45) | **1542** | 19 | 11W / 0D / 8L |
-| 52 | [#83 — [Idea] Decision value of lymphocyte trajectories for early anti-drug-antibody testing during natalizumab therapy](https://github.com/kayoderaheem/research-portfolio/issues/83) | **1542** | 16 | 10W / 0D / 6L |
-| 53 | [#71 — [Idea] Dynamic clinical-imaging-molecular calibration for treatment-aware risk in anti-MDA5 dermatomyositis-associated ILD](https://github.com/kayoderaheem/research-portfolio/issues/71) | **1542** | 14 | 9W / 0D / 5L |
-| 54 | [#138 — [Idea] Abstention-calibrated virtual cells for unseen combinations and doses](https://github.com/kayoderaheem/research-portfolio/issues/138) | **1541** | 12 | 8W / 0D / 4L |
-| 55 | [#141 — [Idea] Counterfactual identifiability of airway interferon cell-type effects](https://github.com/kayoderaheem/research-portfolio/issues/141) | **1538** | 14 | 8W / 1D / 5L |
-| 56 | [#73 — [Idea] Incremental decision value of hormonal and lifestyle signals for PCOS diagnostic triage](https://github.com/kayoderaheem/research-portfolio/issues/73) | **1537** | 27 | 15W / 0D / 12L |
-| 57 | [#152 — [Idea] Test whether AURKA–condensate response predicts benefit from dual inhibition in FGFR3–TACC3 tumors](https://github.com/kayoderaheem/research-portfolio/issues/152) | **1536** | 13 | 8W / 0D / 5L |
-| 58 | [#112 — [Idea] Incremental predictive value of spatial immune fronts during electrochemotherapy](https://github.com/kayoderaheem/research-portfolio/issues/112) | **1535** | 15 | 9W / 0D / 6L |
-| 59 | [#164 — [Idea] Test whether blood immune profiling improves desmoid surveillance decisions](https://github.com/kayoderaheem/research-portfolio/issues/164) | **1535** | 13 | 8W / 0D / 5L |
-| 60 | [#178 — [Idea] Test whether early organoid drug response predicts durable tumor control](https://github.com/kayoderaheem/research-portfolio/issues/178) | **1532** | 5 | 4W / 0D / 1L |
-| 61 | [#167 — [Idea] External decision validation of CT radiomics for high-grade stage IA lung adenocarcinoma](https://github.com/kayoderaheem/research-portfolio/issues/167) | **1526** | 14 | 8W / 0D / 6L |
-| 62 | [#60 — [Idea] Spatial cGAS–STING–fibrosis boundaries that determine combined TACE–checkpoint response](https://github.com/kayoderaheem/research-portfolio/issues/60) | **1525** | 20 | 11W / 0D / 9L |
+| 22 | [#178 — [Idea] Test whether early organoid drug response predicts durable tumor control](https://github.com/kayoderaheem/research-portfolio/issues/178) | **1589** | 10 | 9W / 0D / 1L |
+| 23 | [#25 — [Idea] Treatment-specific multimodal validation of lupus nephritis response programs](https://github.com/kayoderaheem/research-portfolio/issues/25) | **1586** | 24 | 15W / 1D / 8L |
+| 24 | [#56 — [Idea] Exposure-normalized mechanisms of HER2 antibody-drug-conjugate sensitivity and resistance](https://github.com/kayoderaheem/research-portfolio/issues/56) | **1584** | 13 | 10W / 0D / 3L |
+| 25 | [#42 — [Idea] Longitudinal MRD-state signatures that distinguish response from refractory escape in multiple myeloma](https://github.com/kayoderaheem/research-portfolio/issues/42) | **1582** | 17 | 12W / 0D / 5L |
+| 26 | [#166 — [Idea] Validate pre-event multimodal prediction of anthracycline cardiac dysfunction](https://github.com/kayoderaheem/research-portfolio/issues/166) | **1582** | 11 | 9W / 0D / 2L |
+| 27 | [#81 — [Idea] Incremental methylation decision value beyond IPSS-M for myelodysplastic neoplasm progression](https://github.com/kayoderaheem/research-portfolio/issues/81) | **1581** | 15 | 11W / 0D / 4L |
+| 28 | [#123 — [Idea] Decision-value decomposition of radiomics and EBV DNA for adaptive nasopharyngeal radiotherapy](https://github.com/kayoderaheem/research-portfolio/issues/123) | **1580** | 11 | 9W / 0D / 2L |
+| 29 | [#84 — [Idea] Decision value of vital-sign and medication signals beyond BIS for early deep-anesthesia warnings](https://github.com/kayoderaheem/research-portfolio/issues/84) | **1580** | 21 | 14W / 0D / 7L |
+| 30 | [#168 — [Idea] Urine tumor DNA for cystoscopy de-escalation in non-muscle-invasive bladder cancer](https://github.com/kayoderaheem/research-portfolio/issues/168) | **1579** | 11 | 9W / 0D / 2L |
+| 31 | [#173 — [Idea] Testing lipid-mediator counterfactuals in SCD-perturbed macrophages](https://github.com/kayoderaheem/research-portfolio/issues/173) | **1578** | 11 | 9W / 0D / 2L |
+| 32 | [#43 — [Idea] Transportability limits of multimodal drug-response prediction under unseen-drug and unseen-tumor shifts](https://github.com/kayoderaheem/research-portfolio/issues/43) | **1577** | 25 | 16W / 0D / 9L |
+| 33 | [#151 — [Idea] Test whether time-gated PAK1 perturbation separates squamous cancer resistance from growth effects](https://github.com/kayoderaheem/research-portfolio/issues/151) | **1577** | 11 | 9W / 0D / 2L |
+| 34 | [#61 — [Idea] Spatially resolved IGF2BP3–MHC-I competence as an incremental checkpoint-response predictor in triple-negative breast cancer](https://github.com/kayoderaheem/research-portfolio/issues/61) | **1570** | 24 | 15W / 0D / 9L |
+| 35 | [#91 — [Idea] Kinetic identifiability of acute transcriptional perturbations in virtual cells](https://github.com/kayoderaheem/research-portfolio/issues/91) | **1569** | 32 | 18W / 1D / 13L |
+| 36 | [#176 — [Idea] Separate gene-specific mechanisms of carfilzomib resistance in multiple myeloma](https://github.com/kayoderaheem/research-portfolio/issues/176) | **1568** | 6 | 6W / 0D / 0L |
+| 37 | [#172 — [Idea] Chromatin-state gates for DNMT3A-loss response prediction in macrophages](https://github.com/kayoderaheem/research-portfolio/issues/172) | **1565** | 10 | 8W / 0D / 2L |
+| 38 | [#17 — [Idea] Patient-level tissue-context gain over composition for multimodal lymphoma treatment-response prediction](https://github.com/kayoderaheem/research-portfolio/issues/17) | **1562** | 28 | 17W / 0D / 11L |
+| 39 | [#121 — [Idea] Spatially anchored endocrine-response states in ER-positive breast cancer](https://github.com/kayoderaheem/research-portfolio/issues/121) | **1560** | 15 | 10W / 0D / 5L |
+| 40 | [#63 — [Idea] UCHL1-defined dendritic-cell–Treg neighborhoods as a resistance mechanism to Atezo/Bev in hepatocellular carcinoma](https://github.com/kayoderaheem/research-portfolio/issues/63) | **1558** | 21 | 13W / 0D / 8L |
+| 41 | [#170 — [Idea] Find when local perturbation measurements improve transfer to new donors](https://github.com/kayoderaheem/research-portfolio/issues/170) | **1549** | 12 | 8W / 0D / 4L |
+| 42 | [#90 — [Idea] Prospective limits of virtual-cell extrapolation across regenerative history](https://github.com/kayoderaheem/research-portfolio/issues/90) | **1549** | 19 | 11W / 1D / 7L |
+| 43 | [#31 — [Idea] Site-transportable multimodal validation of corneal nerve imaging for small-fiber neuropathy](https://github.com/kayoderaheem/research-portfolio/issues/31) | **1549** | 35 | 20W / 0D / 15L |
+| 44 | [#108 — [Idea] Causal testing of CD44v9 persistence as a reversible driver of pancreatic cancer drug resistance](https://github.com/kayoderaheem/research-portfolio/issues/108) | **1546** | 14 | 9W / 0D / 5L |
+| 45 | [#78 — [Idea] Incremental decision value of ultrasound-enhanced airway risk stratification across clinical populations](https://github.com/kayoderaheem/research-portfolio/issues/78) | **1545** | 24 | 14W / 0D / 10L |
+| 46 | [#75 — [Idea] External clinical-use validation of MRI-proteomic response prediction in rectal cancer](https://github.com/kayoderaheem/research-portfolio/issues/75) | **1545** | 16 | 10W / 0D / 6L |
+| 47 | [#153 — [Idea] Test whether early PDX growth trajectories improve drug-response prediction beyond terminal tumor inhibition](https://github.com/kayoderaheem/research-portfolio/issues/153) | **1545** | 12 | 8W / 0D / 4L |
+| 48 | [#104 — [Idea] Sex-stratified transportability of immune-response signals under checkpoint therapy](https://github.com/kayoderaheem/research-portfolio/issues/104) | **1544** | 15 | 9W / 1D / 5L |
+| 49 | [#177 — [Idea] Test the FTO–mTOR stress switch in 5-FU/LV-resistant colorectal cancer](https://github.com/kayoderaheem/research-portfolio/issues/177) | **1544** | 6 | 5W / 0D / 1L |
+| 50 | [#145 — [Idea] Falsifying hypoxia-aware ARG2 counterfactuals in engineered T cells](https://github.com/kayoderaheem/research-portfolio/issues/145) | **1544** | 16 | 10W / 0D / 6L |
+| 51 | [#27 — [Idea] Decision-value and site-transportable calibration of temporal multimodal deterioration risk in ICU care](https://github.com/kayoderaheem/research-portfolio/issues/27) | **1542** | 33 | 18W / 0D / 15L |
+| 52 | [#45 — [Idea] Incremental treatment-decision value of functional drug screening beyond genomic matching in pediatric brain tumors](https://github.com/kayoderaheem/research-portfolio/issues/45) | **1542** | 19 | 11W / 0D / 8L |
+| 53 | [#83 — [Idea] Decision value of lymphocyte trajectories for early anti-drug-antibody testing during natalizumab therapy](https://github.com/kayoderaheem/research-portfolio/issues/83) | **1542** | 16 | 10W / 0D / 6L |
+| 54 | [#71 — [Idea] Dynamic clinical-imaging-molecular calibration for treatment-aware risk in anti-MDA5 dermatomyositis-associated ILD](https://github.com/kayoderaheem/research-portfolio/issues/71) | **1542** | 14 | 9W / 0D / 5L |
+| 55 | [#138 — [Idea] Abstention-calibrated virtual cells for unseen combinations and doses](https://github.com/kayoderaheem/research-portfolio/issues/138) | **1541** | 12 | 8W / 0D / 4L |
+| 56 | [#141 — [Idea] Counterfactual identifiability of airway interferon cell-type effects](https://github.com/kayoderaheem/research-portfolio/issues/141) | **1527** | 15 | 8W / 1D / 6L |
+| 57 | [#73 — [Idea] Incremental decision value of hormonal and lifestyle signals for PCOS diagnostic triage](https://github.com/kayoderaheem/research-portfolio/issues/73) | **1526** | 28 | 15W / 0D / 13L |
+| 58 | [#167 — [Idea] External decision validation of CT radiomics for high-grade stage IA lung adenocarcinoma](https://github.com/kayoderaheem/research-portfolio/issues/167) | **1526** | 14 | 8W / 0D / 6L |
+| 59 | [#60 — [Idea] Spatial cGAS–STING–fibrosis boundaries that determine combined TACE–checkpoint response](https://github.com/kayoderaheem/research-portfolio/issues/60) | **1525** | 20 | 11W / 0D / 9L |
+| 60 | [#152 — [Idea] Test whether AURKA–condensate response predicts benefit from dual inhibition in FGFR3–TACC3 tumors](https://github.com/kayoderaheem/research-portfolio/issues/152) | **1525** | 14 | 8W / 0D / 6L |
+| 61 | [#112 — [Idea] Incremental predictive value of spatial immune fronts during electrochemotherapy](https://github.com/kayoderaheem/research-portfolio/issues/112) | **1524** | 16 | 9W / 0D / 7L |
+| 62 | [#164 — [Idea] Test whether blood immune profiling improves desmoid surveillance decisions](https://github.com/kayoderaheem/research-portfolio/issues/164) | **1523** | 14 | 8W / 0D / 6L |
 | 63 | [#51 — [Idea] Transportable kinase-activity states for predicting drug response across tumor cohorts](https://github.com/kayoderaheem/research-portfolio/issues/51) | **1523** | 19 | 10W / 1D / 8L |
 | 64 | [#2 — [Idea] Transportable response signatures for molecularly matched therapy in advanced pancreatic cancer](https://github.com/kayoderaheem/research-portfolio/issues/2) | **1521** | 36 | 19W / 0D / 17L |
 | 65 | [#136 — [Idea] Incremental decision value of retinal imaging beyond clinical cardiovascular risk assessment](https://github.com/kayoderaheem/research-portfolio/issues/136) | **1521** | 12 | 7W / 0D / 5L |
@@ -280,7 +280,7 @@ Ratings organize attention; the scientific reasoning and earliest decision-chang
 | 175 | [#12 — [Idea] Antigen-presentation escape neighborhoods predicting checkpoint response in melanoma with HIV](https://github.com/kayoderaheem/research-portfolio/issues/12) | **1367** | 16 | 2W / 0D / 14L |
 | 176 | [#95 — [Idea] Evolution-aware virtual cells for unseen therapy resistance states](https://github.com/kayoderaheem/research-portfolio/issues/95) | **1365** | 12 | 0W / 0D / 12L |
 
-_Last synchronized: 2026-12-24 10:35 UTC._
+_Last synchronized: 2026-12-24 18:53 UTC._
 <!-- RESEARCH_ELO_END -->
 
 ## Add ideas manually
