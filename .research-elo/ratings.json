@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "PAK1’s apparent resistance effect may be explained by baseline growth impairment or fail to reproduce across independent models.",
-      "next_test": "Compare pre-treatment versus during-treatment PAK1 perturbation in a small set of independent models, with target-engagement, untreated-growth, and drug-only controls.",
-      "opponent": 85,
-      "outcome": "win",
-      "reason": "PAK1 has a narrower, faster-to-test question with a six-week experiment that can separate drug-specific effects from baseline fitness. The Alzheimer’s triage question has greater potential clinical impact, but depends on reproducible particle assays and independent, clinically representative cohorts that may be difficult to establish within six months.",
-      "target": 151,
-      "timestamp": "2026-11-27T12:39:02.258845+00:00"
-    },
-    {
-      "main_risk": "PAK1 loss may not produce a treatment-specific effect beyond its impact on untreated growth.",
-      "next_test": "Run the proposed timing comparison with confirmed target engagement and matched untreated and drug-only controls in independent models.",
-      "opponent": 93,
-      "outcome": "win",
-      "reason": "The PAK1 question is more bounded and has a relatively direct early experimental readout. The virtual-cell proposal depends on measuring or inferring correlated mitochondrial intermediates, obtaining matched multi-assay perturbation data, and predicting an unseen rescue—several linked risks before its central claim can be tested.",
-      "target": 151,
-      "timestamp": "2026-11-27T12:39:02.258866+00:00"
-    },
-    {
-      "main_risk": "The PAK1 treatment-by-timing effect may not replicate across models or separate from general fitness effects.",
-      "next_test": "Test pre-treatment versus during-treatment PAK1 loss, with untreated growth controls and confirmed target engagement, in a small independent model set.",
-      "opponent": 91,
-      "outcome": "win",
-      "reason": "PAK1 offers a focused biological question and a short decision path. The transcriptional kinetics proposal could yield broader methods insight, but requires dense matched time courses, identifiable kinetic states, and predictive transfer to held-out perturbations; its early performance threshold does not itself establish a transferable mechanism.",
-      "target": 151,
-      "timestamp": "2026-11-27T12:39:02.258873+00:00"
-    },
-    {
-      "main_risk": "The PAK1 effect may be context-specific or fully explained by impaired untreated growth.",
-      "next_test": "Measure the prespecified treatment-by-timing contrast for PAK1 perturbation in independent models, alongside untreated, drug-only, and target-engagement controls.",
-      "opponent": 98,
-      "outcome": "win",
-      "reason": "The PAK1 study is more focused and experimentally economical for a six-month investment. The histone-code proposal requires multiple perturbation combinations, several chromatin and RNA assays, and enough independent biological variation to distinguish biochemical cooperation from cell-state or assay effects.",
-      "target": 151,
-      "timestamp": "2026-11-27T12:39:02.258877+00:00"
-    },
-    {
-      "main_risk": "The PAK1 treatment-specific effect may not reproduce across independent models.",
-      "next_test": "Compare pre-treatment and during-treatment PAK1 perturbation in a small independent model set, separating drug response from untreated growth and confirming target engagement.",
-      "opponent": 77,
-      "outcome": "win",
-      "reason": "The tuberculoma question addresses an important clinical decision, but depends on longitudinal patient cohorts, a defensible activity reference standard, and center-held-out validation; no access to those resources is established. PAK1 has a clearer, cheaper early test and more informative stop-or-refine branches within six months.",
-      "target": 151,
-      "timestamp": "2026-11-27T12:39:02.258881+00:00"
-    },
-    {
       "main_risk": "There may not be enough independent PDX models or studies for leakage-resistant external validation.",
       "next_test": "Audit measurement schedules, paired controls, eligible independent models, and studies before fitting a model.",
       "opponent": 153,
@@ -2699,6 +2654,51 @@
       "reason": "176 prioritizes a concrete resistance-mechanism question with a short experimental readout and a potential route to distinguishing treatment response from prognosis. 149 requires reliable dynamic predictions across dose, duration, and resistance contexts, with useful gains over strong trajectory baselines and validation beyond the tested lineages.",
       "target": 176,
       "timestamp": "2026-12-23T19:05:35.972645+00:00"
+    },
+    {
+      "main_risk": "The organoid regrowth endpoint may be irreproducible or overly specific to a drug class or platform.",
+      "next_test": "Run the blinded six-week paired viability/regrowth pilot and assess specimen completion and patient-level replicate agreement.",
+      "opponent": 179,
+      "outcome": "win",
+      "reason": "Organoid regrowth has a broader, more actionable patient-level question and a clear short pilot; the thyroid-cancer proposal depends on finding enough rare paired specimens and separating several confounders.",
+      "target": 178,
+      "timestamp": "2026-12-24T01:31:50.178701+00:00"
+    },
+    {
+      "main_risk": "Post-washout regrowth may be too variable to distinguish durable control from culture effects.",
+      "next_test": "Run the paired organoid pilot and check completion and replicate regrowth agreement before expanding cohorts.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The organoid proposal has a more direct, bounded early test. The cytosolic-access proposal must establish assay validity, link delivery to target engagement and response, and show generalization across interventions and cell contexts.",
+      "target": 178,
+      "timestamp": "2026-12-24T01:31:50.178725+00:00"
+    },
+    {
+      "main_risk": "The organoid assay may not predict patient-level treatment response, even if it measures regrowth reproducibly.",
+      "next_test": "Test paired early viability and post-washout regrowth in blinded patient-derived specimens; proceed only if both endpoints are sufficiently complete and reproducible.",
+      "opponent": 175,
+      "outcome": "win",
+      "reason": "The organoid question is less dependent on selecting a transportable screen-derived genotype–drug pair and can first test a concrete endpoint in a short pilot. The sensitizer proposal also needs independent models and causal specificity to support its precision-medicine claim.",
+      "target": 178,
+      "timestamp": "2026-12-24T01:31:50.178736+00:00"
+    },
+    {
+      "main_risk": "Early viability may add little predictive information about regrowth beyond simple baselines.",
+      "next_test": "Run the paired organoid pilot and compare patient-level prediction of regrowth against a prespecified early-viability baseline.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "The organoid proposal centers on a measurable patient-level outcome and a paired pilot. The melanoma proposal requires prospective dose-duration experiments and credible generalization across resistance contexts before dynamic-model gains would matter.",
+      "target": 178,
+      "timestamp": "2026-12-24T01:31:50.178743+00:00"
+    },
+    {
+      "main_risk": "Regrowth may be an assay artifact rather than a reproducible measure of durable tumor-cell control.",
+      "next_test": "Run the blinded organoid pilot, checking specimen completion and replicate agreement before investing in predictive validation.",
+      "opponent": 174,
+      "outcome": "loss",
+      "reason": "The organoid proposal offers a broader functional-testing question and an earlier assay-feasibility readout. The islet proposal is a focused causal question, but depends on effective, non-disruptive HIVEP2 suppression in primary islets and donor-level replication.",
+      "target": 178,
+      "timestamp": "2026-12-24T01:31:50.178756+00:00"
     }
   ],
   "k_factor": 24,
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 24,
-      "losses": 12,
-      "rating": 1499.63,
+      "games": 25,
+      "losses": 13,
+      "rating": 1488.06,
       "wins": 12
     },
     "141": {
@@ -3083,9 +3083,9 @@
     },
     "149": {
       "draws": 0,
-      "games": 18,
-      "losses": 9,
-      "rating": 1499.29,
+      "games": 19,
+      "losses": 10,
+      "rating": 1488.51,
       "wins": 9
     },
     "15": {
@@ -3272,16 +3272,16 @@
     },
     "174": {
       "draws": 0,
-      "games": 16,
+      "games": 17,
       "losses": 8,
-      "rating": 1499.23,
-      "wins": 8
+      "rating": 1512.82,
+      "wins": 9
     },
     "175": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1499.48,
+      "games": 7,
+      "losses": 4,
+      "rating": 1488.31,
       "wins": 3
     },
     "176": {
@@ -3297,6 +3297,20 @@
       "losses": 1,
       "rating": 1543.99,
       "wins": 5
+    },
+    "178": {
+      "draws": 0,
+      "games": 5,
+      "losses": 1,
+      "rating": 1531.93,
+      "wins": 4
+    },
+    "179": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "18": {
       "draws": 1,
