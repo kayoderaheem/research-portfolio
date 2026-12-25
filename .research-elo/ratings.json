@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "PAK1 loss may affect untreated growth rather than drug response.",
-      "next_test": "In a few independent models, compare pre-treatment and during-treatment PAK1 perturbation with matched untreated and drug-only controls and confirmed target engagement.",
-      "opponent": 131,
-      "outcome": "win",
-      "reason": "The PAK1 question is a more contained six-month investment: a controlled timing comparison can distinguish treatment-specific sensitization from general fitness effects. The tarsal-tunnel study has clearer clinical use, but depends on a difficult independent reference standard and external clinical validation.",
-      "target": 151,
-      "timestamp": "2026-11-29T07:38:28.508634+00:00"
-    },
-    {
-      "main_risk": "The PAK1 treatment interaction may disappear across independent models or be explained by baseline fitness.",
-      "next_test": "Run the matched timing and treatment comparison in a small set of independent models before expanding perturbation methods or cohorts.",
-      "opponent": 108,
-      "outcome": "win",
-      "reason": "PAK1 offers a focused, early-readout test of a resistance mechanism. The CD44v9 proposal has greater potential impact, but causal interpretation depends on several linked assumptions about state measurement, perturbation specificity, donor variation, and optional co-culture effects.",
-      "target": 151,
-      "timestamp": "2026-11-29T07:38:28.508654+00:00"
-    },
-    {
-      "main_risk": "PAK1 perturbation may not produce a treatment-specific effect beyond baseline growth impairment.",
-      "next_test": "Verify timed target engagement and compare drug response with and without PAK1 loss, including untreated controls, in independent models.",
-      "opponent": 145,
-      "outcome": "win",
-      "reason": "The PAK1 project asks a direct biological question with a straightforward experimental contrast. The ARG2 proposal couples a complex factorial CAR-T experiment to a virtual-cell model and claims about held-out prediction, making success depend on multiple high-risk assumptions and a credible modeling advantage not established in the text.",
-      "target": 151,
-      "timestamp": "2026-11-29T07:38:28.508660+00:00"
-    },
-    {
-      "main_risk": "PAK1 loss may impair baseline fitness without specifically increasing drug sensitivity.",
-      "next_test": "Compare pre-treatment versus during-treatment PAK1 perturbation with untreated and drug-only controls in independent models.",
-      "opponent": 78,
-      "outcome": "loss",
-      "reason": "Airway risk stratification has broader potential clinical value, but its proposed multimodal scope relies on endpoint adjudication, ultrasound reproducibility, data access, and cross-site validation. The PAK1 question is narrower and has a cheaper early branch test, making it the stronger current six-month investment on the evidence given.",
-      "target": 151,
-      "timestamp": "2026-11-29T07:38:28.508665+00:00"
-    },
-    {
-      "main_risk": "The PAK1 effect may not replicate across independent cancer models.",
-      "next_test": "Test the prespecified treatment-by-timing contrast in a small independent model set, separating untreated growth effects from drug sensitization.",
-      "opponent": 136,
-      "outcome": "win",
-      "reason": "The retinal project could affect prevention decisions at scale, but requires linked incident outcomes, appropriate imaging, and external validation; the proposal does not establish access to these data. PAK1 has a more direct, near-term experiment with an explicit stop condition, despite its narrower impact.",
-      "target": 151,
-      "timestamp": "2026-11-29T07:38:28.508688+00:00"
-    },
-    {
       "main_risk": "An independent TNBC cohort with pretreatment spatial data and patient-level checkpoint outcomes may not be available.",
       "next_test": "Audit eligible cohort size and outcome completeness, then test whether the spatial score is reproducible and adds value over expression and CD8-abundance baselines in a small patient-level pilot.",
       "opponent": 61,
@@ -2699,6 +2654,51 @@
       "reason": "The multiple sclerosis proposal builds on a reported therapy-responsive immune state and frames transportability and a defined clinical use as the central questions, with patient-, site-, and assay-aware validation. The thyroid proposal addresses an important but very narrow setting and faces a substantial paired-sample bottleneck.",
       "target": 179,
       "timestamp": "2026-12-25T10:44:33.921976+00:00"
+    },
+    {
+      "main_risk": "Candidate gene effects may not reproduce across independent myeloma models or may reflect general fitness rather than carfilzomib-specific resistance.",
+      "next_test": "Perturb the candidates in two myeloma models and compare vehicle-adjusted carfilzomib response with comparator treatments, baseline growth, and early apoptosis.",
+      "opponent": 91,
+      "outcome": "win",
+      "reason": "The carfilzomib project has a focused biological anchor and a six-week perturbation test that can separate drug-specific effects from baseline fitness. The kinetic-identifiability project could yield broader insight, but depends on dense matched time courses and recovering transferable causal states.",
+      "target": 176,
+      "timestamp": "2026-12-25T18:47:27.408459+00:00"
+    },
+    {
+      "main_risk": "The candidate gene effects may be context-specific or fail to distinguish carfilzomib resistance from general fitness.",
+      "next_test": "Test the strongest candidate perturbations in two myeloma models with matched vehicle, carfilzomib, comparator drugs, and baseline-growth measures.",
+      "opponent": 61,
+      "outcome": "win",
+      "reason": "The carfilzomib project offers a direct, relatively early test of candidate mechanisms. The TNBC proposal depends on reproducible spatial measurements, adequate patient-level treatment and outcome data, and incremental value beyond strong clinical and composition baselines.",
+      "target": 176,
+      "timestamp": "2026-12-25T18:47:27.408479+00:00"
+    },
+    {
+      "main_risk": "Chromatin features may add no predictive information beyond baseline expression once evaluation is held out by donor.",
+      "next_test": "In a small matched donor-batch pilot, compare expression-only with expression-plus-chromatin prediction on prespecified loci held out by donor.",
+      "opponent": 172,
+      "outcome": "loss",
+      "reason": "The DNMT3A project builds on an observed link between baseline chromatin state and responsive loci, and tests a clear question about when chromatin adds predictive information beyond expression. The carfilzomib project has promising candidates but must establish reproducibility and drug specificity across several genes and readouts.",
+      "target": 176,
+      "timestamp": "2026-12-25T18:47:27.408486+00:00"
+    },
+    {
+      "main_risk": "The candidate effects may not reproduce or distinguish carfilzomib-specific resistance from broader fitness effects.",
+      "next_test": "Run a two-model perturbation pilot with matched vehicle, carfilzomib, and comparator treatments, measuring baseline growth and early apoptosis.",
+      "opponent": 17,
+      "outcome": "win",
+      "reason": "The carfilzomib project has a bounded experimental test and can produce useful mechanistic results even if the effects prove nonspecific. The lymphoma benchmark requires harmonized multicenter response data, reproducible spatial features, and a suitable independent cohort before its central comparison is credible.",
+      "target": 176,
+      "timestamp": "2026-12-25T18:47:27.408490+00:00"
+    },
+    {
+      "main_risk": "Carfilzomib candidate effects may fail to replicate across models or be treatment-nonspecific.",
+      "next_test": "Test the leading candidate perturbations in two myeloma models against carfilzomib and comparator treatments with baseline-fitness controls.",
+      "opponent": 121,
+      "outcome": "win",
+      "reason": "The carfilzomib proposal is more experimentally bounded and can test its anchor without first securing a large patient cohort. The endocrine-response proposal requires pretreatment tissue, complete response data, reproducible spatial assays, and evidence of incremental value beyond composition and clinical covariates.",
+      "target": 176,
+      "timestamp": "2026-12-25T18:47:27.408498+00:00"
     }
   ],
   "k_factor": 24,
@@ -2880,9 +2880,9 @@
     },
     "121": {
       "draws": 0,
-      "games": 15,
-      "losses": 5,
-      "rating": 1559.85,
+      "games": 16,
+      "losses": 6,
+      "rating": 1548.9,
       "wins": 10
     },
     "122": {
@@ -3237,9 +3237,9 @@
     },
     "17": {
       "draws": 0,
-      "games": 28,
-      "losses": 11,
-      "rating": 1562.32,
+      "games": 29,
+      "losses": 12,
+      "rating": 1550.89,
       "wins": 17
     },
     "170": {
@@ -3258,10 +3258,10 @@
     },
     "172": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 2,
-      "rating": 1565.06,
-      "wins": 8
+      "rating": 1577.98,
+      "wins": 9
     },
     "173": {
       "draws": 0,
@@ -3286,10 +3286,10 @@
     },
     "176": {
       "draws": 0,
-      "games": 6,
-      "losses": 0,
-      "rating": 1568.17,
-      "wins": 6
+      "games": 11,
+      "losses": 1,
+      "rating": 1601.3,
+      "wins": 10
     },
     "177": {
       "draws": 0,
@@ -3643,9 +3643,9 @@
     },
     "61": {
       "draws": 0,
-      "games": 24,
-      "losses": 9,
-      "rating": 1570.46,
+      "games": 25,
+      "losses": 10,
+      "rating": 1558.8,
       "wins": 15
     },
     "62": {
@@ -3874,9 +3874,9 @@
     },
     "91": {
       "draws": 1,
-      "games": 32,
-      "losses": 13,
-      "rating": 1568.53,
+      "games": 33,
+      "losses": 14,
+      "rating": 1556.52,
       "wins": 18
     },
     "92": {
