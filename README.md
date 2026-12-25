@@ -253,22 +253,22 @@ Ratings organize attention; the scientific reasoning and earliest decision-chang
 | 148 | [#26 — [Idea] Site-robust multimodal risk stratification for fetal growth restriction management](https://github.com/kayoderaheem/research-portfolio/issues/26) | **1450** | 24 | 10W / 0D / 14L |
 | 149 | [#143 — [Idea] Falsifiable virtual-cell test of enhancer-memory counterfactuals](https://github.com/kayoderaheem/research-portfolio/issues/143) | **1447** | 13 | 4W / 0D / 9L |
 | 150 | [#46 — [Idea] TET2-mutant clonal-hematopoiesis macrophages as a reversible cause of BRAF/MEK resistance in anaplastic thyroid cancer](https://github.com/kayoderaheem/research-portfolio/issues/46) | **1447** | 12 | 3W / 1D / 8L |
-| 151 | [#38 — [Idea] Cross-species identifiability of conserved versus context-specific perturbation responses](https://github.com/kayoderaheem/research-portfolio/issues/38) | **1446** | 17 | 6W / 0D / 11L |
-| 152 | [#41 — [Idea] Falsifying resettable virtual-cell models of quiescent chromatin](https://github.com/kayoderaheem/research-portfolio/issues/41) | **1445** | 31 | 13W / 0D / 18L |
-| 153 | [#109 — [Idea] Genome-derived structural resistance markers from FFPE tumors beyond exome sequencing](https://github.com/kayoderaheem/research-portfolio/issues/109) | **1445** | 21 | 8W / 0D / 13L |
-| 154 | [#88 — [Idea] Prospective falsification of chromatin-to-expression counterfactuals](https://github.com/kayoderaheem/research-portfolio/issues/88) | **1444** | 17 | 6W / 0D / 11L |
-| 155 | [#23 — [Idea] Incremental value of dynamic inflammation for recovery-guided rehabilitation after knee arthroplasty](https://github.com/kayoderaheem/research-portfolio/issues/23) | **1444** | 33 | 14W / 0D / 19L |
-| 156 | [#94 — [Idea] Paracrine-aware virtual cells for engineered astrocyte perturbations](https://github.com/kayoderaheem/research-portfolio/issues/94) | **1444** | 17 | 6W / 0D / 11L |
-| 157 | [#124 — [Idea] Population- and site-calibrated multimodal prediction of anti-tuberculosis drug-induced liver injury](https://github.com/kayoderaheem/research-portfolio/issues/124) | **1443** | 13 | 4W / 0D / 9L |
-| 158 | [#29 — [Idea] Defining a clinical-use pathway for urine microRNA as an incremental toxicity biomarker in prostate SBRT](https://github.com/kayoderaheem/research-portfolio/issues/29) | **1434** | 22 | 8W / 0D / 14L |
-| 159 | [#179 — [Idea] Separate lineage change from metastatic-site effects in resistant BRAF-mutant thyroid cancer](https://github.com/kayoderaheem/research-portfolio/issues/179) | **1432** | 6 | 0W / 0D / 6L |
-| 160 | [#59 — [Idea] Spatial access states that determine engineered T-cell treatment response](https://github.com/kayoderaheem/research-portfolio/issues/59) | **1429** | 16 | 5W / 0D / 11L |
-| 161 | [#82 — [Idea] Clinical-use validation of multimodal GFAP trajectory monitoring in pediatric Alexander disease](https://github.com/kayoderaheem/research-portfolio/issues/82) | **1429** | 16 | 5W / 0D / 11L |
-| 162 | [#163 — [Idea] Test whether spatial lineage competence predicts response to IDH1 inhibition in cholangiocarcinoma](https://github.com/kayoderaheem/research-portfolio/issues/163) | **1429** | 12 | 3W / 0D / 9L |
-| 163 | [#22 — [Idea] Transportable validation of a therapy-responsive pathogenic immune state in multiple sclerosis](https://github.com/kayoderaheem/research-portfolio/issues/22) | **1426** | 20 | 7W / 0D / 13L |
-| 164 | [#32 — [Idea] Clinical-use validation of multimodal myocarditis triage for immunotherapy and intensive monitoring](https://github.com/kayoderaheem/research-portfolio/issues/32) | **1422** | 27 | 10W / 0D / 17L |
-| 165 | [#79 — [Idea] Pathogen-aware multimodal calibration for pulmonary sepsis treatment selection](https://github.com/kayoderaheem/research-portfolio/issues/79) | **1420** | 15 | 4W / 0D / 11L |
-| 166 | [#74 — [Idea] Site-calibrated maternal-placental-fetal multimodal risk stratification for neonatal immune-metabolic follow-up](https://github.com/kayoderaheem/research-portfolio/issues/74) | **1419** | 15 | 4W / 0D / 11L |
+| 151 | [#29 — [Idea] Defining a clinical-use pathway for urine microRNA as an incremental toxicity biomarker in prostate SBRT](https://github.com/kayoderaheem/research-portfolio/issues/29) | **1446** | 23 | 9W / 0D / 14L |
+| 152 | [#38 — [Idea] Cross-species identifiability of conserved versus context-specific perturbation responses](https://github.com/kayoderaheem/research-portfolio/issues/38) | **1446** | 17 | 6W / 0D / 11L |
+| 153 | [#41 — [Idea] Falsifying resettable virtual-cell models of quiescent chromatin](https://github.com/kayoderaheem/research-portfolio/issues/41) | **1445** | 31 | 13W / 0D / 18L |
+| 154 | [#109 — [Idea] Genome-derived structural resistance markers from FFPE tumors beyond exome sequencing](https://github.com/kayoderaheem/research-portfolio/issues/109) | **1445** | 21 | 8W / 0D / 13L |
+| 155 | [#88 — [Idea] Prospective falsification of chromatin-to-expression counterfactuals](https://github.com/kayoderaheem/research-portfolio/issues/88) | **1444** | 17 | 6W / 0D / 11L |
+| 156 | [#23 — [Idea] Incremental value of dynamic inflammation for recovery-guided rehabilitation after knee arthroplasty](https://github.com/kayoderaheem/research-portfolio/issues/23) | **1444** | 33 | 14W / 0D / 19L |
+| 157 | [#94 — [Idea] Paracrine-aware virtual cells for engineered astrocyte perturbations](https://github.com/kayoderaheem/research-portfolio/issues/94) | **1444** | 17 | 6W / 0D / 11L |
+| 158 | [#124 — [Idea] Population- and site-calibrated multimodal prediction of anti-tuberculosis drug-induced liver injury](https://github.com/kayoderaheem/research-portfolio/issues/124) | **1443** | 13 | 4W / 0D / 9L |
+| 159 | [#82 — [Idea] Clinical-use validation of multimodal GFAP trajectory monitoring in pediatric Alexander disease](https://github.com/kayoderaheem/research-portfolio/issues/82) | **1441** | 17 | 6W / 0D / 11L |
+| 160 | [#22 — [Idea] Transportable validation of a therapy-responsive pathogenic immune state in multiple sclerosis](https://github.com/kayoderaheem/research-portfolio/issues/22) | **1438** | 21 | 8W / 0D / 13L |
+| 161 | [#32 — [Idea] Clinical-use validation of multimodal myocarditis triage for immunotherapy and intensive monitoring](https://github.com/kayoderaheem/research-portfolio/issues/32) | **1422** | 27 | 10W / 0D / 17L |
+| 162 | [#179 — [Idea] Separate lineage change from metastatic-site effects in resistant BRAF-mutant thyroid cancer](https://github.com/kayoderaheem/research-portfolio/issues/179) | **1420** | 11 | 2W / 0D / 9L |
+| 163 | [#79 — [Idea] Pathogen-aware multimodal calibration for pulmonary sepsis treatment selection](https://github.com/kayoderaheem/research-portfolio/issues/79) | **1420** | 15 | 4W / 0D / 11L |
+| 164 | [#74 — [Idea] Site-calibrated maternal-placental-fetal multimodal risk stratification for neonatal immune-metabolic follow-up](https://github.com/kayoderaheem/research-portfolio/issues/74) | **1419** | 15 | 4W / 0D / 11L |
+| 165 | [#59 — [Idea] Spatial access states that determine engineered T-cell treatment response](https://github.com/kayoderaheem/research-portfolio/issues/59) | **1417** | 17 | 5W / 0D / 12L |
+| 166 | [#163 — [Idea] Test whether spatial lineage competence predicts response to IDH1 inhibition in cholangiocarcinoma](https://github.com/kayoderaheem/research-portfolio/issues/163) | **1416** | 13 | 3W / 0D / 10L |
 | 167 | [#125 — [Idea] Mechanically calibrated multimodal phenotyping for personalized osteoarthritis load management](https://github.com/kayoderaheem/research-portfolio/issues/125) | **1410** | 12 | 2W / 0D / 10L |
 | 168 | [#58 — [Idea] Reproducible IFN-response trajectories that separate immune execution from adaptive escape](https://github.com/kayoderaheem/research-portfolio/issues/58) | **1407** | 16 | 4W / 0D / 12L |
 | 169 | [#107 — [Idea] Flux-constrained metabolic response signatures across tumor sampling contexts](https://github.com/kayoderaheem/research-portfolio/issues/107) | **1407** | 12 | 2W / 0D / 10L |
@@ -280,7 +280,7 @@ Ratings organize attention; the scientific reasoning and earliest decision-chang
 | 175 | [#12 — [Idea] Antigen-presentation escape neighborhoods predicting checkpoint response in melanoma with HIV](https://github.com/kayoderaheem/research-portfolio/issues/12) | **1367** | 16 | 2W / 0D / 14L |
 | 176 | [#95 — [Idea] Evolution-aware virtual cells for unseen therapy resistance states](https://github.com/kayoderaheem/research-portfolio/issues/95) | **1365** | 12 | 0W / 0D / 12L |
 
-_Last synchronized: 2026-12-25 01:25 UTC._
+_Last synchronized: 2026-12-25 10:44 UTC._
 <!-- RESEARCH_ELO_END -->
 
 ## Add ideas manually

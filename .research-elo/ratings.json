@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Matched, dense time-resolved measurements may not identify transferable kinetic states beyond the specific perturbations and cell context tested.",
-      "next_test": "Run the proposed dense time course for one initiation and one pause-turnover perturbation, then test replicate-aware parameter recovery and prediction on a held-out perturbation against simple baselines.",
-      "opponent": 91,
-      "outcome": "loss",
-      "reason": "The transcription-kinetics question targets a broadly relevant scientific limitation and has a clear held-out perturbation test; even failure can establish which kinetic states are not identifiable from these measurements. The tumor proposal is more narrowly tied to one fusion context and a biomarker-response association.",
-      "target": 152,
-      "timestamp": "2026-11-28T23:44:06.931968+00:00"
-    },
-    {
-      "main_risk": "Condensate and AURKA changes may not predict incremental dual-inhibitor benefit independently of drug exposure or nonspecific toxicity.",
-      "next_test": "In a small fusion-positive model panel, compare single and dual inhibition with early marker, target-engagement, and growth measurements, plus genetic AURKA perturbation.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "The tumor proposal has a bounded preclinical test with single-agent, exposure, fusion-negative, and genetic controls. The kidney proposal has greater potential clinical value, but depends on reproducible measurements across urine compartments and access to a multi-site longitudinal cohort before incremental decision value can be assessed.",
-      "target": 152,
-      "timestamp": "2026-11-28T23:44:06.931985+00:00"
-    },
-    {
-      "main_risk": "The apparent tumor marker-response relationship may be specific to discovery models rather than reproducible in an independent model cohort.",
-      "next_test": "Test the prespecified AURKA/condensate marker against incremental dual-therapy benefit with matched exposure and genetic controls in the proposed small model panel.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The tumor proposal offers a relatively direct mechanistic experiment and an early branch point. The stroke proposal requires an independent cohort, harmonized cognitive outcomes, reproducible multimodal assays, and control of clinical exposures before its proposed decision value can be judged.",
-      "target": 152,
-      "timestamp": "2026-11-28T23:44:06.931992+00:00"
-    },
-    {
-      "main_risk": "Condensate disruption may follow cell injury rather than precede or explain the added treatment effect.",
-      "next_test": "Measure condensate state and viability at multiple early time points during controlled single- and dual-inhibitor treatment, with target-engagement and genetic AURKA controls.",
-      "opponent": 140,
-      "outcome": "win",
-      "reason": "The tumor proposal has a more focused biological anchor and a direct test of whether a measured state tracks added treatment benefit. The cytosolic-access proposal spans diverse peptides, cargos, and cell contexts, and cytosolic arrival alone may not establish target engagement or explain downstream response.",
-      "target": 152,
-      "timestamp": "2026-11-28T23:44:06.931998+00:00"
-    },
-    {
-      "main_risk": "The proposed macrophage transition may be explained by macrophage abundance or tumor burden rather than a reproducible treatment-linked state change.",
-      "next_test": "Run the proposed blinded paired-biopsy pilot and compare the locked transition score with composition-only baselines, while keeping all samples from each patient together.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "The tumor proposal can test a specific mechanism with controlled treatment arms and orthogonal genetic perturbation. The macrophage proposal has greater potential clinical relevance, but depends on paired on-treatment biopsies, reproducible spatial measurements, and independent patient-level validation within the six-month horizon.",
-      "target": 152,
-      "timestamp": "2026-11-28T23:44:06.932003+00:00"
-    },
-    {
       "main_risk": "PAK1 loss may affect untreated growth rather than drug response.",
       "next_test": "In a few independent models, compare pre-treatment and during-treatment PAK1 perturbation with matched untreated and drug-only controls and confirmed target engagement.",
       "opponent": 131,
@@ -2699,6 +2654,51 @@
       "reason": "The airway project addresses high-stakes clinical decisions, but its proposed multimodal, multisite validation depends on endpoint adjudication, operator/device reproducibility, and prospective acquisition across subgroups. The FTO project has a narrower, more achievable six-month causal test.",
       "target": 177,
       "timestamp": "2026-12-25T01:25:21.266010+00:00"
+    },
+    {
+      "main_risk": "An adequately sized independent cohort with matched urine samples and toxicity outcomes may not be available.",
+      "next_test": "Audit the pilot and candidate external cohorts for patient counts, toxicity events, complete DVH/IPSS data, and matched urine samples; estimate whether a prespecified comparison is feasible before fitting models.",
+      "opponent": 29,
+      "outcome": "loss",
+      "reason": "The prostate SBRT proposal starts from an existing pilot and tests a specific clinical decision against dosimetric and symptom-score baselines. Its incremental value and external validation are uncertain, but the first feasibility checks are relatively direct; the thyroid proposal depends on assembling a very rare set of paired progression samples and disentangling several sources of change.",
+      "target": 179,
+      "timestamp": "2026-12-25T10:44:33.921939+00:00"
+    },
+    {
+      "main_risk": "There may be too few patient-linked pretreatment and progression specimens with site and clonal-relatedness information to separate the proposed effects.",
+      "next_test": "Inventory eligible thyroid cancer specimens and metadata, reporting paired patient counts by time point and site before committing to profiling.",
+      "opponent": 59,
+      "outcome": "win",
+      "reason": "The thyroid proposal asks a tightly bounded question about lineage change versus metastatic-site effects and offers an early specimen-inventory gate. The spatial-access proposal has broader potential, but needs a consistent patient cohort, therapeutic-cell identification, paired tissue, and reproducible spatial measurements before its multi-stage mechanism can be tested.",
+      "target": 179,
+      "timestamp": "2026-12-25T10:44:33.921956+00:00"
+    },
+    {
+      "main_risk": "The available pediatric cohort may be too small or incomplete for reliable longitudinal outcomes and independent validation, especially across age and phenotype groups.",
+      "next_test": "Audit linked patient-level GFAP, MRI, genotype, treatment, and functional-outcome data; confirm follow-up and missingness before attempting the prespecified baseline-versus-multimodal comparison.",
+      "opponent": 82,
+      "outcome": "loss",
+      "reason": "The Alexander disease proposal links a known biomarker-interpretation problem to a defined monitoring use and a 12-month outcome, with explicit baselines and stop/pivot criteria. The thyroid proposal is more narrowly feasible to frame, but its rare paired-sample requirement and uncertain site-adjusted inference limit the likely return from six months.",
+      "target": 179,
+      "timestamp": "2026-12-25T10:44:33.921963+00:00"
+    },
+    {
+      "main_risk": "The thyroid proposal may lack enough paired patient specimens to distinguish acquired lineage change from site effects and selection of pre-existing clones.",
+      "next_test": "Inventory paired pretreatment/progression thyroid specimens with lesion site, pathology, and genomic data; use the result to decide whether a patient-level analysis is viable.",
+      "opponent": 163,
+      "outcome": "win",
+      "reason": "The thyroid proposal is more directly anchored to a reported paired clinical observation and focuses on a clear confound, while the cholangiocarcinoma proposal adds the harder-to-establish claim that spatial context predicts pharmacologic lineage change beyond composition. Neither is low risk, but the thyroid question is the more defensible first six-month investment if paired specimens exist.",
+      "target": 179,
+      "timestamp": "2026-12-25T10:44:33.921972+00:00"
+    },
+    {
+      "main_risk": "The immune-state score may not replicate independently or add information beyond disease severity and treatment exposure.",
+      "next_test": "Choose one outcome, prediction horizon, and intended use, then audit an independent longitudinal cohort for patient overlap, required measurements, and assay compatibility before locking and testing the score.",
+      "opponent": 22,
+      "outcome": "loss",
+      "reason": "The multiple sclerosis proposal builds on a reported therapy-responsive immune state and frames transportability and a defined clinical use as the central questions, with patient-, site-, and assay-aware validation. The thyroid proposal addresses an important but very narrow setting and faces a substantial paired-sample bottleneck.",
+      "target": 179,
+      "timestamp": "2026-12-25T10:44:33.921976+00:00"
     }
   ],
   "k_factor": 24,
@@ -3188,9 +3188,9 @@
     },
     "163": {
       "draws": 0,
-      "games": 12,
-      "losses": 9,
-      "rating": 1428.56,
+      "games": 13,
+      "losses": 10,
+      "rating": 1416.28,
       "wins": 3
     },
     "164": {
@@ -3307,10 +3307,10 @@
     },
     "179": {
       "draws": 0,
-      "games": 6,
-      "losses": 6,
-      "rating": 1432.14,
-      "wins": 0
+      "games": 11,
+      "losses": 9,
+      "rating": 1420.46,
+      "wins": 2
     },
     "18": {
       "draws": 1,
@@ -3342,10 +3342,10 @@
     },
     "22": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 13,
-      "rating": 1426.21,
-      "wins": 7
+      "rating": 1438.43,
+      "wins": 8
     },
     "23": {
       "draws": 0,
@@ -3391,10 +3391,10 @@
     },
     "29": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 14,
-      "rating": 1434.43,
-      "wins": 8
+      "rating": 1446.35,
+      "wins": 9
     },
     "3": {
       "draws": 0,
@@ -3622,9 +3622,9 @@
     },
     "59": {
       "draws": 0,
-      "games": 16,
-      "losses": 11,
-      "rating": 1429.23,
+      "games": 17,
+      "losses": 12,
+      "rating": 1416.92,
       "wins": 5
     },
     "6": {
@@ -3804,10 +3804,10 @@
     },
     "82": {
       "draws": 0,
-      "games": 16,
+      "games": 17,
       "losses": 11,
-      "rating": 1428.87,
-      "wins": 5
+      "rating": 1441.0,
+      "wins": 6
     },
     "83": {
       "draws": 0,
