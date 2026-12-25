@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "RAS-altered models may not show a reproducible combination benefit beyond differences in baseline sensitivity.",
-      "next_test": "Run a blinded dose-response pilot in independent RAS-altered and RAS-wild-type resistant models, with matched controls and ERK pharmacodynamics.",
-      "opponent": 61,
-      "outcome": "win",
-      "reason": "Issue 150 offers a focused functional test in independent resistant models, with a plausible treatment implication and a short path to a decision. Issue 61 depends on spatial assay reproducibility and a sufficiently sized patient cohort, and its prediction of response may not establish treatment-specific benefit.",
-      "target": 150,
-      "timestamp": "2026-11-28T17:38:06.451539+00:00"
-    },
-    {
-      "main_risk": "The apparent RAS-linked benefit may be context-specific or reflect baseline drug sensitivity rather than acquired RAS dependence.",
-      "next_test": "Compare BRAF inhibition with and without RAS inhibition in independently derived resistant models stratified by acquired RAS status, measuring dose response and ERK suppression.",
-      "opponent": 121,
-      "outcome": "win",
-      "reason": "Issue 150 has a more direct evidence-to-experiment path: it tests a specific resistance marker against a functional drug response. Issue 121 requires spatially resolved patient samples and must show added value beyond clinical and composition baselines; the proposal does not establish that the required cohort is available.",
-      "target": 150,
-      "timestamp": "2026-11-28T17:38:06.451559+00:00"
-    },
-    {
-      "main_risk": "Issue 150 may fail to replicate across independent models, limiting the marker's usefulness.",
-      "next_test": "Test the combination in a small, blinded set of independent resistant models with acquired RAS alterations and matched RAS-wild-type controls.",
-      "opponent": 147,
-      "outcome": "win",
-      "reason": "Issue 150 is narrower and has a more concrete early readout in a defined disease and resistance setting. Issue 147 could yield a broadly useful capability, but prospective claims about withheld constituents require substantial new screening and validation, with no specific data or access advantage given.",
-      "target": 150,
-      "timestamp": "2026-11-28T17:38:06.451566+00:00"
-    },
-    {
-      "main_risk": "RAS status may not consistently identify models that benefit from adding RAS inhibition.",
-      "next_test": "Run the prespecified model-level dose-response and ERK-pharmacodynamic comparison across acquired-RAS and RAS-wild-type resistant models.",
-      "opponent": 60,
-      "outcome": "win",
-      "reason": "Issue 150 is a more tractable six-month investment: its central claim can be tested with controlled functional experiments. Issue 60 has meaningful clinical potential, but depends on reproducible spatial measurements, an independent cohort, and proof that topology adds information beyond clinical and composition baselines.",
-      "target": 150,
-      "timestamp": "2026-11-28T17:38:06.451570+00:00"
-    },
-    {
-      "main_risk": "Issue 150's combination benefit may be limited to particular models or driven by factors other than acquired RAS status.",
-      "next_test": "Use a blinded pilot across independent resistant models to test whether acquired RAS status predicts added benefit from RAS inhibition, with ERK suppression as an orthogonal readout.",
-      "opponent": 90,
-      "outcome": "win",
-      "reason": "Issue 150 has a clearer near-term path from an existing resistance observation to a treatment-relevant functional test. Issue 90 poses a potentially broader discovery question, but its six-month path combines controlled regenerative experiments, reproducible functional outcomes, donor-level transfer, and virtual-cell extrapolation.",
-      "target": 150,
-      "timestamp": "2026-11-28T17:38:06.451575+00:00"
-    },
-    {
       "main_risk": "Matched, dense time-resolved measurements may not identify transferable kinetic states beyond the specific perturbations and cell context tested.",
       "next_test": "Run the proposed dense time course for one initiation and one pause-turnover perturbation, then test replicate-aware parameter recovery and prediction on a held-out perturbation against simple baselines.",
       "opponent": 91,
@@ -2699,6 +2654,51 @@
       "reason": "The organoid proposal has a more bounded experimental question and an early assay readout. The virtual-cell project aims for broad counterfactual transfer but relies on separating causal effects from cell identity and then validating an unseen perturbation context, a demanding chain for six months.",
       "target": 178,
       "timestamp": "2026-12-24T18:53:27.186349+00:00"
+    },
+    {
+      "main_risk": "The FTO-high senescence-like state and its TP53-conditioned response may not reproduce across independent models.",
+      "next_test": "In a small, prespecified set of independent TP53-annotated models, test whether 5-FU/LV plus FTO perturbation changes state-specific survival and apoptosis beyond chemotherapy alone.",
+      "opponent": 145,
+      "outcome": "win",
+      "reason": "The FTO question is a more focused causal biology problem with a direct perturbation-and-rescue path; the ARG2 proposal adds the harder-to-justify step of proving a virtual-cell model predicts unseen contexts beyond strong baselines.",
+      "target": 177,
+      "timestamp": "2026-12-25T01:25:21.265974+00:00"
+    },
+    {
+      "main_risk": "The proposed FTO–mTOR effect may be model-specific or reflect general growth suppression rather than selective killing of the proposed cell state.",
+      "next_test": "First verify reproducible state measurements, then compare chemotherapy with and without FTO perturbation in independent TP53-annotated models using orthogonal state and apoptosis assays.",
+      "opponent": 104,
+      "outcome": "win",
+      "reason": "FTO offers a directly testable mechanistic question. The sex-stratified proposal has meaningful potential, but treated-cohort response associations alone may not establish treatment-specific benefit rather than prognosis or confounding.",
+      "target": 177,
+      "timestamp": "2026-12-25T01:25:21.265991+00:00"
+    },
+    {
+      "main_risk": "There may be too few independent PDX models or studies for a genuinely external, model-grouped validation.",
+      "next_test": "Audit measurement timing, paired controls, study identifiers, and eligible independent models; then lock an early landmark and compare a simple trajectory feature with baseline-growth and drug/tumor-type baselines.",
+      "opponent": 153,
+      "outcome": "loss",
+      "reason": "The PDX trajectory idea has a clearer near-term data audit and a tractable, leakage-resistant test, with plausible value for preclinical prioritization. Its incremental value is more readily falsifiable within six months than the FTO proposal’s chain of state, genotype, and mechanism assumptions.",
+      "target": 177,
+      "timestamp": "2026-12-25T01:25:21.265999+00:00"
+    },
+    {
+      "main_risk": "The proposed FTO effect may not replicate across models or survive orthogonal testing of the cell state and mechanism.",
+      "next_test": "Test the assay and perturbation in a small independent model panel, separating state-specific effects from general growth suppression before expanding the experiment.",
+      "opponent": 75,
+      "outcome": "win",
+      "reason": "The FTO project has a more bounded experimental question and an early causal test. The MRI-proteomic project could have greater clinical value, but depends on reconstructing a locked pipeline and obtaining a suitably annotated independent cohort before its central claim can be tested.",
+      "target": 177,
+      "timestamp": "2026-12-25T01:25:21.266005+00:00"
+    },
+    {
+      "main_risk": "The FTO-high state may not be measurable reproducibly across independent colorectal cancer models.",
+      "next_test": "Run a short assay-reproducibility pilot with orthogonal senescence measures, then test chemotherapy with and without FTO perturbation in independent models if the state is stable.",
+      "opponent": 78,
+      "outcome": "win",
+      "reason": "The airway project addresses high-stakes clinical decisions, but its proposed multimodal, multisite validation depends on endpoint adjudication, operator/device reproducibility, and prospective acquisition across subgroups. The FTO project has a narrower, more achievable six-month causal test.",
+      "target": 177,
+      "timestamp": "2026-12-25T01:25:21.266010+00:00"
     }
   ],
   "k_factor": 24,
@@ -2747,9 +2747,9 @@
     },
     "104": {
       "draws": 1,
-      "games": 15,
-      "losses": 5,
-      "rating": 1544.16,
+      "games": 16,
+      "losses": 6,
+      "rating": 1532.57,
       "wins": 9
     },
     "105": {
@@ -3055,9 +3055,9 @@
     },
     "145": {
       "draws": 0,
-      "games": 16,
-      "losses": 6,
-      "rating": 1543.93,
+      "games": 17,
+      "losses": 7,
+      "rating": 1531.93,
       "wins": 10
     },
     "146": {
@@ -3118,10 +3118,10 @@
     },
     "153": {
       "draws": 0,
-      "games": 12,
+      "games": 13,
       "losses": 4,
-      "rating": 1544.65,
-      "wins": 8
+      "rating": 1557.44,
+      "wins": 9
     },
     "154": {
       "draws": 0,
@@ -3293,10 +3293,10 @@
     },
     "177": {
       "draws": 0,
-      "games": 6,
-      "losses": 1,
-      "rating": 1543.99,
-      "wins": 5
+      "games": 11,
+      "losses": 2,
+      "rating": 1577.73,
+      "wins": 9
     },
     "178": {
       "draws": 0,
@@ -3748,9 +3748,9 @@
     },
     "75": {
       "draws": 0,
-      "games": 16,
-      "losses": 6,
-      "rating": 1544.99,
+      "games": 17,
+      "losses": 7,
+      "rating": 1533.33,
       "wins": 10
     },
     "76": {
@@ -3769,9 +3769,9 @@
     },
     "78": {
       "draws": 0,
-      "games": 24,
-      "losses": 10,
-      "rating": 1545.45,
+      "games": 25,
+      "losses": 11,
+      "rating": 1534.17,
       "wins": 14
     },
     "79": {
