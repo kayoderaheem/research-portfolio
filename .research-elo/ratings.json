@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Handling-induced ischemia may change stress markers without materially changing drug-response rankings.",
-      "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress markers, model success, and within-patient ranking concordance.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The paired handling experiment offers a direct, relatively bounded test of assay reliability and can produce useful evidence even if rankings prove robust. The stroke project has greater potential clinical reach, but depends on access to independent multimodal cohorts, harmonized outcomes, and transportable measurements.",
-      "target": 156,
-      "timestamp": "2026-11-30T13:55:00.476326+00:00"
-    },
-    {
-      "main_risk": "The measured nascent-RNA and occupancy data may not identify distinct kinetic states reliably across biological replicates.",
-      "next_test": "Run a replicate-aware, dense time course for one initiation and one pause-turnover perturbation, then test parameter recovery and held-out prediction against simple baselines.",
-      "opponent": 91,
-      "outcome": "loss",
-      "reason": "Kinetic identifiability is a broader discovery problem: resolving which causal transcriptional states can be inferred could inform many perturbation studies. It has a demanding experimental chain, but the proposal specifies an early held-out perturbation test and useful failure outcomes; the ischemia project is more bounded but narrower in scientific reach.",
-      "target": 156,
-      "timestamp": "2026-11-30T13:55:00.476346+00:00"
-    },
-    {
-      "main_risk": "The ischemia perturbation may not produce reproducible ranking shifts distinct from tissue damage or viability effects.",
-      "next_test": "Compare immediate, delayed, and oxygen-preserving handling in matched specimens, checking tissue integrity and whether any ranking shift replicates across patients.",
-      "opponent": 149,
-      "outcome": "win",
-      "reason": "The ischemia proposal centers on a clear, paired assay-reliability question with a near-term test and does not overclaim patient treatment benefit. The melanoma project combines dose, duration, resistance context, virtual-cell extrapolation, and phenotypic prediction, leaving more linked assumptions to resolve in six months.",
-      "target": 156,
-      "timestamp": "2026-11-30T13:55:00.476354+00:00"
-    },
-    {
-      "main_risk": "Ex vivo handling may alter stress readouts but leave drug-response rankings unchanged.",
-      "next_test": "Test matched handling conditions on available patient specimens and assess ranking concordance alongside stress, viability, and model-establishment measures.",
-      "opponent": 87,
-      "outcome": "win",
-      "reason": "The spatial virtual-cell proposal has potentially broad value, but its central claim requires reliable paired spatial data and generalization to both unseen perturbations and contexts; those are substantial identifiability and validation hurdles. The ischemia project offers a more contained, interpretable experiment with clear value even if the hypothesis is not supported.",
-      "target": 156,
-      "timestamp": "2026-11-30T13:55:00.476360+00:00"
-    },
-    {
-      "main_risk": "There may be no accessible independent PCOS cohort with standardized assessment and complete clinical, hormonal, and lifestyle data.",
-      "next_test": "Perform the matched handling comparison in available specimens and determine whether any ranking changes are reproducible and reduced by oxygen-preserving handling.",
-      "opponent": 73,
-      "outcome": "win",
-      "reason": "The PCOS project has clearer potential patient value, but depends on independent cohorts, label-independent diagnostic assessment, and evidence that added measurements change referral decisions across populations. The ischemia project has a more direct early experiment and a narrower claim that is easier to evaluate within six months.",
-      "target": 156,
-      "timestamp": "2026-11-30T13:55:00.476365+00:00"
-    },
-    {
       "main_risk": "The described PDX cohort may not be genuinely independent or sufficiently compatible for validation.",
       "next_test": "Audit sample provenance, model identifiers, response measures, and cohort overlap before fitting any response signature.",
       "opponent": 158,
@@ -2699,6 +2654,51 @@
       "reason": "External validation of an emergency mortality score has credible clinical relevance and directly tests incremental value against established severity scores. The organoid study is scientifically focused but its near-term result is less directly actionable for patients.",
       "target": 178,
       "timestamp": "2026-12-26T10:13:57.342845+00:00"
+    },
+    {
+      "main_risk": "Functional measurements may add no independent, transportable information beyond genotype and ECG phenotype.",
+      "next_test": "Blindly assay a small, prespecified KCNH2 variant panel and compare the locked functional-plus-ECG model with genotype-plus-ECG and established classification baselines.",
+      "opponent": 120,
+      "outcome": "win",
+      "reason": "KCNH2 classification targets a concrete clinical decision and tests whether functional evidence adds value beyond clinical-genetic baselines. The glioma coherence idea has broader exploratory potential, but linking its measure to patient benefit and cross-context transfer adds substantial uncertainty.",
+      "target": 129,
+      "timestamp": "2026-12-26T17:43:16.173090+00:00"
+    },
+    {
+      "main_risk": "Functional measurements may not improve independent clinical classification over existing evidence.",
+      "next_test": "On a blinded KCNH2 panel, test assay reproducibility and incremental value over genotype-plus-ECG before investing in external validation.",
+      "opponent": 144,
+      "outcome": "win",
+      "reason": "KCNH2 classification has a defined patient-facing use and a plausible route to orthogonal assay and external-cohort validation. Perturbation coverage could support broadly useful abstention, but its value risks remaining a benchmark-level association rather than a biologically meaningful advance.",
+      "target": 129,
+      "timestamp": "2026-12-26T17:43:16.173104+00:00"
+    },
+    {
+      "main_risk": "KCNH2 functional evidence may fail to transport across laboratories or add value beyond clinical-genetic evidence.",
+      "next_test": "Run a blinded, replicated pilot panel of established controls and selected KCNH2 variants, comparing functional-plus-ECG results with genotype-plus-ECG baselines.",
+      "opponent": 48,
+      "outcome": "win",
+      "reason": "KCNH2 is anchored to a specific clinical classification decision, while cross-assay drug-ranking reproducibility requires harmonization across platforms and a credible link from ex vivo rankings to treatment outcomes. The latter is valuable, but its central clinical assumption is a longer and more demanding readout.",
+      "target": 129,
+      "timestamp": "2026-12-26T17:43:16.173110+00:00"
+    },
+    {
+      "main_risk": "Functional assay results may not add calibrated, independent evidence for KCNH2 classification.",
+      "next_test": "Use a small blinded KCNH2 panel to assess replicate reliability and incremental classification value against genotype-plus-ECG evidence.",
+      "opponent": 25,
+      "outcome": "win",
+      "reason": "KCNH2 classification has a tighter link between measured function and a defined clinical evidence decision. The lupus proposal appropriately limits causal claims, but regimen-specific prediction still depends on independent cohorts, harmonized endpoints, and controlling treatment-selection differences.",
+      "target": 129,
+      "timestamp": "2026-12-26T17:43:16.173114+00:00"
+    },
+    {
+      "main_risk": "Functional KCNH2 evidence may not transport to an independent clinical population or improve classification beyond existing evidence.",
+      "next_test": "Test a blinded KCNH2 variant panel with established controls, checking assay reproducibility and incremental value over genotype-plus-ECG baselines.",
+      "opponent": 56,
+      "outcome": "win",
+      "reason": "KCNH2 classification offers a more bounded six-month path to a defined clinical decision. The HER2 project could yield mechanistic insight, but distinguishing delivery, intracellular exposure, payload action, and resistance—and then showing transfer to independent models—creates a longer chain of assumptions.",
+      "target": 129,
+      "timestamp": "2026-12-26T17:43:16.173120+00:00"
     }
   ],
   "k_factor": 24,
@@ -2873,9 +2873,9 @@
     },
     "120": {
       "draws": 0,
-      "games": 10,
-      "losses": 1,
-      "rating": 1591.7,
+      "games": 11,
+      "losses": 2,
+      "rating": 1579.69,
       "wins": 9
     },
     "121": {
@@ -2936,10 +2936,10 @@
     },
     "129": {
       "draws": 0,
-      "games": 10,
+      "games": 15,
       "losses": 1,
-      "rating": 1591.5,
-      "wins": 9
+      "rating": 1647.15,
+      "wins": 14
     },
     "13": {
       "draws": 0,
@@ -3048,9 +3048,9 @@
     },
     "144": {
       "draws": 0,
-      "games": 10,
-      "losses": 1,
-      "rating": 1592.5,
+      "games": 11,
+      "losses": 2,
+      "rating": 1580.88,
       "wins": 9
     },
     "145": {
@@ -3363,9 +3363,9 @@
     },
     "25": {
       "draws": 1,
-      "games": 24,
-      "losses": 8,
-      "rating": 1586.31,
+      "games": 25,
+      "losses": 9,
+      "rating": 1575.69,
       "wins": 15
     },
     "26": {
@@ -3538,9 +3538,9 @@
     },
     "48": {
       "draws": 0,
-      "games": 12,
-      "losses": 2,
-      "rating": 1592.57,
+      "games": 13,
+      "losses": 3,
+      "rating": 1581.35,
       "wins": 10
     },
     "49": {
@@ -3601,9 +3601,9 @@
     },
     "56": {
       "draws": 0,
-      "games": 13,
-      "losses": 3,
-      "rating": 1583.79,
+      "games": 14,
+      "losses": 4,
+      "rating": 1573.61,
       "wins": 10
     },
     "57": {
