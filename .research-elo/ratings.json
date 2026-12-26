@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The described PDX cohort may not be genuinely independent or sufficiently compatible for validation.",
-      "next_test": "Audit sample provenance, model identifiers, response measures, and cohort overlap before fitting any response signature.",
-      "opponent": 158,
-      "outcome": "win",
-      "reason": "The CD276-ADC proposal has a supplied record with bulk and single-cell data, making its central biological question more immediately testable. The dupilumab proposal has potential clinical value but depends on compatible independent patient cohorts and linked outcomes.",
-      "target": 157,
-      "timestamp": "2026-12-01T05:52:01.614765+00:00"
-    },
-    {
-      "main_risk": "Payload, tumor type, and batch may be confounded, preventing attribution of shared response biology.",
-      "next_test": "Check treatment, replicate, model, batch, and response metadata; then test a prespecified composition-only baseline against within-cell-type estimates using model-level splits.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The CD276-ADC question is anchored in described existing profiles and can first test whether signals reflect cell-intrinsic biology or composition. The stroke proposal needs multi-site cohorts, several molecular modalities, and standardized follow-up to establish decision value.",
-      "target": 157,
-      "timestamp": "2026-12-01T05:52:01.614789+00:00"
-    },
-    {
-      "main_risk": "The available ADC cohorts may not separate payload, tumor-model, and batch effects well enough to interpret within-cell-type associations.",
-      "next_test": "Audit the ADC cohort structure and run a model-level composition reconstruction before committing to signature discovery.",
-      "opponent": 149,
-      "outcome": "win",
-      "reason": "Separating intrinsic response from composition has a plausible low-cost first readout in the described data and could yield useful mechanistic insight even if no shared program emerges. The melanoma proposal requires prospective experiments and makes the more ambitious assumption that dose, history, and resistance-context effects are identifiable and transferable.",
-      "target": 157,
-      "timestamp": "2026-12-01T05:52:01.614797+00:00"
-    },
-    {
-      "main_risk": "The ADC data may lack enough independent models and matched measurements to distinguish composition from intrinsic response.",
-      "next_test": "Verify independent biological replicates and matched bulk/single-cell measurements, then quantify whether composition alone explains the bulk changes.",
-      "opponent": 87,
-      "outcome": "win",
-      "reason": "The CD276-ADC proposal can begin with existing profiles and a concrete biological comparison. The spatial virtual-cell proposal has broader technology potential, but requires new held-out perturbation/context data and assumes that localization effects are identifiable under simultaneous distribution shift.",
-      "target": 157,
-      "timestamp": "2026-12-01T05:52:01.614802+00:00"
-    },
-    {
-      "main_risk": "The PCOS reference diagnosis may incorporate candidate hormonal or reproductive predictors, making apparent incremental value difficult to interpret.",
-      "next_test": "For CD276-ADC, audit cohort independence and response metadata, then test whether any prespecified within-cell-type signal adds to a composition-only explanation.",
-      "opponent": 73,
-      "outcome": "win",
-      "reason": "The CD276-ADC proposal appears more actionable within six months because it is tied to described data and an early falsification analysis. PCOS triage has clearer direct clinical relevance, but requires independent cohorts and a diagnostic endpoint demonstrably free of predictor-label circularity.",
-      "target": 157,
-      "timestamp": "2026-12-01T05:52:01.614808+00:00"
-    },
-    {
       "main_risk": "A compatible independent dupilumab cohort may not be available.",
       "next_test": "Audit sample-to-patient links, treatment timing, response definitions, and independent-cohort availability before modeling.",
       "opponent": 154,
@@ -2699,6 +2654,51 @@
       "reason": "KCNH2 classification offers a more bounded six-month path to a defined clinical decision. The HER2 project could yield mechanistic insight, but distinguishing delivery, intracellular exposure, payload action, and resistance—and then showing transfer to independent models—creates a longer chain of assumptions.",
       "target": 129,
       "timestamp": "2026-12-26T17:43:16.173120+00:00"
+    },
+    {
+      "main_risk": "Acquired RAS status may not reproducibly predict benefit from adding RAS inhibition across independent resistant models.",
+      "next_test": "Run a blinded pilot dose-response comparison in independent RAS-altered and RAS-wild-type resistant models, with ERK pharmacodynamics and model-level analysis.",
+      "opponent": 69,
+      "outcome": "win",
+      "reason": "The RAS-resistance question is a focused functional test with a plausible early readout across independent models. The HER2 project has broader potential, but depends on access to heterogeneous patient cohorts and harmonizable assays across tumor types, sites, and treatments.",
+      "target": 150,
+      "timestamp": "2026-12-26T21:58:59.333543+00:00"
+    },
+    {
+      "main_risk": "The combination benefit may be context-specific rather than reliably associated with acquired RAS status.",
+      "next_test": "Compare BRAF plus RAS inhibition with the specified resistant-disease comparator in independent RAS-altered and RAS-wild-type models, measuring response and ERK suppression.",
+      "opponent": 28,
+      "outcome": "win",
+      "reason": "The RAS project tests a specific resistance mechanism with a relatively direct experimental readout. The asthma proposal has clinical relevance and good validation safeguards, but risk prediction alone may not establish who benefits from biologics, and external registry access is a major dependency.",
+      "target": 150,
+      "timestamp": "2026-12-26T21:58:59.333561+00:00"
+    },
+    {
+      "main_risk": "The proposed CVT cohort may not support reliable external estimates of missed-case risk across important subgroups.",
+      "next_test": "Audit candidate CVT sites for consecutive suspected cases, reference-imaging completeness, symptom-duration missingness, and event counts before fitting any model.",
+      "opponent": 80,
+      "outcome": "win",
+      "reason": "The RAS project has a more bounded early experiment and clearer near-term branch points. The CVT pathway has substantial potential clinical value, but depends on complete adjudicated multicenter cases, accurate symptom timing, and a safe threshold for a high-stakes rule-out decision.",
+      "target": 150,
+      "timestamp": "2026-12-26T21:58:59.333568+00:00"
+    },
+    {
+      "main_risk": "FAM230F may primarily reflect tumor burden rather than add useful information at the intended surveillance stage.",
+      "next_test": "Run blinded multi-site assay replicates and test the locked cfDNA measurement against a prespecified ultrasound-plus-AFP baseline in an independent surveillance cohort.",
+      "opponent": 24,
+      "outcome": "loss",
+      "reason": "The RAS proposal centers on a direct functional comparison across independent models. The HCC proposal could have greater clinical reach, but assay reproducibility, independent surveillance-stage validation, and a locked threshold all need to hold before incremental decision value is credible.",
+      "target": 150,
+      "timestamp": "2026-12-26T21:58:59.333572+00:00"
+    },
+    {
+      "main_risk": "Measured dose responses may be too weak or irreproducible to distinguish model performance from biological noise.",
+      "next_test": "Run a randomized replicated pilot dose series with viability measurements, then evaluate frozen predictions on held-out doses against the prespecified baselines.",
+      "opponent": 171,
+      "outcome": "loss",
+      "reason": "The dose-specific prediction problem addresses a broadly reusable capability and has a clean falsifiable test against dose-agnostic and interpolation baselines, with informative results even if predictions fail. The RAS project is more narrowly applicable and its proposed model-level benefit remains uncertain.",
+      "target": 150,
+      "timestamp": "2026-12-26T21:58:59.333576+00:00"
     }
   ],
   "k_factor": 24,
@@ -3097,10 +3097,10 @@
     },
     "150": {
       "draws": 0,
-      "games": 10,
-      "losses": 0,
-      "rating": 1612.36,
-      "wins": 10
+      "games": 15,
+      "losses": 2,
+      "rating": 1620.7,
+      "wins": 13
     },
     "151": {
       "draws": 0,
@@ -3251,10 +3251,10 @@
     },
     "171": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 1,
-      "rating": 1602.07,
-      "wins": 10
+      "rating": 1615.16,
+      "wins": 11
     },
     "172": {
       "draws": 0,
@@ -3356,10 +3356,10 @@
     },
     "24": {
       "draws": 1,
-      "games": 22,
+      "games": 23,
       "losses": 6,
-      "rating": 1606.19,
-      "wins": 15
+      "rating": 1619.6,
+      "wins": 16
     },
     "25": {
       "draws": 1,
@@ -3384,9 +3384,9 @@
     },
     "28": {
       "draws": 0,
-      "games": 20,
-      "losses": 5,
-      "rating": 1610.92,
+      "games": 21,
+      "losses": 6,
+      "rating": 1599.38,
       "wins": 15
     },
     "29": {
@@ -3699,9 +3699,9 @@
     },
     "69": {
       "draws": 0,
-      "games": 16,
-      "losses": 3,
-      "rating": 1612.6,
+      "games": 17,
+      "losses": 4,
+      "rating": 1600.59,
       "wins": 13
     },
     "7": {
@@ -3790,9 +3790,9 @@
     },
     "80": {
       "draws": 0,
-      "games": 12,
-      "losses": 1,
-      "rating": 1615.39,
+      "games": 13,
+      "losses": 2,
+      "rating": 1604.1,
       "wins": 11
     },
     "81": {
