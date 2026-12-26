@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An independent TNBC cohort with pretreatment spatial data and patient-level checkpoint outcomes may not be available.",
-      "next_test": "Audit eligible cohort size and outcome completeness, then test whether the spatial score is reproducible and adds value over expression and CD8-abundance baselines in a small patient-level pilot.",
-      "opponent": 61,
-      "outcome": "loss",
-      "reason": "The spatial TNBC question has clearer potential patient value and a biological rationale; the PDX proposal’s comparison to terminal response is less clearly decision-relevant because that endpoint is also the outcome being predicted.",
-      "target": 153,
-      "timestamp": "2026-11-29T17:57:02.484929+00:00"
-    },
-    {
-      "main_risk": "There may not be enough independent PDX models and studies for leakage-resistant external validation.",
-      "next_test": "Audit curve availability, model and study counts, and response-label consistency before fitting a grouped early-landmark baseline comparison.",
-      "opponent": 39,
-      "outcome": "win",
-      "reason": "The PDX trajectory question has a narrower, faster-to-test scope. The composition-counterfactual proposal depends on reliable state definitions, adequate replicate perturbations, and genuine generalization to unseen targets and contexts.",
-      "target": 153,
-      "timestamp": "2026-11-29T17:57:02.484955+00:00"
-    },
-    {
-      "main_risk": "PDX curves and response labels may not be comparable across studies well enough for external validation.",
-      "next_test": "Audit eligible studies and labels, then compare prespecified early-trajectory features with baseline-growth predictors using model- and study-held-out evaluation.",
-      "opponent": 132,
-      "outcome": "win",
-      "reason": "The ICD proposal has greater potential clinical impact, but depends on a multi-site cohort with enough adjudicated events and on separating arrhythmia risk from ICD treatment-selection effects. The PDX question offers a more bounded early test, though its translational value is lower.",
-      "target": 153,
-      "timestamp": "2026-11-29T17:57:02.484964+00:00"
-    },
-    {
-      "main_risk": "The required pretreatment cohort may not have enough patient-level response data and spatially resolved ER/AR and immune measurements.",
-      "next_test": "Check cohort completeness and assay compatibility, then assess patient-level incremental value over clinical and composition baselines in a small blinded pilot.",
-      "opponent": 121,
-      "outcome": "loss",
-      "reason": "The endocrine-response question links spatial context to a clinically relevant treatment response and has a clearer biological discovery angle than predicting a PDX terminal endpoint from earlier measurements.",
-      "target": 153,
-      "timestamp": "2026-11-29T17:57:02.484971+00:00"
-    },
-    {
-      "main_risk": "A five-minute warning of BIS below 40 may not correspond to a clinically actionable intervention.",
-      "next_test": "Have clinicians specify a plausible response and alarm-cost threshold, then test net benefit and calibration on a patient- and site-held-out cohort.",
-      "opponent": 84,
-      "outcome": "loss",
-      "reason": "The anesthesia proposal has an existing modeling context and a focused, relatively quick test of whether added signals change warning decisions beyond BIS. Its decision-utility framing is more direct than the PDX project’s indirect preclinical technology value.",
-      "target": 153,
-      "timestamp": "2026-11-29T17:57:02.484978+00:00"
-    },
-    {
       "main_risk": "Handling-induced stress may change overall viability without changing drug-sensitivity rankings.",
       "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress, viability, and within-patient drug-rank concordance.",
       "opponent": 156,
@@ -2699,6 +2654,51 @@
       "reason": "The carfilzomib proposal is more experimentally bounded and can test its anchor without first securing a large patient cohort. The endocrine-response proposal requires pretreatment tissue, complete response data, reproducible spatial assays, and evidence of incremental value beyond composition and clinical covariates.",
       "target": 176,
       "timestamp": "2026-12-25T18:47:27.408498+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-arrival measurements may not predict target engagement and downstream response across unseen peptide–cargo pairs.",
+      "next_test": "Blindly test a small, prespecified panel with cytosolic-arrival, membrane-integrity, target-engagement, and response assays; compare against exposure-only and sequence baselines.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access addresses a measurement problem that could affect many perturbation studies, and the proposal includes orthogonal checks rather than relying on uptake alone. Its scope is broader than testing a small set of genotype–drug pairs, though the biological response link remains uncertain.",
+      "target": 175,
+      "timestamp": "2026-12-26T01:17:11.473814+00:00"
+    },
+    {
+      "main_risk": "The prespecified sensitizer effect may not reproduce across independent models after accounting for baseline growth and tumor context.",
+      "next_test": "Verify one prespecified genotype–drug pair in independent colorectal cancer models using vehicle-adjusted dose responses, baseline-growth controls, and a comparator drug.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "The genotype-by-drug effect is a focused, directly testable question with a clear causal comparison and strong simple baselines. The melanoma proposal spans dose, duration, resistance context, and dynamic modeling, making its central claim harder to establish within six months.",
+      "target": 175,
+      "timestamp": "2026-12-26T01:17:11.473837+00:00"
+    },
+    {
+      "main_risk": "The candidate genotype–drug interaction may be model-specific rather than reproducible across independent biological models.",
+      "next_test": "Test one frozen genotype–drug pair in genotype-positive and genotype-negative independent models, with vehicle and baseline-growth controls, before expanding to additional candidates.",
+      "opponent": 148,
+      "outcome": "win",
+      "reason": "The proposed drug-sensitizer question has a narrower early test and a more direct pass-or-fail readout. The NGLY1 proposal combines developmental and inflammatory context transfer with a RUNX1 mechanism, requiring multiple models and endpoints before its broader claims can be assessed.",
+      "target": 175,
+      "timestamp": "2026-12-26T01:17:11.473846+00:00"
+    },
+    {
+      "main_risk": "The apparent sensitization may reflect general vulnerability or baseline growth rather than a genotype-specific drug interaction.",
+      "next_test": "Measure vehicle-adjusted dose responses for one prespecified pair in independent genotype-positive and genotype-negative models, including baseline growth and a comparator drug.",
+      "opponent": 160,
+      "outcome": "win",
+      "reason": "The genotype–drug interaction can be tested without first establishing that spatial neighborhoods add information beyond malignant-cell state and composition. The spatial HCC proposal requires matched regional response measurements and several high-risk assumptions before its incremental claim is interpretable.",
+      "target": 175,
+      "timestamp": "2026-12-26T01:17:11.473852+00:00"
+    },
+    {
+      "main_risk": "The candidate sensitizer may fail to reproduce across independent models or add information beyond tumor context and baseline growth.",
+      "next_test": "Freeze one candidate genotype–drug pair and test it in independent models with vehicle-adjusted response, baseline-growth controls, and a non-matched drug comparator.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "The focused sensitizer test is more likely to produce a decision within six months. The resistance-trajectory proposal requires reproducible evolution across replicates, early predictive features, functional validation, and external patient-level transport; its proposed small replicate count also makes performance estimates uncertain.",
+      "target": 175,
+      "timestamp": "2026-12-26T01:17:11.473858+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 16,
-      "losses": 8,
-      "rating": 1500.77,
+      "games": 17,
+      "losses": 9,
+      "rating": 1489.57,
       "wins": 8
     },
     "107": {
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 26,
+      "games": 27,
       "losses": 13,
-      "rating": 1500.06,
-      "wins": 13
+      "rating": 1512.05,
+      "wins": 14
     },
     "141": {
       "draws": 1,
@@ -3076,16 +3076,16 @@
     },
     "148": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1500.22,
+      "games": 15,
+      "losses": 8,
+      "rating": 1488.22,
       "wins": 7
     },
     "149": {
       "draws": 0,
-      "games": 20,
-      "losses": 10,
-      "rating": 1499.68,
+      "games": 21,
+      "losses": 11,
+      "rating": 1487.27,
       "wins": 10
     },
     "15": {
@@ -3167,9 +3167,9 @@
     },
     "160": {
       "draws": 0,
-      "games": 16,
-      "losses": 8,
-      "rating": 1500.57,
+      "games": 17,
+      "losses": 9,
+      "rating": 1488.98,
       "wins": 8
     },
     "161": {
@@ -3279,10 +3279,10 @@
     },
     "175": {
       "draws": 0,
-      "games": 8,
-      "losses": 4,
-      "rating": 1499.89,
-      "wins": 4
+      "games": 13,
+      "losses": 5,
+      "rating": 1535.1,
+      "wins": 8
     },
     "176": {
       "draws": 0,
