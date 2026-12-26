@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Handling-induced stress may change overall viability without changing drug-sensitivity rankings.",
-      "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress, viability, and within-patient drug-rank concordance.",
-      "opponent": 156,
-      "outcome": "loss",
-      "reason": "The ischemia question tests a broadly reusable source of assay error, with a paired, early test that can directly show whether drug rankings change. The cervical-cancer project has a focused question but depends on valid tumor models and a later, confounded clinical association.",
-      "target": 154,
-      "timestamp": "2026-11-30T00:24:48.701599+00:00"
-    },
-    {
-      "main_risk": "Patient-derived models may not preserve tumor radiosensitization relevant to patients.",
-      "next_test": "Run matched-exposure radiation-only, platinum-only, and combination arms in available cervical tumor models, measuring post-treatment regrowth and repeatability.",
-      "opponent": 155,
-      "outcome": "win",
-      "reason": "The cervical-cancer question offers a more bounded six-month investigation: paired platinum and radiation arms can test tumor-intrinsic radiosensitization before clinical association work. The colorectal proposal depends on regimen-matched organoids, adequate external cohorts, and transport across population and assay contexts.",
-      "target": 154,
-      "timestamp": "2026-11-30T00:24:48.701624+00:00"
-    },
-    {
-      "main_risk": "Cytosolic-arrival measurements may not predict target engagement or downstream response.",
-      "next_test": "Blind a small CPP–cargo panel and measure cytosolic arrival, membrane integrity, target engagement, and response; compare delivery-aware predictions with simple baselines.",
-      "opponent": 140,
-      "outcome": "win",
-      "reason": "Cytosolic access addresses a potentially general observability problem in perturbation-response experiments, and the proposal specifies an early held-out test with membrane-damage controls. The cervical-cancer question is more clinically anchored but narrower and also relies on difficult model-to-patient alignment.",
-      "target": 154,
-      "timestamp": "2026-11-30T00:24:48.701635+00:00"
-    },
-    {
-      "main_risk": "Matched-exposure model responses may not distinguish clinically relevant radiosensitization from model-specific effects.",
-      "next_test": "Test matched platinum and radiation arms in patient-derived models, including monotherapy controls, and measure post-treatment regrowth.",
-      "opponent": 134,
-      "outcome": "loss",
-      "reason": "The cervical-cancer proposal has a clearer, experimentally testable anchor and useful outcomes even if the intrinsic radiosensitization hypothesis fails. The stroke proposal requires extensive multi-site, multimodal data and reliable external decision value beyond clinical predictors, with substantial exposure and calibration risks.",
-      "target": 154,
-      "timestamp": "2026-11-30T00:24:48.701643+00:00"
-    },
-    {
-      "main_risk": "The measured time courses may not contain enough information to identify initiation and post-initiation effects separately.",
-      "next_test": "Use a pilot dense time course for one initiation-associated and one pause-turnover perturbation, then test replicate-aware parameter recovery and held-out prediction against simple baselines.",
-      "opponent": 91,
-      "outcome": "loss",
-      "reason": "Kinetic identifiability has broader potential to clarify causal interpretation of transcriptional perturbations, with a defined time-resolved test and informative outcomes if the favored model fails. The cervical-cancer project is consequential but narrower and its clinical comparison is vulnerable to confounding and delayed readout.",
-      "target": 154,
-      "timestamp": "2026-11-30T00:24:48.701650+00:00"
-    },
-    {
       "main_risk": "Handling-induced ischemia may change stress markers without materially changing drug-response rankings.",
       "next_test": "Split available patient specimens across immediate, delayed-ischemia, and oxygen-preserving conditions; measure stress markers, model success, and within-patient ranking concordance.",
       "opponent": 134,
@@ -2699,6 +2654,51 @@
       "reason": "The focused sensitizer test is more likely to produce a decision within six months. The resistance-trajectory proposal requires reproducible evolution across replicates, early predictive features, functional validation, and external patient-level transport; its proposed small replicate count also makes performance estimates uncertain.",
       "target": 175,
       "timestamp": "2026-12-26T01:17:11.473858+00:00"
+    },
+    {
+      "main_risk": "The ranking instability may be explained by reference depth or measurement noise rather than a genuine identifiability problem.",
+      "next_test": "Re-score frozen baseline and learned-model predictions under shared, disjoint, and observation-independent references with donor-blocked uncertainty estimates.",
+      "opponent": 36,
+      "outcome": "loss",
+      "reason": "Reference-sensitive perturbation rankings are a broad, timely evaluation problem with a cheap frozen-prediction test and useful outcomes even if model performance is poor; the organoid project depends more heavily on patient-linked assays and validation access.",
+      "target": 178,
+      "timestamp": "2026-12-26T10:13:57.342799+00:00"
+    },
+    {
+      "main_risk": "Post-washout regrowth may be too variable or culture-dependent to measure durable control reliably.",
+      "next_test": "Run a blinded paired pilot of early viability and standardized post-washout regrowth, measuring patient-level assay completion and replicate agreement.",
+      "opponent": 102,
+      "outcome": "win",
+      "reason": "The organoid question isolates a concrete biological distinction—durable suppression versus transient response—and offers an early assay-reproducibility decision before making clinical claims. The leukemia project has greater potential clinical value but requires external outcomes and cross-platform validation.",
+      "target": 178,
+      "timestamp": "2026-12-26T10:13:57.342818+00:00"
+    },
+    {
+      "main_risk": "Treatment, payload, tumor model, and batch may be confounded in the available ADC cohorts.",
+      "next_test": "Audit sample provenance and replicate structure, then compare model-level held-out cell-type pseudobulk effects against composition-only reconstructions.",
+      "opponent": 157,
+      "outcome": "loss",
+      "reason": "The ADC project is anchored in existing single-cell and bulk data and can test whether apparent shared response programs survive composition adjustment, with informative results even if they do not. The organoid project has a more demanding assay and patient-level validation path.",
+      "target": 178,
+      "timestamp": "2026-12-26T10:13:57.342828+00:00"
+    },
+    {
+      "main_risk": "The available lines and state–perturbation combinations may be insufficient for a genuine extrapolation test beyond this cadmium setting.",
+      "next_test": "Pre-register leave-line and leave-state-by-perturbation splits, then compare interaction-aware predictions with state-only, genotype-only, and nearest-neighbor baselines.",
+      "opponent": 139,
+      "outcome": "loss",
+      "reason": "The genotype-by-state question has a stated matched resource and a low-cost held-out-line test against strong simple baselines; the organoid project requires reproducible washout assays and patient-linked data to reach its central claim.",
+      "target": 178,
+      "timestamp": "2026-12-26T10:13:57.342838+00:00"
+    },
+    {
+      "main_risk": "An independent cohort with adequate outcome follow-up and reliable pretreatment imaging measurements may not be available.",
+      "next_test": "Confirm access to an independent cohort, then perform blinded duplicate protrusion measurements to assess reliability before testing the locked score.",
+      "opponent": 135,
+      "outcome": "loss",
+      "reason": "External validation of an emergency mortality score has credible clinical relevance and directly tests incremental value against established severity scores. The organoid study is scientifically focused but its near-term result is less directly actionable for patients.",
+      "target": 178,
+      "timestamp": "2026-12-26T10:13:57.342845+00:00"
     }
   ],
   "k_factor": 24,
@@ -2733,9 +2733,9 @@
     },
     "102": {
       "draws": 0,
-      "games": 10,
-      "losses": 1,
-      "rating": 1589.69,
+      "games": 11,
+      "losses": 2,
+      "rating": 1577.24,
       "wins": 9
     },
     "103": {
@@ -2985,10 +2985,10 @@
     },
     "135": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 1,
-      "rating": 1590.21,
-      "wins": 9
+      "rating": 1601.36,
+      "wins": 10
     },
     "136": {
       "draws": 0,
@@ -3013,10 +3013,10 @@
     },
     "139": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 3,
-      "rating": 1589.92,
-      "wins": 11
+      "rating": 1601.48,
+      "wins": 12
     },
     "140": {
       "draws": 0,
@@ -3146,10 +3146,10 @@
     },
     "157": {
       "draws": 0,
-      "games": 10,
+      "games": 11,
       "losses": 1,
-      "rating": 1589.76,
-      "wins": 9
+      "rating": 1601.74,
+      "wins": 10
     },
     "158": {
       "draws": 0,
@@ -3300,10 +3300,10 @@
     },
     "178": {
       "draws": 0,
-      "games": 10,
-      "losses": 1,
-      "rating": 1588.64,
-      "wins": 9
+      "games": 15,
+      "losses": 5,
+      "rating": 1554.43,
+      "wins": 10
     },
     "179": {
       "draws": 0,
@@ -3447,10 +3447,10 @@
     },
     "36": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 3,
-      "rating": 1589.47,
-      "wins": 11
+      "rating": 1601.44,
+      "wins": 12
     },
     "37": {
       "draws": 0,
