@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "A compatible independent dupilumab cohort may not be available.",
-      "next_test": "Audit sample-to-patient links, treatment timing, response definitions, and independent-cohort availability before modeling.",
-      "opponent": 154,
-      "outcome": "win",
-      "reason": "The dupilumab question has a clearer patient-level prediction target and a more direct path to testing incremental value. The cervical-cancer idea adds uncertain model fidelity and a later clinical association readout, making its six-month chain riskier.",
-      "target": 158,
-      "timestamp": "2026-12-02T02:53:25.655426+00:00"
-    },
-    {
-      "main_risk": "The available dupilumab samples may be too few or outcomes too inconsistent to support independent validation.",
-      "next_test": "Check patient counts, endpoint compatibility, and cohort independence in candidate dupilumab datasets.",
-      "opponent": 155,
-      "outcome": "win",
-      "reason": "The dupilumab project is more focused and has a simpler validation question. The organoid project depends on regimen-matched assays, clinical outcome linkage, and transport across population and protocol contexts, each of which could block interpretation.",
-      "target": 158,
-      "timestamp": "2026-12-02T02:53:25.655446+00:00"
-    },
-    {
-      "main_risk": "Measured cytosolic arrival may not predict target engagement or downstream perturbation response.",
-      "next_test": "Run a small blinded panel measuring cytosolic arrival, membrane integrity, target engagement, and response together.",
-      "opponent": 140,
-      "outcome": "loss",
-      "reason": "Cytosolic access is a more general, mechanistically anchored problem with a short paired-measurement test and useful outcomes even if prediction fails. The dupilumab project has clinical relevance but hinges on an uncertain independent-cohort validation path.",
-      "target": 158,
-      "timestamp": "2026-12-02T02:53:25.655455+00:00"
-    },
-    {
-      "main_risk": "A compatible independent dupilumab cohort may be unavailable or underpowered.",
-      "next_test": "Audit candidate cohorts for patient-level independence, response definitions, sample availability, and follow-up.",
-      "opponent": 134,
-      "outcome": "win",
-      "reason": "The dupilumab question is narrower and can test a specific incremental signal against clinical and composition baselines. The stroke proposal requires harmonized cognitive outcomes and reproducible multi-omic measurements across sites before its decision-value claim can be assessed.",
-      "target": 158,
-      "timestamp": "2026-12-02T02:53:25.655462+00:00"
-    },
-    {
-      "main_risk": "Baseline skin-state signals may not add information beyond severity and cell composition, especially in external data.",
-      "next_test": "Check cohort and endpoint feasibility, then compare prespecified state scores with clinical-plus-composition baselines in patient-level validation.",
-      "opponent": 127,
-      "outcome": "win",
-      "reason": "The dupilumab project asks a more bounded question with one primary tissue modality and explicit clinical and composition comparators. The kidney proposal's three urine compartments, assay standardization, longitudinal outcomes, and management thresholds create a broader, higher-risk six-month effort.",
-      "target": 158,
-      "timestamp": "2026-12-02T02:53:25.655469+00:00"
-    },
-    {
       "main_risk": "Model responses may not reflect tumor-intrinsic radiosensitization in patients.",
       "next_test": "Run a small paired radiation-only, platinum-only, and combination experiment at matched exposure; check repeatability and post-treatment regrowth before expanding the model panel.",
       "opponent": 154,
@@ -2699,6 +2654,51 @@
       "reason": "The dose-specific prediction problem addresses a broadly reusable capability and has a clean falsifiable test against dose-agnostic and interpolation baselines, with informative results even if predictions fail. The RAS project is more narrowly applicable and its proposed model-level benefit remains uncertain.",
       "target": 150,
       "timestamp": "2026-12-26T21:58:59.333576+00:00"
+    },
+    {
+      "main_risk": "Tarsal-tunnel diagnosis may lack a sufficiently reproducible reference standard independent of ultrasound.",
+      "next_test": "Run a blinded audit of candidate cohorts and a small repeat-scan reliability pilot; verify that masked adjudication and decision-relevant outcomes are feasible before testing incremental value.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The tarsal-tunnel question is tied to a defined diagnostic decision and has a near-term test of whether ultrasound is reproducible and adds value where nerve-conduction results are equivocal. The dupilumab idea could inform stratification, but depends on compatible patient-level outcomes and an independent cohort, with high-dimensional tissue data and uncertain clinical utility.",
+      "target": 131,
+      "timestamp": "2026-12-27T05:56:37.450953+00:00"
+    },
+    {
+      "main_risk": "Reliability estimates may not identify errors on combinations with wholly held-out constituents.",
+      "next_test": "Audit matched single and pair perturbation data, then test training-only reliability and abstention on a constituent-held-out split before committing to a prospective screen.",
+      "opponent": 147,
+      "outcome": "loss",
+      "reason": "The tarsal-tunnel project has a more bounded clinical question and an early patient pilot that can change the decision to continue or stop. Reliability-gated perturbation extrapolation has broader technology potential, but a prospective factorial screen and truly held-out constituents make its central claim more technically demanding and slower to establish.",
+      "target": 131,
+      "timestamp": "2026-12-27T05:56:37.450972+00:00"
+    },
+    {
+      "main_risk": "There may be too few consistently adjudicated arrhythmic outcomes, or too much modality missingness, for reliable site-held-out evaluation.",
+      "next_test": "Audit multi-site patient overlap, endpoint counts, modality completeness, and treatment data; proceed to a prespecified site-held-out ablation only if those support stable evaluation.",
+      "opponent": 132,
+      "outcome": "loss",
+      "reason": "The DCM project addresses a higher-stakes decision with potentially broader clinical value, and its initial locked, site-held-out ablation can determine whether either modality adds value beyond clinical and LVEF baselines. Its greater data demands are substantial, but the proposed early test directly probes the key incremental-value claim.",
+      "target": 131,
+      "timestamp": "2026-12-27T05:56:37.450978+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-access measurements may not predict target engagement or distinguish it from membrane damage.",
+      "next_test": "In a small blinded CPP–cargo panel, compare the access assay with orthogonal delivery, membrane-integrity, and target-engagement measures before modeling downstream responses.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The tarsal-tunnel project is more directly anchored to a clinical decision and tests a specific incremental diagnostic use. Cytosolic-access work could yield a broader capability, but its proposed gains depend on a chain from assay validity to target engagement to response prediction across diverse contexts.",
+      "target": 131,
+      "timestamp": "2026-12-27T05:56:37.450982+00:00"
+    },
+    {
+      "main_risk": "Ultrasound may not add decision value against an independent, reproducible diagnostic reference standard.",
+      "next_test": "Check whether a blinded adjudication protocol can define the target diagnosis without ultrasound; pair this with a small blinded ultrasound repeatability pilot.",
+      "opponent": 174,
+      "outcome": "win",
+      "reason": "The tarsal-tunnel question targets a defined patient-management problem and can test whether a noninvasive measurement adds value to existing assessment. HIVEP2 perturbation offers a sharper causal experiment, but its disease relevance and generality are limited to a specific regulator, cytokine context, and target set.",
+      "target": 131,
+      "timestamp": "2026-12-27T05:56:37.450988+00:00"
     }
   ],
   "k_factor": 24,
@@ -2957,17 +2957,17 @@
     },
     "131": {
       "draws": 0,
-      "games": 11,
-      "losses": 5,
-      "rating": 1508.36,
-      "wins": 6
+      "games": 16,
+      "losses": 7,
+      "rating": 1520.66,
+      "wins": 9
     },
     "132": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 7,
-      "rating": 1507.5,
-      "wins": 8
+      "rating": 1519.52,
+      "wins": 9
     },
     "133": {
       "draws": 0,
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 27,
-      "losses": 13,
-      "rating": 1512.05,
+      "games": 28,
+      "losses": 14,
+      "rating": 1499.49,
       "wins": 14
     },
     "141": {
@@ -3069,10 +3069,10 @@
     },
     "147": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 7,
-      "rating": 1509.06,
-      "wins": 8
+      "rating": 1521.45,
+      "wins": 9
     },
     "148": {
       "draws": 0,
@@ -3153,9 +3153,9 @@
     },
     "158": {
       "draws": 0,
-      "games": 13,
-      "losses": 6,
-      "rating": 1508.48,
+      "games": 14,
+      "losses": 7,
+      "rating": 1496.48,
       "wins": 7
     },
     "159": {
@@ -3272,9 +3272,9 @@
     },
     "174": {
       "draws": 0,
-      "games": 17,
-      "losses": 8,
-      "rating": 1512.82,
+      "games": 18,
+      "losses": 9,
+      "rating": 1500.67,
       "wins": 9
     },
     "175": {
