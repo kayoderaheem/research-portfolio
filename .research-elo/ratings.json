@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Model responses may not reflect tumor-intrinsic radiosensitization in patients.",
-      "next_test": "Run a small paired radiation-only, platinum-only, and combination experiment at matched exposure; check repeatability and post-treatment regrowth before expanding the model panel.",
-      "opponent": 154,
-      "outcome": "loss",
-      "reason": "The matched-exposure experiment can directly separate combination radiosensitization from platinum-alone toxicity within six months. The organoid question depends more heavily on obtaining enough regimen-matched patient outcomes across institutions and population contexts.",
-      "target": 155,
-      "timestamp": "2026-12-03T02:33:36.751578+00:00"
-    },
-    {
-      "main_risk": "Insufficient independent, regimen-matched organoid and patient-outcome data to assess transport.",
-      "next_test": "Run blinded replicate organoid assays and audit whether an independent cohort has enough matched treatments, outcomes, and population representation to support the planned comparison.",
-      "opponent": 101,
-      "outcome": "win",
-      "reason": "The organoid question has a narrower, patient-level anchor and a near-term assay-repeatability gate. The lymphoma proposal adds difficult causal timing and salvage-benefit claims on top of longitudinal sampling, purity, and treatment-exposure challenges.",
-      "target": 155,
-      "timestamp": "2026-12-03T02:33:36.751599+00:00"
-    },
-    {
-      "main_risk": "Observed organoid-response associations may reflect treatment selection or assay-specific thresholds rather than transferable tumor sensitivity.",
-      "next_test": "Test blinded replicate assay rankings, then verify that a separate cohort has enough regimen-matched outcomes for a locked patient-level evaluation.",
-      "opponent": 99,
-      "outcome": "win",
-      "reason": "The organoid proposal tests a specific biological measurement against clinical and genomic baselines. The recommendation system spans prediction, abstention, mechanisms, explanations, and treatment shifts, while retrospective outcomes may not provide an interpretable reference for whether recommendations are correct.",
-      "target": 155,
-      "timestamp": "2026-12-03T02:33:36.751608+00:00"
-    },
-    {
-      "main_risk": "Target engagement may not explain cellular sensitivity once lineage, co-mutations, and drug exposure are considered.",
-      "next_test": "In a small set of matched isogenic models, measure engagement, pathway suppression, and viability across a concentration series; compare with mutation-only and viability-only baselines.",
-      "opponent": 55,
-      "outcome": "loss",
-      "reason": "Mutation-specific target engagement offers a more general mechanistic question, with paired biochemical, pathway, and viability readouts that can distinguish where a prediction fails. The organoid proposal has clearer clinical framing but depends on scarce matched clinical data and protocol transport.",
-      "target": 155,
-      "timestamp": "2026-12-03T02:33:36.751614+00:00"
-    },
-    {
-      "main_risk": "There may be too few independent regimen-matched patients and organoid assays to evaluate transport reliably.",
-      "next_test": "Run blinded replicate organoid assays and audit independent-cohort availability, including regimen matching, outcomes, and population context.",
-      "opponent": 119,
-      "outcome": "win",
-      "reason": "The organoid proposal has a more direct patient-level anchor and a cheaper early repeatability test. The spatial proposal requires specialized paired tissue, multiple modalities, and an independent virotherapy cohort before it can establish incremental predictive value over composition and clinical baselines.",
-      "target": 155,
-      "timestamp": "2026-12-03T02:33:36.751620+00:00"
-    },
-    {
       "main_risk": "The ADC cohorts may confound payload, tumor type, batch, and response so strongly that no independent cell-intrinsic association can be estimated.",
       "next_test": "Audit sample provenance, response measures, replicate structure, and true cohort independence before analyzing the locked program.",
       "opponent": 78,
@@ -2699,6 +2654,51 @@
       "reason": "The tarsal-tunnel question targets a defined patient-management problem and can test whether a noninvasive measurement adds value to existing assessment. HIVEP2 perturbation offers a sharper causal experiment, but its disease relevance and generality are limited to a specific regulator, cytokine context, and target set.",
       "target": 131,
       "timestamp": "2026-12-27T05:56:37.450988+00:00"
+    },
+    {
+      "main_risk": "A complete, independently validated myeloma cohort with aligned baseline modalities and progression outcomes may not be available.",
+      "next_test": "Audit one development and one external cohort for landmark alignment, modality completeness, endpoint quality, and site variation before feature engineering.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "The myeloma question has a defined 24-month outcome and follow-up-review decision, with a cheap cohort audit and a clear stop condition. The resistance project has broader discovery potential but depends on a longer chain from reproducible trajectories to causal, actionable mechanisms and patient-level transport.",
+      "target": 169,
+      "timestamp": "2026-12-27T13:31:48.676292+00:00"
+    },
+    {
+      "main_risk": "PET-CT may add no calibrated decision value beyond established risk variables.",
+      "next_test": "Check cohort feasibility, then run a locked patient-level modality-ablation pilot against the clinical-plus-cytogenetic baseline.",
+      "opponent": 160,
+      "outcome": "win",
+      "reason": "The myeloma proposal tests a specific clinical decision and compares PET-CT against established clinical and cytogenetic baselines. The HCC proposal requires spatial context to add donor-level predictive value beyond cell state and composition, plus functional and cross-model validation; its measurements may not identify an independent neighborhood effect.",
+      "target": 169,
+      "timestamp": "2026-12-27T13:31:48.676309+00:00"
+    },
+    {
+      "main_risk": "PET-CT may not improve net benefit or calibration over the established comparator in an independent cohort.",
+      "next_test": "Audit aligned diagnostic PET-CT, baseline risk variables, and adjudicable progression outcomes in candidate development and external cohorts.",
+      "opponent": 130,
+      "outcome": "win",
+      "reason": "The myeloma project specifies a patient-level outcome, comparator, external validation, and review threshold. The congestion project first needs a drug-specific exposure-response relationship and reliable serial measurements, then transport across sites; its key signal may instead reflect illness severity or treatment intensity.",
+      "target": 169,
+      "timestamp": "2026-12-27T13:31:48.676315+00:00"
+    },
+    {
+      "main_risk": "Apparent context transfer may reflect shared lineage or batch effects rather than NGLY1-specific biology, especially with few independent donor pairs.",
+      "next_test": "Measure matched NGLY1 loss and correction in independent donor pairs under basal and inflammatory conditions, using functional readouts and lineage and batch controls.",
+      "opponent": 148,
+      "outcome": "loss",
+      "reason": "The NGLY1 project has a fixed perturbation anchor, isogenic comparisons, functional endpoints, and an early test of whether effects transfer across contexts. The myeloma project has clearer clinical relevance, but depends heavily on access to complete, aligned multimodal cohorts before its central comparison is feasible.",
+      "target": 169,
+      "timestamp": "2026-12-27T13:31:48.676320+00:00"
+    },
+    {
+      "main_risk": "A complete independent myeloma cohort may be unavailable, or PET-CT may add no decision value over established risk factors.",
+      "next_test": "Audit aligned development and external cohorts, then test locked PET-CT ablation against the clinical-plus-cytogenetic baseline.",
+      "opponent": 149,
+      "outcome": "win",
+      "reason": "The myeloma question is tied to a defined follow-up decision and evaluates calibration and net benefit, whereas the melanoma proposal centers on model extrapolation across doses and histories without an equally direct clinical decision. The myeloma proposal also has an early test that can stop the project if data or decision value is lacking.",
+      "target": 169,
+      "timestamp": "2026-12-27T13:31:48.676324+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 17,
-      "losses": 9,
-      "rating": 1489.57,
+      "games": 18,
+      "losses": 10,
+      "rating": 1477.6,
       "wins": 8
     },
     "107": {
@@ -2950,9 +2950,9 @@
     },
     "130": {
       "draws": 0,
-      "games": 17,
-      "losses": 9,
-      "rating": 1492.13,
+      "games": 18,
+      "losses": 10,
+      "rating": 1480.88,
       "wins": 8
     },
     "131": {
@@ -3076,16 +3076,16 @@
     },
     "148": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 8,
-      "rating": 1488.22,
-      "wins": 7
+      "rating": 1501.49,
+      "wins": 8
     },
     "149": {
       "draws": 0,
-      "games": 21,
-      "losses": 11,
-      "rating": 1487.27,
+      "games": 22,
+      "losses": 12,
+      "rating": 1476.12,
       "wins": 10
     },
     "15": {
@@ -3167,9 +3167,9 @@
     },
     "160": {
       "draws": 0,
-      "games": 17,
-      "losses": 9,
-      "rating": 1488.98,
+      "games": 18,
+      "losses": 10,
+      "rating": 1477.44,
       "wins": 8
     },
     "161": {
@@ -3230,10 +3230,10 @@
     },
     "169": {
       "draws": 0,
-      "games": 11,
-      "losses": 6,
-      "rating": 1490.34,
-      "wins": 5
+      "games": 16,
+      "losses": 7,
+      "rating": 1522.98,
+      "wins": 9
     },
     "17": {
       "draws": 0,
