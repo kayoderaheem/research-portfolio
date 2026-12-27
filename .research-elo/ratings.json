@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The ADC cohorts may confound payload, tumor type, batch, and response so strongly that no independent cell-intrinsic association can be estimated.",
-      "next_test": "Audit sample provenance, response measures, replicate structure, and true cohort independence before analyzing the locked program.",
-      "opponent": 78,
-      "outcome": "win",
-      "reason": "The CD276-ADC question is anchored to described bulk, single-cell, and potential independent PDX data, so a six-month project can first test whether the signal survives composition adjustment and model-level validation. The airway question has greater direct clinical stakes, but depends on multi-site data, reproducible ultrasound, and an actionable endpoint across populations.",
-      "target": 157,
-      "timestamp": "2026-12-04T04:29:21.336708+00:00"
-    },
-    {
-      "main_risk": "ADC model and batch confounding may prevent a credible independent response association.",
-      "next_test": "Verify that the described PDX cohort is genuinely independent and has compatible response and assay data.",
-      "opponent": 61,
-      "outcome": "win",
-      "reason": "The ADC proposal offers a more immediate, bounded test using described treatment cohorts and explicitly separates cell-intrinsic response from composition shifts. The spatial checkpoint proposal requires patient-level outcome-linked tissue, reproducible spatial assays, and external validation; its proposed AUROC threshold alone would not establish clinical value.",
-      "target": 157,
-      "timestamp": "2026-12-04T04:29:21.336725+00:00"
-    },
-    {
-      "main_risk": "The available ADC cohorts may not support model-level separation of payload, tumor type, and batch.",
-      "next_test": "Check whether the ADC cohorts contain independent models, matched controls, and harmonizable response measures before fitting any signature.",
-      "opponent": 121,
-      "outcome": "win",
-      "reason": "The ADC idea has a concrete early data audit and a direct competing explanation—composition change—that can yield useful results even if the favored program fails. The endocrine spatial idea has a plausible discovery question, but depends on pretreatment spatial data with complete response labels and robust cross-section measurement, which are not established in the proposal.",
-      "target": 157,
-      "timestamp": "2026-12-04T04:29:21.336732+00:00"
-    },
-    {
-      "main_risk": "A five-minute-ahead BIS below 40 may not correspond to an actionable warning or intervention.",
-      "next_test": "Have clinicians define a plausible warning action and alarm-cost threshold, then test BIS-only versus multimodal net benefit on a strictly patient- and site-held-out cohort.",
-      "opponent": 84,
-      "outcome": "loss",
-      "reason": "The anesthesia proposal starts from a reported retrospective prediction result and asks a sharply defined incremental-value question with patient-level and site-held-out tests, modality ablations, and alarm metrics. That makes a useful six-month decision more attainable than the ADC proposal's cross-payload and cross-model harmonization, though clinical value remains unproven.",
-      "target": 157,
-      "timestamp": "2026-12-04T04:29:21.336736+00:00"
-    },
-    {
-      "main_risk": "The ADC data may be too confounded or insufficiently independent to distinguish within-cell response from model or batch effects.",
-      "next_test": "Audit cohort independence, constituent/model identifiers, and response compatibility before proceeding with the model-level analysis.",
-      "opponent": 147,
-      "outcome": "win",
-      "reason": "The ADC proposal is tied to described cohorts and can produce an early decision through retrospective composition-adjusted analysis. Reliability-gated perturbation extrapolation has broad technology potential, but needs a prospective factorial screen, genuinely withheld constituents, independent runs, and orthogonal endpoints; those assumptions create a longer, higher-risk readout.",
-      "target": 157,
-      "timestamp": "2026-12-04T04:29:21.336740+00:00"
-    },
-    {
       "main_risk": "No compatible independent patient cohort may be available to validate the response signal.",
       "next_test": "Audit patient-level outcome links, sample size, and independent-cohort availability before any model development.",
       "opponent": 39,
@@ -2699,6 +2654,51 @@
       "reason": "The myeloma question is tied to a defined follow-up decision and evaluates calibration and net benefit, whereas the melanoma proposal centers on model extrapolation across doses and histories without an equally direct clinical decision. The myeloma proposal also has an early test that can stop the project if data or decision value is lacking.",
       "target": 169,
       "timestamp": "2026-12-27T13:31:48.676324+00:00"
+    },
+    {
+      "main_risk": "Exposure may proxy for dose changes, drug interactions, disease burden, or patient fitness rather than identify underexposure.",
+      "next_test": "Audit the independent AML cohort for comparable cycle-1 exposure, covariates, and endpoints, then test the prespecified continuous exposure association against a clinical-only baseline.",
+      "opponent": 181,
+      "outcome": "win",
+      "reason": "The AML question builds on an observed exposure–response association and has a clearer early path to independent evaluation. The taxane proposal needs adequate treatment overlap and a credible treatment-by-score interaction despite treatment-selection confounding.",
+      "target": 180,
+      "timestamp": "2026-12-27T19:51:35.515291+00:00"
+    },
+    {
+      "main_risk": "The AML exposure association may not reproduce after accounting for confounding and site-level measurement differences.",
+      "next_test": "Check whether an independent AML cohort has harmonizable exposure and outcome data, then estimate the adjusted continuous exposure association.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The AML question has a concrete patient-level anchor and existing retrospective evidence. The cytosolic-access proposal could yield broader technology, but depends on validating delivery measurements and linking them to target engagement and response across diverse contexts.",
+      "target": 180,
+      "timestamp": "2026-12-27T19:51:35.515310+00:00"
+    },
+    {
+      "main_risk": "HIVEP2 may not be suppressible in viable human islets consistently enough to distinguish specific effects from generic perturbation or donor effects.",
+      "next_test": "Run a small donor-blocked suppression pilot with cytokine and control conditions; verify suppression, viability, and prespecified target-gene responses before expanding.",
+      "opponent": 174,
+      "outcome": "loss",
+      "reason": "HIVEP2 suppression directly tests a causal regulatory question in disease-relevant human islets, and a null result would still constrain occupancy-based claims. The AML proposal has clinical relevance but relies on observational exposure associations and multiple sources of confounding.",
+      "target": 180,
+      "timestamp": "2026-12-27T19:51:35.515319+00:00"
+    },
+    {
+      "main_risk": "The independent AML cohort may lack comparable exposure measurements or sufficient metadata for confounding control.",
+      "next_test": "Audit independent-cohort exposure, regimen, co-medication, and endpoint availability before modeling.",
+      "opponent": 148,
+      "outcome": "win",
+      "reason": "The AML question is more bounded and has a direct observational starting point. The NGLY1 proposal spans perturbations, developmental and inflammatory contexts, and model transfer, making a decisive six-month result less certain.",
+      "target": 180,
+      "timestamp": "2026-12-27T19:51:35.515327+00:00"
+    },
+    {
+      "main_risk": "Exposure may not add reproducible information beyond clinical factors once dose changes, interactions, and disease burden are accounted for.",
+      "next_test": "Verify independent-cohort provenance and endpoint and exposure compatibility, then compare the prespecified exposure model with a clinical-only baseline.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The AML proposal has an observed exposure–response signal and an explicit independent-cohort test. The dupilumab proposal depends on compatible patient-level outcomes and an independent cohort that the supplied evidence does not establish.",
+      "target": 180,
+      "timestamp": "2026-12-27T19:51:35.515332+00:00"
     }
   ],
   "k_factor": 24,
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 28,
-      "losses": 14,
-      "rating": 1499.49,
+      "games": 29,
+      "losses": 15,
+      "rating": 1487.92,
       "wins": 14
     },
     "141": {
@@ -3076,9 +3076,9 @@
     },
     "148": {
       "draws": 0,
-      "games": 16,
-      "losses": 8,
-      "rating": 1501.49,
+      "games": 17,
+      "losses": 9,
+      "rating": 1489.81,
       "wins": 8
     },
     "149": {
@@ -3153,9 +3153,9 @@
     },
     "158": {
       "draws": 0,
-      "games": 14,
-      "losses": 7,
-      "rating": 1496.48,
+      "games": 15,
+      "losses": 8,
+      "rating": 1485.38,
       "wins": 7
     },
     "159": {
@@ -3272,10 +3272,10 @@
     },
     "174": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 9,
-      "rating": 1500.67,
-      "wins": 9
+      "rating": 1513.46,
+      "wins": 10
     },
     "175": {
       "draws": 0,
@@ -3318,6 +3318,20 @@
       "losses": 22,
       "rating": 1455.05,
       "wins": 18
+    },
+    "180": {
+      "draws": 0,
+      "games": 5,
+      "losses": 1,
+      "rating": 1533.56,
+      "wins": 4
+    },
+    "181": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "19": {
       "draws": 0,
