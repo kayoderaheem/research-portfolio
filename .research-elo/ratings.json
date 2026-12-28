@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Spatial context adds no reproducible response information beyond hypoxia, proliferation, and composition.",
-      "next_test": "In a small donor-level HCC pilot, compare matched IKE and vehicle responses with and without CYC1 perturbation, measuring baseline viability and orthogonal ferroptosis readouts before testing whether context adds beyond CYC1 and composition.",
-      "opponent": 160,
-      "outcome": "loss",
-      "reason": "The HCC question has a more direct experimental anchor in the reported CYC1 knockdown and IKE sensitivity, and its matched vehicle, perturbation, and ferroptosis readouts can distinguish biological response from baseline viability. The BBB proposal depends on several difficult spatial and orthotopic measurements before its central treatment-by-state effect is established.",
-      "target": 159,
-      "timestamp": "2026-12-04T22:33:52.537939+00:00"
-    },
-    {
-      "main_risk": "Available data may not identify localization effects under genuinely unseen perturbation and cellular-context shifts.",
-      "next_test": "Use existing paired abundance-localization data for replicate-level held-out perturbation/context tests against source-resampling, transport, and count-only baselines; advance to a prospective panel only if localization gains persist.",
-      "opponent": 87,
-      "outcome": "loss",
-      "reason": "The spatial virtual-cell problem has broader potential use and a clear falsifiable core: whether within-cell localization changes can be predicted separately from abundance and composition. It specifies leakage-resistant holdouts and strong baselines, while the BBB project carries substantial experimental risk in perfusion, drug imaging, and cross-model reproducibility.",
-      "target": 159,
-      "timestamp": "2026-12-04T22:33:52.537969+00:00"
-    },
-    {
-      "main_risk": "Cytosolic arrival may not reliably imply target engagement or a specific downstream response across cargo and cell contexts.",
-      "next_test": "Blind a small CPP-cargo panel and first compare the access assay with orthogonal cytosolic-delivery and membrane-integrity measures; include target engagement for pairs with confirmed access.",
-      "opponent": 140,
-      "outcome": "loss",
-      "reason": "Cytosolic access is a focused observability bottleneck with potential relevance across delivery systems, and it can be tested directly before building a broad prediction framework. The sonodynamic BBB idea requires a more demanding chain of spatial measurement, confounder control, and independent-model validation.",
-      "target": 159,
-      "timestamp": "2026-12-04T22:33:52.537977+00:00"
-    },
-    {
-      "main_risk": "Dynamic dose-duration effects may be specific to the tested resistance lineage and fail to transfer across independent models.",
-      "next_test": "Run a small replicated dose-duration pilot in independent naive and resistant melanoma models, hold out one schedule, and compare the dynamic model with an additive mixed-effects baseline on both transcriptional and viability outcomes.",
-      "opponent": 149,
-      "outcome": "loss",
-      "reason": "The melanoma question offers a tractable, prospective test of acute versus chronic response dynamics against explicit additive and trajectory baselines, with informative outcomes even if extrapolation fails. The BBB proposal's central effect requires complex spatial assays and multiple high-risk assumptions in orthotopic models.",
-      "target": 159,
-      "timestamp": "2026-12-04T22:33:52.537983+00:00"
-    },
-    {
-      "main_risk": "The reference diagnosis may incorporate hormonal or reproductive predictors, creating label leakage that makes incremental value appear stronger than it is.",
-      "next_test": "Audit outcome provenance with independent clinical reviewers, then test patient-level nested models against a clinical-only baseline in a multicenter cohort, using prespecified thresholds and external validation where available.",
-      "opponent": 73,
-      "outcome": "loss",
-      "reason": "PCOS triage has a more direct potential patient benefit and a cheaper early decision test: whether added measurements improve calibrated referral decisions beyond routine clinical variables. The glioblastoma proposal is biologically interesting but remains a demanding preclinical study without evidence of clinical utility.",
-      "target": 159,
-      "timestamp": "2026-12-04T22:33:52.537989+00:00"
-    },
-    {
       "main_risk": "Spatial context may add no reproducible response information beyond hypoxia, proliferation, composition, and baseline viability.",
       "next_test": "In a small donor-held-out HCC set, compare matched IKE and vehicle regional responses against frozen CYC1/state/composition baselines; continue only if spatial context adds consistent value.",
       "opponent": 87,
@@ -2699,6 +2654,51 @@
       "reason": "Both address clinically meaningful decisions and have explicit early tests, but each depends on access to data that is not established in the proposal. The taxane analysis needs an identifiable treatment interaction despite confounding; the imaging study needs matched photon-counting CT, MRI, and reference data to establish decision value beyond lesion detection.",
       "target": 181,
       "timestamp": "2026-12-28T01:17:41.190070+00:00"
+    },
+    {
+      "main_risk": "Exposure differences may chiefly reflect dose changes, drug interactions, disease burden, or patient fitness rather than an exposure effect.",
+      "next_test": "Harmonize exposure and outcome definitions in the development and independent cohorts, then test prespecified continuous exposure associations against clinical-only baselines.",
+      "opponent": 75,
+      "outcome": "win",
+      "reason": "The exposure–response question has a clearer biological anchor and could distinguish potentially correctable underexposure from resistance while accounting for recovery. The rectal-cancer proposal depends on reconstructing a complex pipeline, suitable proteomics, and an independent cohort before its clinical value can be assessed.",
+      "target": 180,
+      "timestamp": "2026-12-28T11:46:16.227090+00:00"
+    },
+    {
+      "main_risk": "The venetoclax exposure association may not persist after adjustment for treatment and patient factors.",
+      "next_test": "Check exposure, co-medication, dose-change, and endpoint comparability across cohorts before testing prespecified exposure associations.",
+      "opponent": 78,
+      "outcome": "win",
+      "reason": "The venetoclax question is narrower and has a concrete early analysis path. The airway proposal requires reproducible ultrasound and a consistently adjudicated endpoint across sites, while adding optional facial or voice modalities increases acquisition and validation demands.",
+      "target": 180,
+      "timestamp": "2026-12-28T11:46:16.227110+00:00"
+    },
+    {
+      "main_risk": "Sex-stratified response signals may disappear after adjustment for clinical composition and assay batch.",
+      "next_test": "Evaluate a locked, prespecified feature set in independent cohorts with patient- and site-level separation, comparing pooled and sex-interaction models with established baselines.",
+      "opponent": 104,
+      "outcome": "win",
+      "reason": "The venetoclax proposal specifies a treatment, exposure measure, and linked response and recovery outcomes. The checkpoint proposal spans tumor types and modalities, and its sex-related effects may be difficult to separate from cohort composition, treatment selection, and assay differences.",
+      "target": 180,
+      "timestamp": "2026-12-28T11:46:16.227120+00:00"
+    },
+    {
+      "main_risk": "A reproducible, clinically relevant independent genotype–drug dataset or model set may not be available.",
+      "next_test": "First verify independent model or patient-level data meet prespecified genotype, exposure, and response criteria; proceed to a blinded test only if they do.",
+      "opponent": 175,
+      "outcome": "win",
+      "reason": "The venetoclax problem has an existing retrospective observation and a defined cohort-level test. The sensitizer proposal depends on selecting a credible genotype–drug pair and reproducing it across independent models; the supplied example alone does not establish a competitive or clinically relevant opportunity.",
+      "target": 180,
+      "timestamp": "2026-12-28T11:46:16.227128+00:00"
+    },
+    {
+      "main_risk": "Differences among ARG2 interventions may be confounded by donor variation, culture history, or off-target drug effects.",
+      "next_test": "Run a small matched-donor factorial pilot with vehicle, inhibition, supplementation, and knockout controls under two oxygen conditions; assess reproducibility of target engagement and functional differences before model development.",
+      "opponent": 145,
+      "outcome": "loss",
+      "reason": "The ARG2 proposal offers a direct, controlled experiment that can distinguish intervention effects across oxygen and donor contexts, with useful mechanistic outcomes even if the virtual-cell model fails. The venetoclax proposal relies on harmonized observational cohorts and cannot by itself establish that changing exposure improves outcomes.",
+      "target": 180,
+      "timestamp": "2026-12-28T11:46:16.227134+00:00"
     }
   ],
   "k_factor": 24,
@@ -2747,9 +2747,9 @@
     },
     "104": {
       "draws": 1,
-      "games": 16,
-      "losses": 6,
-      "rating": 1532.57,
+      "games": 17,
+      "losses": 7,
+      "rating": 1521.42,
       "wins": 9
     },
     "105": {
@@ -3055,10 +3055,10 @@
     },
     "145": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 7,
-      "rating": 1531.93,
-      "wins": 10
+      "rating": 1545.55,
+      "wins": 11
     },
     "146": {
       "draws": 0,
@@ -3279,9 +3279,9 @@
     },
     "175": {
       "draws": 0,
-      "games": 13,
-      "losses": 5,
-      "rating": 1535.1,
+      "games": 14,
+      "losses": 6,
+      "rating": 1524.24,
       "wins": 8
     },
     "176": {
@@ -3321,10 +3321,10 @@
     },
     "180": {
       "draws": 0,
-      "games": 5,
-      "losses": 1,
-      "rating": 1533.56,
-      "wins": 4
+      "games": 10,
+      "losses": 2,
+      "rating": 1565.55,
+      "wins": 8
     },
     "181": {
       "draws": 1,
@@ -3762,9 +3762,9 @@
     },
     "75": {
       "draws": 0,
-      "games": 17,
-      "losses": 7,
-      "rating": 1533.33,
+      "games": 18,
+      "losses": 8,
+      "rating": 1521.34,
       "wins": 10
     },
     "76": {
@@ -3783,9 +3783,9 @@
     },
     "78": {
       "draws": 0,
-      "games": 25,
-      "losses": 11,
-      "rating": 1534.17,
+      "games": 26,
+      "losses": 12,
+      "rating": 1522.56,
       "wins": 14
     },
     "79": {
