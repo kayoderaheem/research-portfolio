@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Spatial context may add no reproducible response information beyond hypoxia, proliferation, composition, and baseline viability.",
-      "next_test": "In a small donor-held-out HCC set, compare matched IKE and vehicle regional responses against frozen CYC1/state/composition baselines; continue only if spatial context adds consistent value.",
-      "opponent": 87,
-      "outcome": "win",
-      "reason": "The HCC question has a concrete biological anchor and a direct perturbation test. B’s broader technology goal depends on successful extrapolation across both unseen perturbations and unseen cellular contexts, a stacked risk.",
-      "target": 160,
-      "timestamp": "2026-12-05T07:58:12.227903+00:00"
-    },
-    {
-      "main_risk": "The diagnostic endpoint may depend on candidate predictors, making apparent incremental value circular.",
-      "next_test": "Audit label provenance and referral thresholds, then run a locked patient-level nested comparison of clinical-only versus added-modality models, including calibration and net benefit.",
-      "opponent": 73,
-      "outcome": "loss",
-      "reason": "PCOS triage has a credible patient-facing decision and can be tested against clinical-only baselines using existing retrospective data before committing to a prospective program. The HCC project requires more specialized spatial and functional measurements for a narrower preclinical conclusion.",
-      "target": 160,
-      "timestamp": "2026-12-05T07:58:12.227923+00:00"
-    },
-    {
-      "main_risk": "Measured cytosolic arrival may not predict target engagement or response independently of trafficking and membrane damage.",
-      "next_test": "Blind a small CPP–cargo panel and compare CHAMP with orthogonal cytosolic-delivery, membrane-integrity, target-engagement, and response assays before fitting a predictive model.",
-      "opponent": 140,
-      "outcome": "loss",
-      "reason": "Cytosolic access is a concrete, measurable bottleneck with potential use across interventions and cell contexts; the proposal also separates delivery from membrane damage and allows a useful negative result. The HCC project is more disease-specific and requires several linked spatial and functional readouts.",
-      "target": 160,
-      "timestamp": "2026-12-05T07:58:12.227929+00:00"
-    },
-    {
-      "main_risk": "Dose and exposure-history effects may be specific to the tested cell-line or resistance history rather than transferable.",
-      "next_test": "First verify repeatability of acute and chronic assays, then hold out one dose-duration schedule and compare a simple additive time-dose model with the dynamic model.",
-      "opponent": 149,
-      "outcome": "loss",
-      "reason": "The melanoma proposal specifies a bounded dose-duration and resistance-context experiment with explicit simple baselines and phenotypic endpoints. The HCC proposal requires additional spatial profiling and donor-level replication to establish incremental context value.",
-      "target": 160,
-      "timestamp": "2026-12-05T07:58:12.227933+00:00"
-    },
-    {
-      "main_risk": "Spatial context may not explain response beyond CYC1, hypoxia, proliferation, composition, and baseline viability.",
-      "next_test": "Measure matched baseline and IKE/vehicle regional responses in a few independent HCC models and test whether a frozen context-aware predictor beats the strongest state/composition baseline.",
-      "opponent": 39,
-      "outcome": "win",
-      "reason": "The HCC question is tied to a specific, perturbable biological hypothesis and can distinguish context effects from cell-intrinsic state and composition. The composition-model proposal has broader potential, but its unseen-perturbation and unseen-context claims are less anchored to a particular biological effect.",
-      "target": 160,
-      "timestamp": "2026-12-05T07:58:12.227938+00:00"
-    },
-    {
       "main_risk": "The measured endothelial barrier state may not predict treatment-related delivery independently of perfusion and vascular abundance.",
       "next_test": "In a small replicated model set, test whether a prespecified endothelial-state score predicts regional drug accumulation beyond perfusion and vascular-density baselines.",
       "opponent": 124,
@@ -2699,6 +2654,51 @@
       "reason": "The ARG2 proposal offers a direct, controlled experiment that can distinguish intervention effects across oxygen and donor contexts, with useful mechanistic outcomes even if the virtual-cell model fails. The venetoclax proposal relies on harmonized observational cohorts and cannot by itself establish that changing exposure improves outcomes.",
       "target": 180,
       "timestamp": "2026-12-28T11:46:16.227134+00:00"
+    },
+    {
+      "main_risk": "The imaging advantage may disappear after protocol matching or fail to change treatment decisions.",
+      "next_test": "Run a blinded, patient-level reader study comparing matched routine CT, MRI, and photon-counting CT, recording decision changes and false-positive burden.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging question targets patient-level staging and treatment decisions, with a meaningful negative result if photon-counting CT adds no value. The taxane interaction is vulnerable to treatment-selection confounding that retrospective adjustment may not resolve.",
+      "target": 181,
+      "timestamp": "2026-12-28T22:37:48.528434+00:00"
+    },
+    {
+      "main_risk": "Measured cell-state shifts may not distinguish intervention effects from sampling noise and context-specific state definitions.",
+      "next_test": "Check replicate-level composition signal and baseline predictability across donors and held-out perturbations before committing to prospective model comparisons.",
+      "opponent": 39,
+      "outcome": "loss",
+      "reason": "Predicting perturbation-driven composition changes could yield broadly useful biological insight, and the proposal names donor- and target-held-out tests plus strong compositional baselines. The taxane study is clinically focused but its central treatment interaction may be non-identifiable under confounding or limited regimen overlap.",
+      "target": 181,
+      "timestamp": "2026-12-28T22:37:48.528456+00:00"
+    },
+    {
+      "main_risk": "Independent cohorts may lack sufficient taxane/non-taxane overlap to estimate the score-by-regimen interaction credibly.",
+      "next_test": "Audit independent cohorts for regimen overlap, covariate balance, and locked-score availability before estimating the prespecified interaction.",
+      "opponent": 116,
+      "outcome": "win",
+      "reason": "The taxane question builds on an existing score and multi-cohort analysis, offering a relatively direct early test of a clinically relevant treatment-selection claim. The niche proposal depends on scarce pretreatment and paired biopsies, small patient numbers, and reproducibility beyond disease severity or sampling effects.",
+      "target": 181,
+      "timestamp": "2026-12-28T22:37:48.528463+00:00"
+    },
+    {
+      "main_risk": "The planned measurements and perturbations may not isolate cooperative chromatin effects from feedback or assay scaling.",
+      "next_test": "Test a prespecified held-out perturbation pair with biological replicates and proximal chromatin/COMPASS readouts against an additive baseline.",
+      "opponent": 98,
+      "outcome": "loss",
+      "reason": "The histone-perturbation question tests a specific mechanistic interaction with controlled perturbations and an additive baseline, so even failed prediction can clarify what is identifiable. The taxane proposal has greater clinical reach but faces substantial confounding in its central retrospective comparison.",
+      "target": 181,
+      "timestamp": "2026-12-28T22:37:48.528467+00:00"
+    },
+    {
+      "main_risk": "Treatment allocation confounding may explain any apparent taxane-by-score interaction.",
+      "next_test": "Screen independent cohorts for regimen overlap and covariate balance, then estimate the locked interaction with clinical-only and score-only baselines.",
+      "opponent": 40,
+      "outcome": "win",
+      "reason": "The taxane study can first establish whether existing independent data support a treatment-specific effect, with a clear stop decision if overlap or confounding makes it untestable. The combination-screening proposal requires extensive dose matrices and validation in unseen donor-derived contexts before its model’s clinical relevance is clear.",
+      "target": 181,
+      "timestamp": "2026-12-28T22:37:48.528472+00:00"
     }
   ],
   "k_factor": 24,
@@ -2838,9 +2838,9 @@
     },
     "116": {
       "draws": 0,
-      "games": 13,
-      "losses": 7,
-      "rating": 1484.2,
+      "games": 14,
+      "losses": 8,
+      "rating": 1471.56,
       "wins": 6
     },
     "117": {
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 1,
-      "games": 16,
+      "games": 17,
       "losses": 8,
-      "rating": 1484.61,
-      "wins": 7
+      "rating": 1496.77,
+      "wins": 8
     },
     "134": {
       "draws": 0,
@@ -3328,10 +3328,10 @@
     },
     "181": {
       "draws": 1,
-      "games": 6,
-      "losses": 3,
-      "rating": 1489.33,
-      "wins": 2
+      "games": 11,
+      "losses": 6,
+      "rating": 1479.06,
+      "wins": 4
     },
     "19": {
       "draws": 0,
@@ -3482,10 +3482,10 @@
     },
     "39": {
       "draws": 0,
-      "games": 36,
+      "games": 37,
       "losses": 18,
-      "rating": 1494.38,
-      "wins": 18
+      "rating": 1505.79,
+      "wins": 19
     },
     "4": {
       "draws": 1,
@@ -3496,9 +3496,9 @@
     },
     "40": {
       "draws": 1,
-      "games": 39,
-      "losses": 20,
-      "rating": 1481.22,
+      "games": 40,
+      "losses": 21,
+      "rating": 1468.71,
       "wins": 18
     },
     "41": {
@@ -3937,10 +3937,10 @@
     },
     "98": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 11,
-      "rating": 1482.67,
-      "wins": 9
+      "rating": 1494.52,
+      "wins": 10
     },
     "99": {
       "draws": 0,
