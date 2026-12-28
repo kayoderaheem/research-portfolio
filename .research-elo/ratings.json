@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "No compatible independent patient cohort may be available to validate the response signal.",
-      "next_test": "Audit patient-level outcome links, sample size, and independent-cohort availability before any model development.",
-      "opponent": 39,
-      "outcome": "win",
-      "reason": "The atopic-dermatitis question is anchored to a described baseline tissue dataset and tests a clear clinical comparison against clinical and composition-only baselines. The composition-counterfactual project has broader technology potential, but depends on several demanding assumptions about state definitions, unseen perturbations, and cross-context prediction.",
-      "target": 158,
-      "timestamp": "2026-12-04T14:59:00.426985+00:00"
-    },
-    {
-      "main_risk": "The DCM cohort may lack sufficient independent-site events for reliable calibration and net-benefit assessment.",
-      "next_test": "Check available DCM cohort counts, event rates, modality completeness, and held-out-site feasibility before modeling.",
-      "opponent": 132,
-      "outcome": "win",
-      "reason": "The atopic-dermatitis proposal has a described baseline dataset and a relatively early feasibility audit. The DCM question has greater potential decision impact, but depends on access to multi-site cohorts with enough adjudicated arrhythmic outcomes and comparable CMR and genetic data; that access is not established in the proposal.",
-      "target": 158,
-      "timestamp": "2026-12-04T14:59:00.427008+00:00"
-    },
-    {
-      "main_risk": "The atopic tissue signal may not add reproducible information beyond severity and cell composition in an independent cohort.",
-      "next_test": "Audit the atopic cohort metadata and confirm compatible independent validation data before feature selection.",
-      "opponent": 131,
-      "outcome": "win",
-      "reason": "The atopic-dermatitis question starts from a described tissue dataset and has a prespecified test of incremental value. The tarsal-tunnel proposal has a useful clinical aim, but its reference standard is difficult to define without circularity, and the proposed pathway still needs external validation and evidence of management relevance.",
-      "target": 158,
-      "timestamp": "2026-12-04T14:59:00.427018+00:00"
-    },
-    {
-      "main_risk": "Observed intervention differences may reflect donor variation or off-target effects rather than a direct ARG2 mechanism.",
-      "next_test": "Run a small matched-donor oxygen-by-intervention pilot with ARG2 activity and orthogonal functional readouts.",
-      "opponent": 145,
-      "outcome": "loss",
-      "reason": "The ARG2 question offers a controlled factorial experiment with a six-week readout and informative outcomes even if the favored mechanism fails. The atopic-dermatitis project has clinical potential, but external-cohort access and a reproducible incremental biomarker signal remain uncertain.",
-      "target": 158,
-      "timestamp": "2026-12-04T14:59:00.427025+00:00"
-    },
-    {
-      "main_risk": "The measured time-resolved modalities may not identify distinct kinetic states reliably across biological replicates.",
-      "next_test": "Pilot a dense time course for one initiation and one pause-turnover perturbation, and assess replicate-aware parameter recovery before expanding.",
-      "opponent": 91,
-      "outcome": "loss",
-      "reason": "The kinetic-identifiability question targets a general mechanistic problem, is grounded in a specific observation, and proposes a time-resolved test that can falsify the core claim. The atopic-dermatitis project is clinically relevant but depends on external cohort compatibility and incremental prediction beyond clinical and composition baselines.",
-      "target": 158,
-      "timestamp": "2026-12-04T14:59:00.427032+00:00"
-    },
-    {
       "main_risk": "Spatial context adds no reproducible response information beyond hypoxia, proliferation, and composition.",
       "next_test": "In a small donor-level HCC pilot, compare matched IKE and vehicle responses with and without CYC1 perturbation, measuring baseline viability and orthogonal ferroptosis readouts before testing whether context adds beyond CYC1 and composition.",
       "opponent": 160,
@@ -2699,6 +2654,51 @@
       "reason": "The AML proposal has an observed exposure–response signal and an explicit independent-cohort test. The dupilumab proposal depends on compatible patient-level outcomes and an independent cohort that the supplied evidence does not establish.",
       "target": 180,
       "timestamp": "2026-12-27T19:51:35.515332+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-arrival measurements may not predict target engagement or downstream perturbation response.",
+      "next_test": "Blindly measure cytosolic arrival, membrane integrity, target engagement, and response for a small CPP–cargo panel; compare delivery-aware predictions with exposure and sequence baselines.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a directly measurable biological bottleneck, and the proposed matched delivery, damage, and response assays can distinguish useful explanations even if prediction gains fail. The taxane question has clinical relevance but hinges on treatment overlap and confounding that may make its interaction unidentifiable.",
+      "target": 181,
+      "timestamp": "2026-12-28T01:17:41.190035+00:00"
+    },
+    {
+      "main_risk": "Available cohorts may lack enough treatment overlap to separate a taxane-specific interaction from treatment-selection confounding.",
+      "next_test": "Audit independent-cohort regimen overlap, covariate balance, endpoint compatibility, and locked-score availability before estimating any interaction.",
+      "opponent": 148,
+      "outcome": "loss",
+      "reason": "The taxane-specificity question is tightly anchored to a score with reported external-cohort signal and has a clear early cohort-feasibility test. The NGLY1 project offers mechanistic potential, but combining context transfer, developmental effects, inflammation, and RUNX1 perturbation creates a broader, more experimentally demanding six-month commitment.",
+      "target": 181,
+      "timestamp": "2026-12-28T01:17:41.190055+00:00"
+    },
+    {
+      "main_risk": "Retrospective regimen selection may explain an apparent score-by-taxane interaction.",
+      "next_test": "Check regimen overlap and confounder availability in an independent cohort, then estimate the prespecified interaction against clinical and score-only baselines.",
+      "opponent": 67,
+      "outcome": "win",
+      "reason": "The taxane project asks a focused, clinically consequential question and can first establish whether the required comparison is identifiable. The neuroblastoma niche hypothesis requires suitable longitudinal, spatially resolved patient specimens and evidence that the niche precedes a reproducible transition, with several high-risk assumptions before a result can transport.",
+      "target": 181,
+      "timestamp": "2026-12-28T01:17:41.190061+00:00"
+    },
+    {
+      "main_risk": "The taxane score may reflect general prognosis or chemosensitivity rather than differential taxane benefit.",
+      "next_test": "Audit independent cohorts for patient-level regimen or exposure data, compatible outcomes, and treatment overlap before locking and testing the score interaction.",
+      "opponent": 158,
+      "outcome": "win",
+      "reason": "The taxane idea builds on a reported external signal and tests a distinct, potentially treatment-informing claim. The dupilumab idea has a baseline cohort record but no established predictive signature, and its independent-cohort availability and endpoint compatibility are uncertain.",
+      "target": 181,
+      "timestamp": "2026-12-28T01:17:41.190065+00:00"
+    },
+    {
+      "main_risk": "For the taxane idea, treatment selection may invalidate the interaction; for imaging, protocol or reference differences may create the apparent benefit.",
+      "next_test": "For each project, perform a rapid data-access and feasibility audit: verify regimen overlap and covariates for the taxane study, and matched modality, reference, and treatment-decision data for the imaging study; proceed only with the project whose comparison is identifiable.",
+      "opponent": 133,
+      "outcome": "draw",
+      "reason": "Both address clinically meaningful decisions and have explicit early tests, but each depends on access to data that is not established in the proposal. The taxane analysis needs an identifiable treatment interaction despite confounding; the imaging study needs matched photon-counting CT, MRI, and reference data to establish decision value beyond lesion detection.",
+      "target": 181,
+      "timestamp": "2026-12-28T01:17:41.190070+00:00"
     }
   ],
   "k_factor": 24,
@@ -2970,10 +2970,10 @@
       "wins": 9
     },
     "133": {
-      "draws": 0,
-      "games": 15,
+      "draws": 1,
+      "games": 16,
       "losses": 8,
-      "rating": 1484.43,
+      "rating": 1484.61,
       "wins": 7
     },
     "134": {
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 29,
+      "games": 30,
       "losses": 15,
-      "rating": 1487.92,
-      "wins": 14
+      "rating": 1499.92,
+      "wins": 15
     },
     "141": {
       "draws": 1,
@@ -3076,10 +3076,10 @@
     },
     "148": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 9,
-      "rating": 1489.81,
-      "wins": 8
+      "rating": 1501.33,
+      "wins": 9
     },
     "149": {
       "draws": 0,
@@ -3153,9 +3153,9 @@
     },
     "158": {
       "draws": 0,
-      "games": 15,
-      "losses": 8,
-      "rating": 1485.38,
+      "games": 16,
+      "losses": 9,
+      "rating": 1473.1,
       "wins": 7
     },
     "159": {
@@ -3327,11 +3327,11 @@
       "wins": 4
     },
     "181": {
-      "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
-      "wins": 0
+      "draws": 1,
+      "games": 6,
+      "losses": 3,
+      "rating": 1489.33,
+      "wins": 2
     },
     "19": {
       "draws": 0,
@@ -3699,9 +3699,9 @@
     },
     "67": {
       "draws": 0,
-      "games": 21,
-      "losses": 11,
-      "rating": 1486.1,
+      "games": 22,
+      "losses": 12,
+      "rating": 1473.35,
       "wins": 10
     },
     "68": {
