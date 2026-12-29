@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Paired measurements may not contain enough information to predict localization changes in a genuinely unseen perturbation and cellular context.",
-      "next_test": "Evaluate a preregistered perturbation-and-context holdout in existing paired datasets, separating localization from abundance and composition errors; proceed to a new panel only if the result beats source-resampling and transport baselines.",
-      "opponent": 87,
-      "outcome": "loss",
-      "reason": "The identifiability of within-cell spatial responses could yield reusable insight across perturbations and contexts, and the proposal specifies strong baselines and leakage-resistant tests. Its scope is ambitious, but it has a clear falsification path that could still establish where extrapolation fails.",
-      "target": 160,
-      "timestamp": "2026-12-06T00:12:33.460065+00:00"
-    },
-    {
-      "main_risk": "Measured state-abundance shifts may be too noisy or annotation-dependent to identify reproducible perturbation effects.",
-      "next_test": "Use replicated existing perturbation data with donor- and target-held-out evaluation to test whether composition shifts exceed sampling noise and beat the prespecified simple baselines before generating a prospective panel.",
-      "opponent": 39,
-      "outcome": "loss",
-      "reason": "Predicting perturbation-driven composition changes has broad experimental value, and the proposal directly compares against compositional, expression-first, retrieval, and null baselines. It offers useful outcomes even if the preferred model fails, including evidence about state-definition stability and limits to extrapolation.",
-      "target": 160,
-      "timestamp": "2026-12-06T00:12:33.460083+00:00"
-    },
-    {
-      "main_risk": "Spatial context may add no independent signal once hypoxia, proliferation, composition, and baseline viability are controlled.",
-      "next_test": "In a small donor-diverse set of HCC models, compare matched vehicle and IKE regional readouts against the strongest state/composition baseline, keeping donors separated and checking orthogonal ferroptosis measures.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "The HCC proposal has a narrower, more actionable six-month anchor: test whether spatial context adds information beyond CYC1, hypoxia, proliferation, and composition. The mutation-engagement proposal has greater potential clinical reach, but its broad variant-and-drug scope and progression from engagement to response to acquired resistance create a longer, riskier chain.",
-      "target": 160,
-      "timestamp": "2026-12-06T00:12:33.460089+00:00"
-    },
-    {
-      "main_risk": "Matched platinum exposure and radiation in patient-derived models may not preserve the clinically relevant difference between the drugs.",
-      "next_test": "Run a small repeatability study of matched radiation-only, platinum-only, and combination arms, measuring post-treatment regrowth before committing to the independent clinical-cohort analysis.",
-      "opponent": 154,
-      "outcome": "loss",
-      "reason": "The cervical-cancer question isolates a clinically consequential distinction—tumor-intrinsic radiosensitization versus treatment delivery—with a paired experiment and explicit monotherapy controls. The HCC proposal adds a harder spatial-prediction task and several linked biological assumptions before its result can be interpreted.",
-      "target": 160,
-      "timestamp": "2026-12-06T00:12:33.460094+00:00"
-    },
-    {
-      "main_risk": "Spatial context may not improve prediction beyond malignant-cell state and cell composition across independent HCC models.",
-      "next_test": "Test blinded regional IKE response in available HCC models and determine whether spatial context adds donor-held-out predictive value over CYC1, hypoxia, proliferation, composition, and baseline viability.",
-      "opponent": 155,
-      "outcome": "win",
-      "reason": "The HCC proposal has a more bounded early mechanistic test and an explicit donor-level comparison against state and composition baselines. The organoid proposal has clearer potential patient value, but depends on sufficient regimen-matched samples, assay transport, and an underrepresented external population; its initial repeatability test cannot establish clinical value within six months.",
-      "target": 160,
-      "timestamp": "2026-12-06T00:12:33.460098+00:00"
-    },
-    {
       "main_risk": "Whether spatial features add reproducible information beyond tumor composition and clinical covariates in available patient cohorts.",
       "next_test": "Audit existing pretreatment tissue, response, and covariate data; then test a prespecified spatial feature against the composition-plus-clinical baseline with patient-level held-out validation.",
       "opponent": 121,
@@ -2699,6 +2654,51 @@
       "reason": "Issue 180 has an existing patient-cohort signal and a relatively early analysis that could support continuing, refining, or stopping. Issue 91 has potentially broad discovery value, but depends on costly time-resolved experiments and successful identification of distinct kinetic states before its transferability can be assessed.",
       "target": 180,
       "timestamp": "2026-12-29T07:19:45.190091+00:00"
+    },
+    {
+      "main_risk": "Independent cohorts may lack enough treatment overlap to estimate the score-by-taxane interaction credibly.",
+      "next_test": "Audit regimen overlap, covariate balance, and score availability in candidate independent cohorts before fitting any outcome model.",
+      "opponent": 137,
+      "outcome": "win",
+      "reason": "The taxane-specific question builds on an existing expression score and can yield a useful result even if it proves to be a general chemosensitivity marker. Autonomic monitoring has substantial measurement and confounding risks before its decision value is clear.",
+      "target": 181,
+      "timestamp": "2026-12-29T17:22:02.924938+00:00"
+    },
+    {
+      "main_risk": "The HEV–TLS atlas may already have linked pretreatment tissue and response data that make its spatial hypothesis substantially more testable than described.",
+      "next_test": "For A, check whether an independent cohort has adequate taxane and non-taxane overlap and can support a locked interaction test.",
+      "opponent": 118,
+      "outcome": "loss",
+      "reason": "The taxane question has a clearer near-term path from existing score evidence to an independent, clinically relevant test. The HEV–TLS idea could reveal valuable biology, but its response-linked data and transportable spatial measurements are less established in the proposal.",
+      "target": 181,
+      "timestamp": "2026-12-29T17:22:02.924958+00:00"
+    },
+    {
+      "main_risk": "Confounding by treatment selection could make A’s retrospective regimen interaction uninterpretable.",
+      "next_test": "Audit independent-cohort regimen overlap and covariate balance for A; stop if the interaction is not identifiable.",
+      "opponent": 165,
+      "outcome": "win",
+      "reason": "Both proposals need independent validation, but A starts from a score with reported external performance and has a shorter discriminating test. B requires adequate longitudinal follow-up and must show that MRI adds value without defining the outcome from the same imaging signals.",
+      "target": 181,
+      "timestamp": "2026-12-29T17:22:02.924965+00:00"
+    },
+    {
+      "main_risk": "The proposed independent clinical cohorts may not contain enough regimen variation to test A’s central interaction.",
+      "next_test": "Check A’s independent-cohort overlap and locked-score availability before outcome analysis.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "A asks a focused question using an existing score and can distinguish treatment-specific from general response with a relatively early cohort audit. B has broader discovery potential, but linking replicate recurrence to causal resistance, actionable alternatives, and patient-level transport requires several risky steps.",
+      "target": 181,
+      "timestamp": "2026-12-29T17:22:02.924969+00:00"
+    },
+    {
+      "main_risk": "A’s apparent score performance may reflect prognosis or subtype rather than a taxane-specific effect, compounded by treatment-selection confounding.",
+      "next_test": "Test the prespecified score-by-regimen interaction in an eligible independent cohort against clinical-only and score-only baselines, with patient-level validation.",
+      "opponent": 113,
+      "outcome": "win",
+      "reason": "A has a more direct, early test and a stronger stated evidence base for a six-month investment. B’s biological question is important, but matched longitudinal samples, pre-progression detection, cross-patient reproducibility, and external validation create a longer chain of assumptions.",
+      "target": 181,
+      "timestamp": "2026-12-29T17:22:02.924973+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 18,
-      "losses": 10,
-      "rating": 1477.6,
+      "games": 19,
+      "losses": 11,
+      "rating": 1466.05,
       "wins": 8
     },
     "107": {
@@ -2817,9 +2817,9 @@
     },
     "113": {
       "draws": 0,
-      "games": 18,
-      "losses": 10,
-      "rating": 1480.6,
+      "games": 19,
+      "losses": 11,
+      "rating": 1469.34,
       "wins": 8
     },
     "114": {
@@ -2852,10 +2852,10 @@
     },
     "118": {
       "draws": 0,
-      "games": 20,
+      "games": 21,
       "losses": 11,
-      "rating": 1478.43,
-      "wins": 9
+      "rating": 1490.87,
+      "wins": 10
     },
     "119": {
       "draws": 0,
@@ -2999,9 +2999,9 @@
     },
     "137": {
       "draws": 0,
-      "games": 14,
-      "losses": 8,
-      "rating": 1479.58,
+      "games": 15,
+      "losses": 9,
+      "rating": 1467.56,
       "wins": 6
     },
     "138": {
@@ -3202,9 +3202,9 @@
     },
     "165": {
       "draws": 0,
-      "games": 12,
-      "losses": 7,
-      "rating": 1478.2,
+      "games": 13,
+      "losses": 8,
+      "rating": 1466.22,
       "wins": 5
     },
     "166": {
@@ -3328,10 +3328,10 @@
     },
     "181": {
       "draws": 1,
-      "games": 11,
-      "losses": 6,
-      "rating": 1479.06,
-      "wins": 4
+      "games": 16,
+      "losses": 7,
+      "rating": 1513.43,
+      "wins": 8
     },
     "19": {
       "draws": 0,
