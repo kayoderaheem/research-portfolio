@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Whether spatial features add reproducible information beyond tumor composition and clinical covariates in available patient cohorts.",
-      "next_test": "Audit existing pretreatment tissue, response, and covariate data; then test a prespecified spatial feature against the composition-plus-clinical baseline with patient-level held-out validation.",
-      "opponent": 121,
-      "outcome": "loss",
-      "reason": "The pretreatment spatial-response question has greater potential clinical value and a credible route to an early retrospective test using the cited longitudinal resource. Its patient-level comparison against composition and clinical baselines can distinguish biological context from a merely richer predictor.",
-      "target": 156,
-      "timestamp": "2026-12-06T07:44:51.175227+00:00"
-    },
-    {
-      "main_risk": "Whether the spatial interface contributes signal beyond tumor-intrinsic expression and immune-cell abundance.",
-      "next_test": "In a small cohort with response data, measure the interface on replicate sections and compare it with expression, CD8, and randomized-label baselines using patient-level splits.",
-      "opponent": 61,
-      "outcome": "loss",
-      "reason": "The TNBC question tests whether a mechanistically motivated immune-competence interface adds patient-level value beyond expression and CD8 abundance, with orthogonal imaging and explicit spatial controls. That could clarify whether the biology is spatially actionable, not just improve an assay workflow.",
-      "target": 156,
-      "timestamp": "2026-12-06T07:44:51.175251+00:00"
-    },
-    {
-      "main_risk": "Whether the difficult-airway endpoint can be adjudicated consistently and independently of clinician actions influenced by the assessment.",
-      "next_test": "Blindly adjudicate a pilot set of procedure records and repeat ultrasound scans across operators before modeling; proceed only if endpoint agreement and scan reproducibility are adequate.",
-      "opponent": 78,
-      "outcome": "loss",
-      "reason": "Airway risk stratification has direct clinical stakes and broad potential use; the proposed clinical-plus-ultrasound comparison can test decision value without assuming that every added modality helps. The specimen-handling project has a more indirect path from assay reliability to patient benefit.",
-      "target": 156,
-      "timestamp": "2026-12-06T07:44:51.175261+00:00"
-    },
-    {
-      "main_risk": "Whether delayed handling changes drug rankings reproducibly rather than causing nonspecific tissue damage or culture failure.",
-      "next_test": "Split matched specimens across immediate and delayed conditions, measure tissue integrity and stress markers, and compare within-patient drug-ranking concordance before expanding the workflow.",
-      "opponent": 145,
-      "outcome": "loss",
-      "reason": "The handling question is a more contained, direct test of whether a controllable pre-analytic condition changes functional drug rankings. The ARG2 proposal requires separating multiple interventions and donor effects while also validating a model’s counterfactual predictions, creating more long-readout assumptions for six months.",
-      "target": 156,
-      "timestamp": "2026-12-06T07:44:51.175268+00:00"
-    },
-    {
-      "main_risk": "Whether nascent RNA and polymerase-occupancy measurements identify transferable kinetic states rather than perturbation- or timing-specific signatures.",
-      "next_test": "Run a replicate-aware early time course for one initiation and one pause-turnover perturbation, freeze one perturbation for testing, and compare kinetic parameter recovery and predictions with simple baselines and an orthogonal pause-duration assay.",
-      "opponent": 91,
-      "outcome": "loss",
-      "reason": "Kinetic identifiability addresses a general causal-inference problem in transcription, and the proposed acute time course can test it against simpler models and held-out perturbations. Even a negative model result could establish what the measurements can or cannot identify; the handling project has narrower scientific reach.",
-      "target": 156,
-      "timestamp": "2026-12-06T07:44:51.175275+00:00"
-    },
-    {
       "main_risk": "AURKA or condensate measurements may not predict incremental benefit from dual inhibition once drug exposure and nonspecific toxicity are controlled.",
       "next_test": "In a small independent-model panel, measure early AURKA activity and condensate changes alongside matched single-agent and dual-treatment responses, with a genetic AURKA perturbation control.",
       "opponent": 152,
@@ -2699,6 +2654,51 @@
       "reason": "A has a more direct, early test and a stronger stated evidence base for a six-month investment. B’s biological question is important, but matched longitudinal samples, pre-progression detection, cross-patient reproducibility, and external validation create a longer chain of assumptions.",
       "target": 181,
       "timestamp": "2026-12-29T17:22:02.924973+00:00"
+    },
+    {
+      "main_risk": "Baseline endothelial state may not predict incremental delivery once perfusion and vascular density are accounted for.",
+      "next_test": "Run a small replicated orthotopic-model comparison of pretreatment barrier-state scores and regional drug accumulation in treated versus chemotherapy-only controls, with perfusion and vascular density measured.",
+      "opponent": 53,
+      "outcome": "win",
+      "reason": "The BBB proposal asks a focused, intervention-linked biological question and its early experiment can distinguish barrier-state effects from perfusion and vascular abundance. The bladder proposal has plausible clinical relevance, but serial heterogeneity may be difficult to measure reproducibly and cohort access is not established.",
+      "target": 159,
+      "timestamp": "2026-12-29T23:45:39.037516+00:00"
+    },
+    {
+      "main_risk": "Spatial relationships may not be sufficiently reproducible across patients to add response information beyond composition and clinical covariates.",
+      "next_test": "On patient-level splits, test a small prespecified architecture feature set against composition and clinical baselines in an independent cohort, including calibration and spatial negative controls.",
+      "opponent": 66,
+      "outcome": "win",
+      "reason": "The architecture proposal builds on a described large spatial dataset and targets a reusable question: whether spatial relationships add transportable information beyond composition. The sonodynamic proposal is more mechanistically focused, but depends on several unverified assay and model assumptions before its proposed predictor can be tested.",
+      "target": 159,
+      "timestamp": "2026-12-29T23:45:39.037535+00:00"
+    },
+    {
+      "main_risk": "The apparent barrier-state association may be explained by perfusion or vascular abundance rather than barrier stability.",
+      "next_test": "Measure pretreatment endothelial state, perfusion, vascular density, and regional drug accumulation in a small replicated treated-versus-control orthotopic study.",
+      "opponent": 106,
+      "outcome": "win",
+      "reason": "The sonodynamic proposal has a bounded treatment-by-tissue-context question and an early experiment that can directly test its central claim. The resistance proposal spans experimental evolution, causal mechanism, salvage therapy, and patient-cohort transport; its proposed replicate count may not support reliable recurrence or prediction estimates.",
+      "target": 159,
+      "timestamp": "2026-12-29T23:45:39.037542+00:00"
+    },
+    {
+      "main_risk": "The longitudinal cognitive endpoint may not establish that mixed pathology is clinically consequential, or MRI may only duplicate disease-severity information.",
+      "next_test": "First audit independent-cohort completeness and follow-up, then compare locked clinical-plus-PET and clinical-plus-PET-plus-WMH models using participant-level held-out predictions.",
+      "opponent": 165,
+      "outcome": "loss",
+      "reason": "The MRI proposal describes prior work in two independent cohorts and offers a relatively direct, patient-level test of whether MRI adds calibrated research-stratification value beyond PET and clinical variables. The sonodynamic project has greater experimental and measurement burden and more high-risk assumptions.",
+      "target": 159,
+      "timestamp": "2026-12-29T23:45:39.037546+00:00"
+    },
+    {
+      "main_risk": "Apparent transitions may reflect differential survival, proliferation, or technical mapping rather than true state changes reproducible across patients.",
+      "next_test": "Test a small, prespecified panel of transition scores in paired patient tumors, keeping patients as the independent unit and checking whether signals persist after cell-cycle, viability, and batch controls.",
+      "opponent": 117,
+      "outcome": "loss",
+      "reason": "The gastric-cancer proposal is anchored in an identified Perturb-seq resource and asks a general discovery question about patient-level reproducibility of treatment-induced states, with useful context-specific outcomes if a universal transition fails. The sonodynamic proposal is more narrowly intervention-specific and carries substantial assay and model risks.",
+      "target": 159,
+      "timestamp": "2026-12-29T23:45:39.037550+00:00"
     }
   ],
   "k_factor": 24,
@@ -2761,9 +2761,9 @@
     },
     "106": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1466.05,
+      "games": 20,
+      "losses": 12,
+      "rating": 1454.86,
       "wins": 8
     },
     "107": {
@@ -2845,10 +2845,10 @@
     },
     "117": {
       "draws": 0,
-      "games": 23,
+      "games": 24,
       "losses": 13,
-      "rating": 1465.51,
-      "wins": 10
+      "rating": 1478.27,
+      "wins": 11
     },
     "118": {
       "draws": 0,
@@ -3160,10 +3160,10 @@
     },
     "159": {
       "draws": 0,
-      "games": 11,
-      "losses": 7,
-      "rating": 1465.9,
-      "wins": 4
+      "games": 16,
+      "losses": 9,
+      "rating": 1474.73,
+      "wins": 7
     },
     "160": {
       "draws": 0,
@@ -3202,10 +3202,10 @@
     },
     "165": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 8,
-      "rating": 1466.22,
-      "wins": 5
+      "rating": 1479.41,
+      "wins": 6
     },
     "166": {
       "draws": 0,
@@ -3594,9 +3594,9 @@
     },
     "53": {
       "draws": 0,
-      "games": 21,
-      "losses": 12,
-      "rating": 1465.89,
+      "games": 22,
+      "losses": 13,
+      "rating": 1453.89,
       "wins": 9
     },
     "54": {
@@ -3692,9 +3692,9 @@
     },
     "66": {
       "draws": 0,
-      "games": 31,
-      "losses": 17,
-      "rating": 1465.93,
+      "games": 32,
+      "losses": 18,
+      "rating": 1454.34,
       "wins": 14
     },
     "67": {
