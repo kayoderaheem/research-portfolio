@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "The measured endothelial barrier state may not predict treatment-related delivery independently of perfusion and vascular abundance.",
-      "next_test": "In a small replicated model set, test whether a prespecified endothelial-state score predicts regional drug accumulation beyond perfusion and vascular-density baselines.",
-      "opponent": 124,
-      "outcome": "win",
-      "reason": "159 has a narrower mechanistic question and an eight-week test that can directly separate barrier-state effects from perfusion and vascular abundance. 124 has greater potential clinical reach, but depends on access to large, harmonized, patient-matched cohorts and several molecular layers before decision value can be assessed.",
-      "target": 159,
-      "timestamp": "2026-12-05T18:07:33.973300+00:00"
-    },
-    {
-      "main_risk": "The apparent barrier-state association may be driven by perfusion or vascular abundance rather than endothelial state.",
-      "next_test": "Measure baseline endothelial state, perfusion, vascular density, and regional drug accumulation in a small replicated treatment-versus-control experiment.",
-      "opponent": 79,
-      "outcome": "win",
-      "reason": "159 offers a bounded preclinical question with a direct early experiment. 79 combines longitudinal multimodal prediction with treatment-benefit inference, which requires resolving treatment confounding and several assay and timing assumptions before a useful result is likely.",
-      "target": 159,
-      "timestamp": "2026-12-05T18:07:33.973316+00:00"
-    },
-    {
-      "main_risk": "The SPDEF-by-stress interaction may not be reproducible beyond nonspecific injury or batch effects.",
-      "next_test": "Run a small, mouse-level factorial pilot across genotype and stress dose, checking the interaction against an additive baseline and one orthogonal barrier readout.",
-      "opponent": 146,
-      "outcome": "loss",
-      "reason": "146 is a tractable factorial genotype-by-stress problem with a defined intermediate-dose holdout and orthogonal readouts. 159 may have broader translational relevance, but depends on more demanding spatial measurements and multiple high-risk assumptions about state persistence and cross-model reproducibility.",
-      "target": 159,
-      "timestamp": "2026-12-05T18:07:33.973323+00:00"
-    },
-    {
-      "main_risk": "The endothelial-state signal may add no predictive information beyond perfusion and vascular abundance.",
-      "next_test": "Test the prespecified endothelial score against regional drug delivery in a small replicated model experiment, adjusting for perfusion and vascular density.",
-      "opponent": 74,
-      "outcome": "win",
-      "reason": "159 has a more immediate, bounded experimental readout. 74's clinical value depends first on defining an independent neonatal follow-up endpoint and obtaining paired samples with sufficient follow-up across sites; those dependencies make a six-month decision less direct.",
-      "target": 159,
-      "timestamp": "2026-12-05T18:07:33.973327+00:00"
-    },
-    {
-      "main_risk": "Baseline endothelial barrier state may not persist or predict the incremental delivery response after modulation.",
-      "next_test": "In a replicated pilot, compare baseline state with regional drug accumulation after modulation and control treatment, including perfusion and vascular-density baselines.",
-      "opponent": 143,
-      "outcome": "win",
-      "reason": "159 has a specific biological contrast and an early test tied to a treatment-relevant outcome. 143 spans distinct chromatin contexts and perturbation classes, making its transfer claim harder to interpret and increasing the risk that results depend on a forced virtual-cell setup.",
-      "target": 159,
-      "timestamp": "2026-12-05T18:07:33.973331+00:00"
-    },
-    {
       "main_risk": "Paired measurements may not contain enough information to predict localization changes in a genuinely unseen perturbation and cellular context.",
       "next_test": "Evaluate a preregistered perturbation-and-context holdout in existing paired datasets, separating localization from abundance and composition errors; proceed to a new panel only if the result beats source-resampling and transport baselines.",
       "opponent": 87,
@@ -2699,6 +2654,51 @@
       "reason": "The taxane study can first establish whether existing independent data support a treatment-specific effect, with a clear stop decision if overlap or confounding makes it untestable. The combination-screening proposal requires extensive dose matrices and validation in unseen donor-derived contexts before its model’s clinical relevance is clear.",
       "target": 181,
       "timestamp": "2026-12-28T22:37:48.528472+00:00"
+    },
+    {
+      "main_risk": "Exposure may mainly proxy for disease burden, dose changes, drug interactions, or patient fitness rather than identify exposure-limited nonresponse.",
+      "next_test": "Audit exposure and outcome availability in the development and independent AML cohorts, then test prespecified continuous-exposure associations against a clinical-only baseline.",
+      "opponent": 61,
+      "outcome": "win",
+      "reason": "Issue 180 has a direct clinical question, an observed cohort signal, and a comparatively inexpensive route to test whether exposure adds information beyond clinical factors. Issue 61 depends on a spatial biomarker being reproducible and incrementally predictive across cohorts, with a less certain path to clinical value.",
+      "target": 180,
+      "timestamp": "2026-12-29T07:19:45.190055+00:00"
+    },
+    {
+      "main_risk": "Issue 180’s exposure association may not persist after accounting for treatment and patient-level confounding.",
+      "next_test": "Check that independent AML cohorts have comparable cycle-1 exposure, covariates, and outcomes; run a prespecified, site-stratified continuous-exposure analysis.",
+      "opponent": 63,
+      "outcome": "win",
+      "reason": "Issue 180 builds on an observed exposure-response signal and can first test it in independent patient data. Issue 63 asks a more demanding chain of questions: whether the spatial niche is measurable, adds value beyond plasma and cell composition, changes with treatment, and has functional relevance.",
+      "target": 180,
+      "timestamp": "2026-12-29T07:19:45.190073+00:00"
+    },
+    {
+      "main_risk": "Exposure-normalized mechanisms may not transfer from cell models to independent patient-derived models.",
+      "next_test": "In HER2-high, HER2-low, and resistant models, compare matched conjugates, free payload, and nonbinding controls while measuring intracellular payload and early pharmacodynamic response.",
+      "opponent": 56,
+      "outcome": "loss",
+      "reason": "Issue 56 offers a controlled way to separate delivery failure from payload-level resistance, with free-payload and nonbinding-conjugate controls and informative outcomes even if the favored mechanism fails. Issue 180 has greater direct clinical relevance, but its observational exposure signal is vulnerable to confounding and cohort harmonization.",
+      "target": 180,
+      "timestamp": "2026-12-29T07:19:45.190081+00:00"
+    },
+    {
+      "main_risk": "Issue 180 may lack sufficiently comparable exposure measurements and independent cohorts for leakage-resistant validation.",
+      "next_test": "Audit the independent AML cohort for compatible exposure, treatment, and outcome data, then test continuous exposure against a prespecified clinical-only baseline.",
+      "opponent": 153,
+      "outcome": "win",
+      "reason": "Issue 180 addresses a potentially treatment-relevant distinction between underexposure and resistance, whereas issue 153 mainly tests incremental prediction from PDX trajectories. The latter has a cheap audit and useful technical outcome, but its translational or biological contribution is less clear.",
+      "target": 180,
+      "timestamp": "2026-12-29T07:19:45.190086+00:00"
+    },
+    {
+      "main_risk": "Exposure may be a confounded proxy rather than a reproducible signal that distinguishes pharmacologic underexposure from biological resistance.",
+      "next_test": "Harmonize exposure and outcome data in development and independent AML cohorts, then test prespecified continuous-exposure associations with patient-level, site-held-out validation.",
+      "opponent": 91,
+      "outcome": "win",
+      "reason": "Issue 180 has an existing patient-cohort signal and a relatively early analysis that could support continuing, refining, or stopping. Issue 91 has potentially broad discovery value, but depends on costly time-resolved experiments and successful identification of distinct kinetic states before its transferability can be assessed.",
+      "target": 180,
+      "timestamp": "2026-12-29T07:19:45.190091+00:00"
     }
   ],
   "k_factor": 24,
@@ -3118,9 +3118,9 @@
     },
     "153": {
       "draws": 0,
-      "games": 13,
-      "losses": 4,
-      "rating": 1557.44,
+      "games": 14,
+      "losses": 5,
+      "rating": 1546.09,
       "wins": 9
     },
     "154": {
@@ -3321,10 +3321,10 @@
     },
     "180": {
       "draws": 0,
-      "games": 10,
-      "losses": 2,
-      "rating": 1565.55,
-      "wins": 8
+      "games": 15,
+      "losses": 3,
+      "rating": 1598.43,
+      "wins": 12
     },
     "181": {
       "draws": 1,
@@ -3615,10 +3615,10 @@
     },
     "56": {
       "draws": 0,
-      "games": 14,
+      "games": 15,
       "losses": 4,
-      "rating": 1573.61,
-      "wins": 10
+      "rating": 1586.13,
+      "wins": 11
     },
     "57": {
       "draws": 0,
@@ -3657,9 +3657,9 @@
     },
     "61": {
       "draws": 0,
-      "games": 25,
-      "losses": 10,
-      "rating": 1558.8,
+      "games": 26,
+      "losses": 11,
+      "rating": 1547.03,
       "wins": 15
     },
     "62": {
@@ -3671,9 +3671,9 @@
     },
     "63": {
       "draws": 0,
-      "games": 21,
-      "losses": 8,
-      "rating": 1558.38,
+      "games": 22,
+      "losses": 9,
+      "rating": 1547.03,
       "wins": 13
     },
     "64": {
@@ -3888,9 +3888,9 @@
     },
     "91": {
       "draws": 1,
-      "games": 33,
-      "losses": 14,
-      "rating": 1556.52,
+      "games": 34,
+      "losses": 15,
+      "rating": 1545.59,
       "wins": 18
     },
     "92": {
