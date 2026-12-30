@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Spatial state and immune-context features may not replicate or add value beyond composition in independent patients.",
-      "next_test": "Blindly test prespecified state and immune associations in available independent pretreatment samples, comparing with a composition-only baseline.",
-      "opponent": 163,
-      "outcome": "win",
-      "reason": "The esophageal question tests a focused clinical claim—whether spatial context adds predictive value beyond composition—with patient-level and independent-cohort validation. The IDH1 proposal additionally depends on paired biopsies showing a measurable drug-associated lineage shift, which may be hard to distinguish from selection or sampling.",
-      "target": 162,
-      "timestamp": "2026-12-07T13:43:47.373511+00:00"
-    },
-    {
-      "main_risk": "Patient-level treatment-response or early cell-death measurements may be unavailable or confounded by drug exposure and sampling.",
-      "next_test": "Check endpoint completeness, then test a prespecified tumor-cell nutrient-stress association in patient-level samples against composition and exposure baselines.",
-      "opponent": 161,
-      "outcome": "loss",
-      "reason": "The pancreatic proposal has stronger stated evidence readiness and a clearer biological alternative to test: whether nutrient stress predicts chemotherapy response beyond composition, exposure, and baseline priming. The esophageal proposal rests on a seven-sample discovery and similarly requires independent spatial validation.",
-      "target": 162,
-      "timestamp": "2026-12-07T13:43:47.373532+00:00"
-    },
-    {
-      "main_risk": "Congestion measurements may add no exposure or response information beyond routine variables, severity, and dose history.",
-      "next_test": "Run a single-drug pilot with timed concentrations and serial congestion measures, first checking measurement reliability and incremental value over routine variables.",
-      "opponent": 130,
-      "outcome": "loss",
-      "reason": "A drug-specific congestion study could establish a clinically useful monitoring capability, with a defined early prospective pilot and routine-care comparators. Its scope can be narrowed to one drug and decision; the esophageal project has weaker initial evidence and also depends on access to independent spatial samples.",
-      "target": 162,
-      "timestamp": "2026-12-07T13:43:47.373541+00:00"
-    },
-    {
-      "main_risk": "The esophageal state/context associations may fail independent patient-level replication or add nothing beyond composition.",
-      "next_test": "Blindly replicate prespecified state and immune-context directions in independent pretreatment patients and compare with a composition-only baseline.",
-      "opponent": 114,
-      "outcome": "win",
-      "reason": "The esophageal project is more tightly anchored to a patient-level prediction question and specifies robust baselines and leakage-resistant external validation. The DOK3 proposal has promising model evidence but layers a patient transition, spatial function, response prediction, and perturbation into one project; its proposed small-cohort AUC thresholds risk overinterpreting noisy estimates.",
-      "target": 162,
-      "timestamp": "2026-12-07T13:43:47.373548+00:00"
-    },
-    {
-      "main_risk": "The esophageal spatial signal may not replicate or provide calibrated prediction beyond composition and clinical covariates.",
-      "next_test": "Test the locked state and context definitions in an independent pretreatment cohort, using patient-level splits and a clinical-plus-composition comparator.",
-      "opponent": 159,
-      "outcome": "win",
-      "reason": "The esophageal proposal addresses a direct patient-level response question and explicitly tests incremental value against clinical and composition baselines. The glioblastoma proposal offers a feasible model experiment, but its link between baseline endothelial state and benefit from sonodynamic delivery remains speculative and preclinical.",
-      "target": 162,
-      "timestamp": "2026-12-07T13:43:47.373555+00:00"
-    },
-    {
       "main_risk": "There may not be enough regimen-matched organoid–outcome data, including an independent underrepresented population, to assess transport.",
       "next_test": "Audit available patient-level samples, treatment records, assay success, and external-cohort access; run blinded replicate assays before outcome modeling.",
       "opponent": 155,
@@ -2699,6 +2654,51 @@
       "reason": "The methylation proposal starts from a fixed score and an established clinical-molecular baseline, allowing a focused test of incremental decision value. The macrophage project could yield useful mechanistic evidence, but depends on more experimental assumptions and has a less certain path to a broadly useful result.",
       "target": 173,
       "timestamp": "2026-12-30T17:06:35.041165+00:00"
+    },
+    {
+      "main_risk": "Whether enough patient-linked pretreatment and progression specimens exist to separate site effects from lineage change.",
+      "next_test": "Inventory eligible paired sepsis data and thyroid specimens, including decision-time measurements and metadata; use the counts and completeness to decide whether either project is feasible.",
+      "opponent": 79,
+      "outcome": "win",
+      "reason": "The thyroid-cancer question is a narrower discovery problem with a clear biological anchor; the sepsis proposal combines multiple modalities and must show treatment benefit, not just outcome prediction, making its six-month path higher-risk.",
+      "target": 179,
+      "timestamp": "2026-12-30T23:43:12.818852+00:00"
+    },
+    {
+      "main_risk": "Whether a reproducible neonatal endpoint and follow-up action can be specified independently of the molecular measurements.",
+      "next_test": "Check whether an existing pregnancy cohort has paired compartment samples and standardized neonatal follow-up; define the endpoint and decision threshold before profiling.",
+      "opponent": 74,
+      "outcome": "loss",
+      "reason": "The maternal-placental-fetal question has broader potential use and a defined comparison against routine clinical baselines, while the thyroid question depends on a very rare cancer and a multicenter paired-sample series.",
+      "target": 179,
+      "timestamp": "2026-12-30T23:43:12.818876+00:00"
+    },
+    {
+      "main_risk": "Whether myocarditis management labels can be adjudicated reproducibly without using the candidate model’s inputs or outputs.",
+      "next_test": "Audit a consecutive retrospective cohort for outcome completeness and blinded agreement on the target decision before fitting any models.",
+      "opponent": 32,
+      "outcome": "loss",
+      "reason": "The myocarditis proposal targets a concrete management decision and has a staged retrospective test against clinical and established baselines. The thyroid proposal is more narrowly anchored but depends on scarce paired specimens and difficult site and clonal disentanglement.",
+      "target": 179,
+      "timestamp": "2026-12-30T23:43:12.818887+00:00"
+    },
+    {
+      "main_risk": "Whether available tissue data can identify therapeutic T cells and link their spatial access to patient-level response.",
+      "next_test": "Verify that an accessible cohort contains paired pretreatment and early-treatment tissue, identifiable transferred cells, and patient-level response; stop or narrow the project if not.",
+      "opponent": 59,
+      "outcome": "loss",
+      "reason": "Spatial access could reveal a general mechanism separating failure of T-cell entry from failure of killing. The thyroid proposal is more dependent on a narrowly defined, rare patient series; however, the spatial proposal needs a tighter disease and treatment scope before it is investable.",
+      "target": 179,
+      "timestamp": "2026-12-30T23:43:12.818895+00:00"
+    },
+    {
+      "main_risk": "Whether pharmacologic IDH1 inhibition produces a measurable lineage-state change in paired human tumors.",
+      "next_test": "Test a prespecified lineage program in available paired pretreatment and on-treatment samples, with patient-level analysis and composition and sampling sensitivity checks.",
+      "opponent": 163,
+      "outcome": "loss",
+      "reason": "The IDH1 proposal has a focused, falsifiable early test of whether pharmacologic treatment produces a patient-level lineage shift beyond composition and sampling effects. The thyroid proposal has a broader set of unresolved cohort and site-reference dependencies.",
+      "target": 179,
+      "timestamp": "2026-12-30T23:43:12.818901+00:00"
     }
   ],
   "k_factor": 24,
@@ -3188,10 +3188,10 @@
     },
     "163": {
       "draws": 0,
-      "games": 13,
+      "games": 14,
       "losses": 10,
-      "rating": 1416.28,
-      "wins": 3
+      "rating": 1427.59,
+      "wins": 4
     },
     "164": {
       "draws": 0,
@@ -3307,10 +3307,10 @@
     },
     "179": {
       "draws": 0,
-      "games": 11,
-      "losses": 9,
-      "rating": 1420.46,
-      "wins": 2
+      "games": 16,
+      "losses": 13,
+      "rating": 1385.06,
+      "wins": 3
     },
     "18": {
       "draws": 1,
@@ -3433,10 +3433,10 @@
     },
     "32": {
       "draws": 0,
-      "games": 27,
+      "games": 28,
       "losses": 17,
-      "rating": 1422.17,
-      "wins": 10
+      "rating": 1434.09,
+      "wins": 11
     },
     "33": {
       "draws": 0,
@@ -3636,10 +3636,10 @@
     },
     "59": {
       "draws": 0,
-      "games": 17,
+      "games": 18,
       "losses": 12,
-      "rating": 1416.92,
-      "wins": 5
+      "rating": 1428.61,
+      "wins": 6
     },
     "6": {
       "draws": 0,
@@ -3755,10 +3755,10 @@
     },
     "74": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 11,
-      "rating": 1419.09,
-      "wins": 4
+      "rating": 1431.55,
+      "wins": 5
     },
     "75": {
       "draws": 0,
@@ -3790,9 +3790,9 @@
     },
     "79": {
       "draws": 0,
-      "games": 15,
-      "losses": 11,
-      "rating": 1419.94,
+      "games": 16,
+      "losses": 12,
+      "rating": 1407.96,
       "wins": 4
     },
     "8": {
