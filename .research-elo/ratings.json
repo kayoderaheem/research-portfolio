@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "AURKA or condensate measurements may not predict incremental benefit from dual inhibition once drug exposure and nonspecific toxicity are controlled.",
-      "next_test": "In a small independent-model panel, measure early AURKA activity and condensate changes alongside matched single-agent and dual-treatment responses, with a genetic AURKA perturbation control.",
-      "opponent": 152,
-      "outcome": "loss",
-      "reason": "The AURKA–condensate question is narrower and has a more direct six-week test: compare dual therapy with single agents, control exposure and toxicity, and add genetic perturbation. The resistance-trajectory project has broader potential, but depends on several longer steps from replicate evolution to causal mechanisms and patient-level transport.",
-      "target": 106,
-      "timestamp": "2026-12-06T17:57:45.967635+00:00"
-    },
-    {
-      "main_risk": "Early recurrent features may reflect shared stress or assay effects rather than causal resistance mechanisms.",
-      "next_test": "Run independent evolution replicates under one therapy, lock an early recurrence score, and test prediction in held-out replicates with functional confirmation of recurrent candidates.",
-      "opponent": 112,
-      "outcome": "win",
-      "reason": "Replicate evolution offers a relatively direct experimental test of whether early resistance trajectories recur and predict later resistance. The spatial electrochemotherapy proposal depends on access to matched treated and untreated lesions, sufficiently many independent patients, and external validation for a high-dimensional predictor.",
-      "target": 106,
-      "timestamp": "2026-12-06T17:57:45.967657+00:00"
-    },
-    {
-      "main_risk": "Replicate-level recurrence may fail to identify mechanisms that transport to patient tumors or map to effective alternative treatments.",
-      "next_test": "Test a locked early recurrence score in held-out evolution replicates and check whether recurrent candidates produce functional resistance.",
-      "opponent": 118,
-      "outcome": "win",
-      "reason": "The resistance project has a focused experimental anchor and a defined early test that can distinguish reproducible from contingent mechanisms. The HEV–TLS proposal could yield a useful biomarker, but its predictive value depends on response-linked cohorts and independent transport that are not established in the proposal.",
-      "target": 106,
-      "timestamp": "2026-12-06T17:57:45.967667+00:00"
-    },
-    {
-      "main_risk": "Early recurrent resistance features may be noncausal stress responses rather than actionable mechanisms.",
-      "next_test": "Use independent evolution replicates to test whether early features predict resistance in held-out replicates, then functionally test the strongest recurrent candidates.",
-      "opponent": 148,
-      "outcome": "win",
-      "reason": "The resistance question targets a broad and consequential discovery problem with a concrete replicate-based experiment. The NGLY1 proposal couples rare-disease biology to cross-context counterfactual modeling and RUNX1 perturbation, creating multiple dependencies; its proposed held-out donor test also appears small for judging transfer.",
-      "target": 106,
-      "timestamp": "2026-12-06T17:57:45.967674+00:00"
-    },
-    {
-      "main_risk": "Matched interferon profiles may not identify direct regulatory effects rather than cell-identity associations or other confounding.",
-      "next_test": "Prospectively perturb a prespecified interferon-pathway target in a held-out epithelial cell type and compare donor-level predictions against shared-program and cell-type-specific baselines.",
-      "opponent": 141,
-      "outcome": "loss",
-      "reason": "The airway interferon project is a more bounded discovery question with donor-level validation, strong simple baselines, and a prospective perturbation test. The resistance project has broader potential but requires a longer chain from reproducible trajectories through causal validation to clinical transport.",
-      "target": 106,
-      "timestamp": "2026-12-06T17:57:45.967681+00:00"
-    },
-    {
       "main_risk": "Nutrient-stress context may add no information beyond hypoxia, stromal composition, or baseline apoptotic priming.",
       "next_test": "Check whether a prespecified tumor-cell nutrient-stress measure is reproducible across regions and associates with early cell-death response after accounting for composition and available exposure.",
       "opponent": 163,
@@ -2699,6 +2654,51 @@
       "reason": "The gastric-cancer proposal is anchored in an identified Perturb-seq resource and asks a general discovery question about patient-level reproducibility of treatment-induced states, with useful context-specific outcomes if a universal transition fails. The sonodynamic proposal is more narrowly intervention-specific and carries substantial assay and model risks.",
       "target": 159,
       "timestamp": "2026-12-29T23:45:39.037550+00:00"
+    },
+    {
+      "main_risk": "PAK1’s apparent resistance effect may not reproduce across independent models or perturbation schedules.",
+      "next_test": "In a small independent model panel, compare pre-treatment and during-treatment PAK1 perturbation with drug-only and untreated controls, confirming target engagement and accounting for untreated growth.",
+      "opponent": 43,
+      "outcome": "win",
+      "reason": "The PAK1 question is narrower but has a focused, relatively early experiment that can separate treatment-specific sensitization from general fitness effects. The transportability project has broader potential, but depends on access to heterogeneous cohorts and spans several distinct distribution shifts.",
+      "target": 151,
+      "timestamp": "2026-12-30T06:43:48.254039+00:00"
+    },
+    {
+      "main_risk": "The leukemia ratiometric signal may fail to add calibrated patient-level value beyond clinical risk, or may not reproduce on an orthogonal assay.",
+      "next_test": "Test the PAK1 timing contrast in a small set of independent models with confirmed target engagement and matched drug-only and untreated controls.",
+      "opponent": 102,
+      "outcome": "win",
+      "reason": "The leukemia project has greater potential clinical value, but its key claim depends on patient-level external validation and cross-platform assay agreement, both substantial dependencies for a six-month investment. The PAK1 proposal has a more bounded experiment and an earlier informative branch point.",
+      "target": 151,
+      "timestamp": "2026-12-30T06:43:48.254057+00:00"
+    },
+    {
+      "main_risk": "PAK1 loss may affect untreated growth rather than specifically sensitizing tumors to treatment.",
+      "next_test": "Compare pre-treatment versus during-treatment PAK1 perturbation in a small independent model panel, measuring drug response alongside untreated growth and target engagement.",
+      "opponent": 25,
+      "outcome": "win",
+      "reason": "The PAK1 project offers a direct, fast test of a specific treatment-resistance mechanism. The lupus proposal has higher potential clinical impact, but requires locked molecular programs, harmonized endpoints, and suitable independent patient cohorts before its central decision-value claim can be assessed.",
+      "target": 151,
+      "timestamp": "2026-12-30T06:43:48.254063+00:00"
+    },
+    {
+      "main_risk": "The PAK1 effect may not reproduce across independent models or separate from baseline fitness effects.",
+      "next_test": "Run the prespecified PAK1 timing comparison with drug-only and untreated controls in independent models, confirming target engagement and measuring growth.",
+      "opponent": 177,
+      "outcome": "win",
+      "reason": "The PAK1 study isolates a clear timing question with an early stop-or-continue test. The FTO proposal stacks several uncertain links—state reproducibility, TP53 dependence, mTOR translation, and selective apoptosis—making its mechanistic claim slower and riskier to establish.",
+      "target": 151,
+      "timestamp": "2026-12-30T06:43:48.254068+00:00"
+    },
+    {
+      "main_risk": "Chromatin features may add no reproducible predictive information beyond baseline expression across held-out donors.",
+      "next_test": "Pilot matched DNMT3A-loss and control measurements across independent donor-derived batches at prespecified loci, then compare chromatin-plus-expression with expression-only predictions on held-out donors.",
+      "opponent": 172,
+      "outcome": "loss",
+      "reason": "The DNMT3A proposal builds on a stated observation that baseline chromatin distinguishes responsive loci and tests a clear question against an expression-only baseline. That could yield a useful boundary on perturbation prediction; the PAK1 proposal is more immediately tractable but offers a narrower biological insight.",
+      "target": 151,
+      "timestamp": "2026-12-30T06:43:48.254072+00:00"
     }
   ],
   "k_factor": 24,
@@ -2733,9 +2733,9 @@
     },
     "102": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1577.24,
+      "games": 12,
+      "losses": 3,
+      "rating": 1565.63,
       "wins": 9
     },
     "103": {
@@ -3104,10 +3104,10 @@
     },
     "151": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1576.6,
-      "wins": 9
+      "games": 16,
+      "losses": 3,
+      "rating": 1608.69,
+      "wins": 13
     },
     "152": {
       "draws": 0,
@@ -3258,10 +3258,10 @@
     },
     "172": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 2,
-      "rating": 1577.98,
-      "wins": 9
+      "rating": 1591.5,
+      "wins": 10
     },
     "173": {
       "draws": 0,
@@ -3293,9 +3293,9 @@
     },
     "177": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1577.73,
+      "games": 12,
+      "losses": 3,
+      "rating": 1566.89,
       "wins": 9
     },
     "178": {
@@ -3377,9 +3377,9 @@
     },
     "25": {
       "draws": 1,
-      "games": 25,
-      "losses": 9,
-      "rating": 1575.69,
+      "games": 26,
+      "losses": 10,
+      "rating": 1564.54,
       "wins": 15
     },
     "26": {
@@ -3517,9 +3517,9 @@
     },
     "43": {
       "draws": 0,
-      "games": 25,
-      "losses": 9,
-      "rating": 1577.01,
+      "games": 26,
+      "losses": 10,
+      "rating": 1565.0,
       "wins": 16
     },
     "44": {
