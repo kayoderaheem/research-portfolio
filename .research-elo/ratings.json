@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Nutrient-stress context may add no information beyond hypoxia, stromal composition, or baseline apoptotic priming.",
-      "next_test": "Check whether a prespecified tumor-cell nutrient-stress measure is reproducible across regions and associates with early cell-death response after accounting for composition and available exposure.",
-      "opponent": 163,
-      "outcome": "win",
-      "reason": "The pancreatic project addresses a clinically relevant chemotherapy-response question with a plausible patient-level test; the IDH1 project depends on rare paired samples and an unestablished pharmacologic lineage shift.",
-      "target": 161,
-      "timestamp": "2026-12-07T00:20:19.114286+00:00"
-    },
-    {
-      "main_risk": "The pancreatic association may reflect delivery or baseline tumor biology rather than nutrient-stress-linked chemotolerance.",
-      "next_test": "Test the prespecified association in patient-level pretreatment and early-treatment samples, against clinical and composition-only baselines.",
-      "opponent": 162,
-      "outcome": "win",
-      "reason": "The pancreatic proposal has a more specific biological anchor and a direct treatment-related endpoint. The esophageal proposal rests on hypothesis-generating findings from only seven samples, making replication and generalization especially uncertain.",
-      "target": 161,
-      "timestamp": "2026-12-07T00:20:19.114306+00:00"
-    },
-    {
-      "main_risk": "Matched model exposures may not capture clinically relevant radiosensitization or explain the retrospective progression-free-survival difference.",
-      "next_test": "Run a blinded paired radiation-only, platinum-only, and combination comparison at matched exposures, measuring post-treatment regrowth and assay repeatability.",
-      "opponent": 154,
-      "outcome": "loss",
-      "reason": "The cervical project offers a direct, controlled comparison of two clinically relevant regimens, with treatment-delivery differences explicitly separated from tumor-intrinsic response. Its near-term model experiment can inform a consequential substitution question.",
-      "target": 161,
-      "timestamp": "2026-12-07T00:20:19.114315+00:00"
-    },
-    {
-      "main_risk": "Handling-induced stress may change overall viability without changing drug-sensitivity rankings.",
-      "next_test": "Compare locked drug rankings across immediate, delayed-ischemia, and oxygen-preserving conditions in matched specimens, while measuring viability and stress markers.",
-      "opponent": 156,
-      "outcome": "loss",
-      "reason": "The ischemia project tests a broadly useful assay-reliability problem with paired within-patient comparisons and a relatively cheap early readout. The pancreatic project depends more heavily on compatible patient-linked tissue, response, and exposure data.",
-      "target": 161,
-      "timestamp": "2026-12-07T00:20:19.114321+00:00"
-    },
-    {
-      "main_risk": "Spatial context may add no response information beyond CYC1, hypoxia, proliferation, and composition.",
-      "next_test": "In independent donor-derived HCC models, compare matched vehicle and IKE regional responses against frozen CYC1/state/composition baselines, with orthogonal ferroptosis readouts.",
-      "opponent": 160,
-      "outcome": "loss",
-      "reason": "The HCC project has a more tractable preclinical path to an early decision: matched regional response measurements and CYC1 perturbation can test the mechanism directly. The pancreatic project has greater clinical relevance but also depends on difficult patient-level spatial and response data.",
-      "target": 161,
-      "timestamp": "2026-12-07T00:20:19.114326+00:00"
-    },
-    {
       "main_risk": "Spatial state and immune-context features may not replicate or add value beyond composition in independent patients.",
       "next_test": "Blindly test prespecified state and immune associations in available independent pretreatment samples, comparing with a composition-only baseline.",
       "opponent": 163,
@@ -2699,6 +2654,51 @@
       "reason": "The DNMT3A proposal builds on a stated observation that baseline chromatin distinguishes responsive loci and tests a clear question against an expression-only baseline. That could yield a useful boundary on perturbation prediction; the PAK1 proposal is more immediately tractable but offers a narrower biological insight.",
       "target": 151,
       "timestamp": "2026-12-30T06:43:48.254072+00:00"
+    },
+    {
+      "main_risk": "An independent cohort may not have harmonized assay, clinical, and outcome data with enough high-grade recurrence events to assess safe deferral.",
+      "next_test": "Inventory candidate independent cohorts for patient-level assay, cytology, risk, cystoscopy, and adjudicated recurrence data before modeling.",
+      "opponent": 168,
+      "outcome": "loss",
+      "reason": "Urinary tumor DNA targets a concrete surveillance decision with potential patient benefit; the proposal tests whether it can reduce cystoscopies without sacrificing detection of high-grade recurrence. The macrophage project is a focused mechanistic study, but its virtual-cell extrapolation payoff is less clearly generalizable.",
+      "target": 173,
+      "timestamp": "2026-12-30T17:06:35.041130+00:00"
+    },
+    {
+      "main_risk": "A BIS below 40 may not be a clinically actionable warning target, even if multimodal prediction improves.",
+      "next_test": "Reanalyze available cases with strict patient-level and site-held-out splits, comparing BIS-only and multimodal models at a clinician-reviewed warning threshold.",
+      "opponent": 84,
+      "outcome": "loss",
+      "reason": "The anesthesia project has a relatively direct early test using existing time-series data, patient- and site-held-out evaluation, and explicit alarm-utility comparisons. The macrophage project depends on several uncertain biological and assay steps before its model comparison is informative.",
+      "target": 173,
+      "timestamp": "2026-12-30T17:06:35.041150+00:00"
+    },
+    {
+      "main_risk": "Lipid and mTORC1 changes may be correlated consequences of SCD disruption rather than mediators that explain the state response.",
+      "next_test": "Run a donor-blocked perturbation-and-rescue pilot with prespecified lipid, pathway, viability, and state readouts.",
+      "opponent": 120,
+      "outcome": "win",
+      "reason": "The macrophage proposal anchors its question to specific perturbations, pathway measurements, and a rescue, giving a more direct route to test a biological explanation. The coherence proposal has broader potential, but linking its metric to patient benefit and cross-cohort transfer requires multiple uncertain steps.",
+      "target": 173,
+      "timestamp": "2026-12-30T17:06:35.041157+00:00"
+    },
+    {
+      "main_risk": "The SCD-dependent state change and proposed mediator measurements may not reproduce across donors or perturbation batches.",
+      "next_test": "Test the prespecified SCD perturbation and rescue readouts across independent donor batches before committing to model development.",
+      "opponent": 123,
+      "outcome": "win",
+      "reason": "The macrophage project is more bounded and has a defined early experiment and stop criteria. The radiotherapy proposal spans several modalities, endpoints, and sites, while its specific adaptive-treatment decision remains to be fixed; that scope risks consuming the investment before yielding a decisive result.",
+      "target": 173,
+      "timestamp": "2026-12-30T17:06:35.041161+00:00"
+    },
+    {
+      "main_risk": "The methylation score may add no information beyond IPSS-M once cell composition and batch effects are addressed.",
+      "next_test": "In a patient-level cohort, compare IPSS-M with IPSS-M plus the prespecified score using composition-aware preprocessing and a locked decision threshold.",
+      "opponent": 81,
+      "outcome": "loss",
+      "reason": "The methylation proposal starts from a fixed score and an established clinical-molecular baseline, allowing a focused test of incremental decision value. The macrophage project could yield useful mechanistic evidence, but depends on more experimental assumptions and has a less certain path to a broadly useful result.",
+      "target": 173,
+      "timestamp": "2026-12-30T17:06:35.041165+00:00"
     }
   ],
   "k_factor": 24,
@@ -2873,9 +2873,9 @@
     },
     "120": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1579.69,
+      "games": 12,
+      "losses": 3,
+      "rating": 1566.83,
       "wins": 9
     },
     "121": {
@@ -2894,9 +2894,9 @@
     },
     "123": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1579.89,
+      "games": 12,
+      "losses": 3,
+      "rating": 1567.47,
       "wins": 9
     },
     "124": {
@@ -3223,10 +3223,10 @@
     },
     "168": {
       "draws": 0,
-      "games": 11,
+      "games": 12,
       "losses": 2,
-      "rating": 1578.76,
-      "wins": 9
+      "rating": 1590.75,
+      "wins": 10
     },
     "169": {
       "draws": 0,
@@ -3265,10 +3265,10 @@
     },
     "173": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1578.39,
-      "wins": 9
+      "games": 16,
+      "losses": 5,
+      "rating": 1568.16,
+      "wins": 11
     },
     "174": {
       "draws": 0,
@@ -3811,10 +3811,10 @@
     },
     "81": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 4,
-      "rating": 1580.87,
-      "wins": 11
+      "rating": 1592.84,
+      "wins": 12
     },
     "82": {
       "draws": 0,
@@ -3832,10 +3832,10 @@
     },
     "84": {
       "draws": 0,
-      "games": 21,
+      "games": 22,
       "losses": 7,
-      "rating": 1579.54,
-      "wins": 14
+      "rating": 1591.09,
+      "wins": 15
     },
     "85": {
       "draws": 0,
