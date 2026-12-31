@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Apparent transitions may reflect differential survival, cell-cycle shifts, or batch effects rather than reproducible state changes.",
-      "next_test": "Apply a small, prespecified transition panel to available paired patient samples; test patient-level replication with cell-cycle, viability, and batch sensitivity analyses.",
-      "opponent": 117,
-      "outcome": "loss",
-      "reason": "The gastric-cancer project asks a broader discovery question about which treatment-induced transitions replicate across patients, and it has useful branches if no universal transition emerges. Its proposed baselines and patient-level validation address key confounds.",
-      "target": 161,
-      "timestamp": "2026-12-09T05:53:21.740831+00:00"
-    },
-    {
-      "main_risk": "Any detection advantage may disappear with matched protocols or fail to change treatment decisions.",
-      "next_test": "Run a blinded, patient-level multi-reader comparison of routine CT, MRI, and their combination with photon-counting CT, recording decision changes and false positives.",
-      "opponent": 133,
-      "outcome": "loss",
-      "reason": "The imaging project has a more direct route to a clinical decision: test whether photon-counting CT changes staging or treatment planning beyond routine CT plus MRI, while measuring false-positive burden. A negative result would still inform adoption decisions.",
-      "target": 161,
-      "timestamp": "2026-12-09T05:53:21.740885+00:00"
-    },
-    {
-      "main_risk": "Suitable independent patient-level cohorts may lack matched organoid assays, treatment exposure, and response records, preventing a meaningful transport test.",
-      "next_test": "Run blinded replicate, regimen-matched organoid assays on available samples and assess patient-level repeatability before linking scores to outcomes.",
-      "opponent": 155,
-      "outcome": "loss",
-      "reason": "The organoid project has a clear translational anchor—whether a locked, regimen-matched score adds predictive value beyond clinical and genomic information—and an early assay-repeatability test. Its transport question is consequential, though cohort availability is uncertain.",
-      "target": 161,
-      "timestamp": "2026-12-09T05:53:21.740926+00:00"
-    },
-    {
-      "main_risk": "Patient tissue may not allow nutrient-stress effects to be distinguished from stromal content, hypoxia, sampling, or drug exposure.",
-      "next_test": "Audit available patient-linked samples and endpoints, then test a prespecified tumor-cell nutrient-stress association with treatment-related cell death after adjustment for composition and available exposure measures.",
-      "opponent": 49,
-      "outcome": "win",
-      "reason": "The pancreatic project is more tightly anchored to a specific biological question and disease context. The phosphoproteomic proposal could have broader mechanistic value, but it depends on aligning drug exposure, sampling time, target engagement, and pathway changes across a still-unspecified therapy and tumor type.",
-      "target": 161,
-      "timestamp": "2026-12-09T05:53:21.740932+00:00"
-    },
-    {
-      "main_risk": "Nutrient-stress and apoptotic-priming features may not be reproducibly measurable in patient tissue or separable from composition and hypoxia.",
-      "next_test": "Test prespecified state and context associations in independent patient samples, with patient-level analysis and comparison against a composition-only baseline.",
-      "opponent": 162,
-      "outcome": "loss",
-      "reason": "The pancreatic proposal is supported by a more specific stated biological premise and directly tests whether tissue context adds information beyond composition and clinical covariates. The esophageal proposal is motivated by a seven-sample study, leaving its state and immune associations especially uncertain.",
-      "target": 161,
-      "timestamp": "2026-12-09T05:53:21.740937+00:00"
-    },
-    {
       "main_risk": "Whether endoxifen exposure adds reliable information beyond adherence and treatment context.",
       "next_test": "Audit an available longitudinal tamoxifen cohort for repeated endoxifen, adherence, genotype, outcomes, and sufficient representation across patient groups; compare exposure-only and CYP2D6 baselines before building an integrated model.",
       "opponent": 50,
@@ -2699,6 +2654,51 @@
       "reason": "Reference-invariant perturbation evaluation could improve conclusions across many single-cell studies and model families, whereas the ECG project is tied to one clinical use case. Its donor-held-out design and reference-allocation test provide a focused early readout.",
       "target": 126,
       "timestamp": "2026-12-31T17:18:09.973768+00:00"
+    },
+    {
+      "main_risk": "The apparent response may not reproduce at the animal level or may disappear after accounting for microglial abundance and plaque distance.",
+      "next_test": "Reanalyze the supplied records with mouse as the unit, first verifying provenance and treatment metadata; continue only if the adjusted effect is directionally consistent.",
+      "opponent": 183,
+      "outcome": "loss",
+      "reason": "The mouse study has a focused, relatively quick test of whether spatial localization adds information beyond cell abundance. The colorectal cancer question has greater clinical relevance but depends on hard-to-secure patient-level outcome-linked spatial cohorts and independent validation.",
+      "target": 182,
+      "timestamp": "2026-12-31T23:41:48.535423+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-arrival measurements may not distinguish biologically effective target engagement from delivery that produces no specific response.",
+      "next_test": "Blindly test a small CPP–cargo panel with matched arrival, membrane-integrity, target-engagement, and response measurements; compare against exposure-only and sequence baselines.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Cytosolic access is a concrete observability problem with potential use across interventions and cell contexts, and a matched delivery, damage, target-engagement, and response experiment can test its value early. The colorectal project has substantial cohort-access risk before its patient-level comparison is possible.",
+      "target": 182,
+      "timestamp": "2026-12-31T23:41:48.535441+00:00"
+    },
+    {
+      "main_risk": "Apparent transfer may reflect donor, lineage, or batch effects rather than NGLY1-specific biology.",
+      "next_test": "Measure matched NGLY1 loss and correction in a small 2D panel across basal and inflammatory conditions, holding out an independent donor pair and comparing with an additive baseline.",
+      "opponent": 148,
+      "outcome": "loss",
+      "reason": "The NGLY1 question has a clearer causal foothold in isogenic perturbation and correction models, with functional outcomes and useful results even if cross-context prediction fails. The colorectal project remains contingent on linked patient cohorts and spatial assays.",
+      "target": 182,
+      "timestamp": "2026-12-31T23:41:48.535447+00:00"
+    },
+    {
+      "main_risk": "Photon-counting CT may add detections without improving decisions, or apparent benefit may vanish under matched protocols and adjudication.",
+      "next_test": "Run a blinded, patient-level multi-reader comparison under matched protocols; assess decision accuracy and false-positive management changes against CT plus MRI.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging question directly tests whether a modality changes patient-level staging decisions, not merely lesion detection, and a negative result could prevent unnecessary adoption. The spatial biomarker question is important but its retrospective predictive value does not itself establish treatment-selection utility.",
+      "target": 182,
+      "timestamp": "2026-12-31T23:41:48.535452+00:00"
+    },
+    {
+      "main_risk": "Isogenic NGLY1 effects may not replicate across independent donor lines or remain distinguishable from generic developmental and inflammatory responses.",
+      "next_test": "Test matched NGLY1 loss and correction in a small independent-line panel with phagocytosis and inflammatory readouts; compare held-out predictions with donor-matched additive baselines.",
+      "opponent": 98,
+      "outcome": "win",
+      "reason": "The NGLY1 project has a more direct route to causal testing and measurable functional outcomes. The histone-code project requires a demanding set of coordinated perturbations and chromatin assays before it can establish that the proposed interaction is identifiable rather than correlated.",
+      "target": 182,
+      "timestamp": "2026-12-31T23:41:48.535456+00:00"
     }
   ],
   "k_factor": 24,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 1,
-      "games": 17,
+      "games": 18,
       "losses": 8,
-      "rating": 1496.77,
-      "wins": 8
+      "rating": 1507.68,
+      "wins": 9
     },
     "134": {
       "draws": 0,
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 30,
+      "games": 31,
       "losses": 15,
-      "rating": 1499.92,
-      "wins": 15
+      "rating": 1511.51,
+      "wins": 16
     },
     "141": {
       "draws": 1,
@@ -3076,10 +3076,10 @@
     },
     "148": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 9,
-      "rating": 1501.33,
-      "wins": 9
+      "rating": 1512.47,
+      "wins": 10
     },
     "149": {
       "draws": 0,
@@ -3332,6 +3332,20 @@
       "losses": 7,
       "rating": 1513.43,
       "wins": 8
+    },
+    "182": {
+      "draws": 0,
+      "games": 5,
+      "losses": 4,
+      "rating": 1467.74,
+      "wins": 1
+    },
+    "183": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "rating": 1512.0,
+      "wins": 1
     },
     "19": {
       "draws": 0,
@@ -3937,9 +3951,9 @@
     },
     "98": {
       "draws": 0,
-      "games": 21,
-      "losses": 11,
-      "rating": 1494.52,
+      "games": 22,
+      "losses": 12,
+      "rating": 1481.14,
       "wins": 10
     },
     "99": {
