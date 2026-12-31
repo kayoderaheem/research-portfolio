@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An independent cohort may not reproduce the state/context associations or provide enough patients for reliable prediction.",
-      "next_test": "Check whether an independent pretreatment cohort has patient-linked spatial data, response labels, and clinical covariates; if available, run a blinded replication against composition-only baselines.",
-      "opponent": 161,
-      "outcome": "win",
-      "reason": "The esophageal question has a clearer patient-level response endpoint and tests whether spatial context adds value beyond composition; the pancreatic proposal additionally depends on suitable early-treatment samples and exposure data.",
-      "target": 162,
-      "timestamp": "2026-12-08T18:41:46.659299+00:00"
-    },
-    {
-      "main_risk": "Spatial context may add no reproducible response information beyond CYC1, hypoxia, proliferation, and composition across independent donors.",
-      "next_test": "In a small donor-held-out set, compare matched IKE and vehicle responses with and without frozen spatial-context features, using baseline viability controls.",
-      "opponent": 160,
-      "outcome": "loss",
-      "reason": "The HCC proposal has a more direct early functional test, with matched vehicle controls, CYC1 perturbation, and orthogonal ferroptosis readouts; the esophageal proposal depends on scarce independent clinical data and starts from a seven-sample study.",
-      "target": 162,
-      "timestamp": "2026-12-08T18:41:46.659318+00:00"
-    },
-    {
-      "main_risk": "Handling conditions may alter tissue integrity or model establishment, confounding any drug-ranking shift.",
-      "next_test": "Run a small matched handling pilot and measure tissue integrity, stress markers, and drug-ranking concordance before scaling to both tumor types.",
-      "opponent": 156,
-      "outcome": "loss",
-      "reason": "The ischemia question supports a controlled, within-patient comparison and could yield broadly useful assay-reliability guidance even if rankings prove stable; the esophageal biomarker claim relies on replication of a small discovery cohort.",
-      "target": 162,
-      "timestamp": "2026-12-08T18:41:46.659328+00:00"
-    },
-    {
-      "main_risk": "Congestion measurements may reflect illness severity without adding predictive information about drug exposure or response beyond routine variables.",
-      "next_test": "For one drug, assess assay feasibility and timed concentration sampling during decongestion, then compare exposure models with and without congestion measures against routine-care baselines.",
-      "opponent": 130,
-      "outcome": "loss",
-      "reason": "The congestion proposal can anchor on one drug and a concrete exposure or monitoring decision, with a prospective early test; the esophageal proposal has a less certain route from spatial association to clinical utility.",
-      "target": 162,
-      "timestamp": "2026-12-08T18:41:46.659334+00:00"
-    },
-    {
-      "main_risk": "The independent esophageal cohort may be too small or heterogeneous to establish incremental, calibrated prediction beyond clinical and composition baselines.",
-      "next_test": "Verify independent-cohort availability and test the prespecified state/context directions at the patient level before building a prediction model.",
-      "opponent": 55,
-      "outcome": "win",
-      "reason": "The esophageal question is more tightly bounded around a patient-level clinical endpoint. The mutation-specific proposal requires a broad chain from comparable engagement assays through cellular response to resistance evolution and transfer across variant-drug pairs.",
-      "target": 162,
-      "timestamp": "2026-12-08T18:41:46.659341+00:00"
-    },
-    {
       "main_risk": "Apparent transitions may reflect differential survival, cell-cycle shifts, or batch effects rather than reproducible state changes.",
       "next_test": "Apply a small, prespecified transition panel to available paired patient samples; test patient-level replication with cell-cycle, viability, and batch sensitivity analyses.",
       "opponent": 117,
@@ -2699,6 +2654,51 @@
       "reason": "A’s early target-held-out test is more likely to support a timely continue-or-stop decision and could yield a broadly useful reliability tool. Urine tumor DNA has clearer patient-facing stakes, but a safe cystoscopy-deferral claim requires suitable independent longitudinal data and a stringent high-grade recurrence safety margin.",
       "target": 144,
       "timestamp": "2026-12-31T06:41:34.300993+00:00"
+    },
+    {
+      "main_risk": "Neither proposal establishes access to the independent patient-level data needed for credible validation.",
+      "next_test": "Confirm access to a suitable independent hospital cohort with raw ECGs and independently adjudicable occlusion outcomes; otherwise reassess feasibility before model work.",
+      "opponent": 69,
+      "outcome": "win",
+      "reason": "AI-ECG targets a sharply defined, high-stakes triage decision. The HER2 proposal spans tumor types, regimens, assays, and response definitions, making a useful six-month conclusion less certain.",
+      "target": 126,
+      "timestamp": "2026-12-31T17:18:09.973738+00:00"
+    },
+    {
+      "main_risk": "The testosterone and creatinine associations may disappear after age and renal-function adjustment.",
+      "next_test": "Compare prespecified PSA-only, age-plus-PSA, and multimarker models in patient-level held-out data at defined biopsy thresholds, reporting calibration and net benefit.",
+      "opponent": 86,
+      "outcome": "loss",
+      "reason": "The prostate-biomarker question has a cheap, direct early test using the reported measurements, and a negative result would resolve whether age and renal adjustment explain the signal. The ECG study has greater potential clinical impact but needs more extensive multisite data and adjudication.",
+      "target": 126,
+      "timestamp": "2026-12-31T17:18:09.973754+00:00"
+    },
+    {
+      "main_risk": "The candidate gene effects may be context-specific or reflect general fitness rather than carfilzomib-specific resistance.",
+      "next_test": "Perturb the candidates in two independent myeloma models and compare vehicle-adjusted carfilzomib response with comparator treatments, measuring baseline growth and early apoptosis.",
+      "opponent": 176,
+      "outcome": "win",
+      "reason": "The myeloma proposal has a concrete six-week perturbation test with baseline-fitness and comparator-drug controls, offering a relatively direct route to mechanistic evidence. The ECG question has broader clinical reach but depends on several demanding data and transportability assumptions.",
+      "target": 126,
+      "timestamp": "2026-12-31T17:18:09.973760+00:00"
+    },
+    {
+      "main_risk": "A locked AI-ECG strategy may fail to add calibrated decision value across sites and artifact-prone subgroups.",
+      "next_test": "First verify access to a multisite cohort that supports blinded occlusion adjudication and a held-out site test; then compare the locked strategy with clinician and established ECG baselines.",
+      "opponent": 135,
+      "outcome": "win",
+      "reason": "Safe occlusion-infarction triage has broader potential clinical reach than risk stratification for a rare emergency presentation, and the ECG proposal specifies how to test decision value rather than discrimination alone.",
+      "target": 126,
+      "timestamp": "2026-12-31T17:18:09.973765+00:00"
+    },
+    {
+      "main_risk": "Apparent ranking instability may reflect limited reference depth or measurement noise rather than non-identifiability.",
+      "next_test": "Freeze model predictions and re-score them under shared, disjoint, and observation-independent references with donor-blocked uncertainty estimates.",
+      "opponent": 36,
+      "outcome": "loss",
+      "reason": "Reference-invariant perturbation evaluation could improve conclusions across many single-cell studies and model families, whereas the ECG project is tied to one clinical use case. Its donor-held-out design and reference-allocation test provide a focused early readout.",
+      "target": 126,
+      "timestamp": "2026-12-31T17:18:09.973768+00:00"
     }
   ],
   "k_factor": 24,
@@ -2915,10 +2915,10 @@
     },
     "126": {
       "draws": 0,
-      "games": 11,
-      "losses": 1,
-      "rating": 1600.47,
-      "wins": 10
+      "games": 16,
+      "losses": 3,
+      "rating": 1610.93,
+      "wins": 13
     },
     "127": {
       "draws": 0,
@@ -2985,9 +2985,9 @@
     },
     "135": {
       "draws": 0,
-      "games": 11,
-      "losses": 1,
-      "rating": 1601.36,
+      "games": 12,
+      "losses": 2,
+      "rating": 1589.73,
       "wins": 10
     },
     "136": {
@@ -3286,9 +3286,9 @@
     },
     "176": {
       "draws": 0,
-      "games": 11,
-      "losses": 1,
-      "rating": 1601.3,
+      "games": 12,
+      "losses": 2,
+      "rating": 1589.26,
       "wins": 10
     },
     "177": {
@@ -3461,10 +3461,10 @@
     },
     "36": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 3,
-      "rating": 1601.44,
-      "wins": 12
+      "rating": 1614.21,
+      "wins": 13
     },
     "37": {
       "draws": 0,
@@ -3713,9 +3713,9 @@
     },
     "69": {
       "draws": 0,
-      "games": 17,
-      "losses": 4,
-      "rating": 1600.59,
+      "games": 18,
+      "losses": 5,
+      "rating": 1588.59,
       "wins": 13
     },
     "7": {
@@ -3846,10 +3846,10 @@
     },
     "86": {
       "draws": 1,
-      "games": 16,
+      "games": 17,
       "losses": 3,
-      "rating": 1599.86,
-      "wins": 12
+      "rating": 1612.3,
+      "wins": 13
     },
     "87": {
       "draws": 0,
