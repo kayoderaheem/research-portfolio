@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "There may not be enough regimen-matched organoid–outcome data, including an independent underrepresented population, to assess transport.",
-      "next_test": "Audit available patient-level samples, treatment records, assay success, and external-cohort access; run blinded replicate assays before outcome modeling.",
-      "opponent": 155,
-      "outcome": "loss",
-      "reason": "Organoid response has a clearer route to a patient-level treatment decision and tests a broadly relevant transport question. The proposal also specifies an early repeatability check and clinical/genomic baselines; the spatial iCCA idea depends on scarce paired samples and several high-risk biological assumptions.",
-      "target": 163,
-      "timestamp": "2026-12-08T04:27:41.844330+00:00"
-    },
-    {
-      "main_risk": "Target engagement may not explain viability or resistance once lineage and genetic-background effects are considered.",
-      "next_test": "In a small blinded panel of independent genetic backgrounds, compare engagement, pathway suppression, and viability against mutation-only and simple viability baselines.",
-      "opponent": 55,
-      "outcome": "loss",
-      "reason": "The target-engagement problem offers a more direct, experimentally testable link between variant, drug engagement, pathway suppression, and response. Its isogenic-model assays can provide useful mechanistic results even if prediction fails, whereas the spatial proposal needs rare paired iCCA biopsies and must separate state change from composition and sampling.",
-      "target": 163,
-      "timestamp": "2026-12-08T04:27:41.844352+00:00"
-    },
-    {
-      "main_risk": "Matched early drug exposure and reproducible target-proximal phosphosite measurements may not be obtainable from the same patients and time points.",
-      "next_test": "Check whether a cohort has paired baseline/early samples and timed exposure data, then test blinded replicate phosphoproteomic concordance before classifying outcomes.",
-      "opponent": 49,
-      "outcome": "loss",
-      "reason": "Distinguishing inadequate exposure from biological resistance could inform decisions across targeted therapies, and the proposal includes exposure-only and phosphosite-only baselines plus orthogonal validation. The spatial iCCA question is narrower and faces substantial paired-sample and state-attribution risks.",
-      "target": 163,
-      "timestamp": "2026-12-08T04:27:41.844361+00:00"
-    },
-    {
-      "main_risk": "Paired samples may not distinguish genuine within-cell transitions from differential survival, proliferation, or cell-composition changes.",
-      "next_test": "Test a small prespecified transition panel in available paired patient samples, with patient-level replication and cell-cycle, viability, and composition sensitivity analyses.",
-      "opponent": 117,
-      "outcome": "loss",
-      "reason": "The gastric state-transition question has a clearer discovery anchor and useful negative outcomes: it can establish which reported states do or do not reproduce in patient tumors. The iCCA proposal additionally requires rare paired specimens and evidence that pharmacologic treatment induces a measurable lineage shift.",
-      "target": 163,
-      "timestamp": "2026-12-08T04:27:41.844367+00:00"
-    },
-    {
-      "main_risk": "Photon-counting CT's apparent advantage may disappear with matched protocols and an independently adjudicated reference.",
-      "next_test": "Run a blinded patient-level reader and treatment-planning comparison using matched imaging protocols, with CT-plus-MRI as the baseline and false-positive management changes tracked.",
-      "opponent": 133,
-      "outcome": "loss",
-      "reason": "The imaging proposal builds on a reported detection signal and directly tests whether it changes patient-level treatment decisions, including false-positive burden. The iCCA proposal has a more speculative response mechanism and depends on rare paired tissue and separable lineage change.",
-      "target": 163,
-      "timestamp": "2026-12-08T04:27:41.844374+00:00"
-    },
-    {
       "main_risk": "An independent cohort may not reproduce the state/context associations or provide enough patients for reliable prediction.",
       "next_test": "Check whether an independent pretreatment cohort has patient-linked spatial data, response labels, and clinical covariates; if available, run a blinded replication against composition-only baselines.",
       "opponent": 161,
@@ -2699,6 +2654,51 @@
       "reason": "The IDH1 proposal has a focused, falsifiable early test of whether pharmacologic treatment produces a patient-level lineage shift beyond composition and sampling effects. The thyroid proposal has a broader set of unresolved cohort and site-reference dependencies.",
       "target": 179,
       "timestamp": "2026-12-30T23:43:12.818901+00:00"
+    },
+    {
+      "main_risk": "Coverage may track perturbation difficulty, assay noise, or batch effects rather than identify when prediction is reliable.",
+      "next_test": "Lock coverage metrics and thresholds, then test error and calibration across target-held-out perturbations in a separate library.",
+      "opponent": 48,
+      "outcome": "win",
+      "reason": "A offers a bounded, relatively quick test of a reusable capability with target-level leakage controls and a clear abstention decision. B has greater direct clinical relevance, but depends on harmonized multisite assays and linked treatment outcomes, making a decisive six-month result less certain.",
+      "target": 144,
+      "timestamp": "2026-12-31T06:41:34.300951+00:00"
+    },
+    {
+      "main_risk": "Coverage may not distinguish unsupported extrapolation from perturbation-specific difficulty and noise.",
+      "next_test": "Evaluate preregistered coverage strata on sealed target-held-out perturbations and an independent library, against fixed predictors.",
+      "opponent": 166,
+      "outcome": "win",
+      "reason": "A’s prediction landmark, leakage controls, and clinical-plus-dose baselines make its central question testable, but its small single-center starting cohort and need for adequate events and an independent cohort threaten a credible result. The perturbation-coverage project has a more tractable early readout and broader reusable value.",
+      "target": 144,
+      "timestamp": "2026-12-31T06:41:34.300970+00:00"
+    },
+    {
+      "main_risk": "Representation coverage may add no predictive information beyond perturbation family or difficulty.",
+      "next_test": "Compare locked coverage-based error and calibration predictions with simple fixed baselines on target-held-out data, then replicate in an independent library.",
+      "opponent": 42,
+      "outcome": "win",
+      "reason": "The perturbation-coverage question has a clearer, earlier decision point and a wider potential technology application. The myeloma project could yield deeper biological insight, but depends on adequate independent patient- or mouse-level samples and eventual transfer beyond an engineered model.",
+      "target": 144,
+      "timestamp": "2026-12-31T06:41:34.300980+00:00"
+    },
+    {
+      "main_risk": "The ADC measurements may not separate HER2-mediated delivery from free-payload exposure and downstream sensitivity.",
+      "next_test": "For A, test a locked coverage gate on held-out targets in an independent library; require improvement over fixed baselines before expanding.",
+      "opponent": 56,
+      "outcome": "win",
+      "reason": "A is more likely to produce a decisive six-month result through a bounded held-out benchmark. The ADC question has strong mechanistic potential, but requires multiple difficult exposure and pharmacodynamic measurements and transfer to independent patient-derived models.",
+      "target": 144,
+      "timestamp": "2026-12-31T06:41:34.300987+00:00"
+    },
+    {
+      "main_risk": "The urine assay may provide no decision value beyond clinical risk and cytology while meeting the safety margin.",
+      "next_test": "First audit an independent cohort for patient-level assay completeness and adjudicated high-grade recurrence; if viable, test locked incremental net benefit over clinical risk plus cytology.",
+      "opponent": 168,
+      "outcome": "win",
+      "reason": "A’s early target-held-out test is more likely to support a timely continue-or-stop decision and could yield a broadly useful reliability tool. Urine tumor DNA has clearer patient-facing stakes, but a safe cystoscopy-deferral claim requires suitable independent longitudinal data and a stringent high-grade recurrence safety margin.",
+      "target": 144,
+      "timestamp": "2026-12-31T06:41:34.300993+00:00"
     }
   ],
   "k_factor": 24,
@@ -3048,10 +3048,10 @@
     },
     "144": {
       "draws": 0,
-      "games": 11,
+      "games": 16,
       "losses": 2,
-      "rating": 1580.88,
-      "wins": 9
+      "rating": 1637.47,
+      "wins": 14
     },
     "145": {
       "draws": 0,
@@ -3209,9 +3209,9 @@
     },
     "166": {
       "draws": 0,
-      "games": 11,
-      "losses": 2,
-      "rating": 1581.57,
+      "games": 12,
+      "losses": 3,
+      "rating": 1569.96,
       "wins": 9
     },
     "167": {
@@ -3223,9 +3223,9 @@
     },
     "168": {
       "draws": 0,
-      "games": 12,
-      "losses": 2,
-      "rating": 1590.75,
+      "games": 13,
+      "losses": 3,
+      "rating": 1579.99,
       "wins": 10
     },
     "169": {
@@ -3510,9 +3510,9 @@
     },
     "42": {
       "draws": 0,
-      "games": 17,
-      "losses": 5,
-      "rating": 1581.97,
+      "games": 18,
+      "losses": 6,
+      "rating": 1570.75,
       "wins": 12
     },
     "43": {
@@ -3552,9 +3552,9 @@
     },
     "48": {
       "draws": 0,
-      "games": 13,
-      "losses": 3,
-      "rating": 1581.35,
+      "games": 14,
+      "losses": 4,
+      "rating": 1569.33,
       "wins": 10
     },
     "49": {
@@ -3615,9 +3615,9 @@
     },
     "56": {
       "draws": 0,
-      "games": 15,
-      "losses": 4,
-      "rating": 1586.13,
+      "games": 16,
+      "losses": 5,
+      "rating": 1575.15,
       "wins": 11
     },
     "57": {
