@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Enough patient-linked paired iCCA samples may not be available to measure treatment-associated state change.",
-      "next_test": "Check available paired pretreatment/on-treatment specimens and test whether a prespecified lineage shift remains after accounting for composition and sampling region.",
-      "opponent": 107,
-      "outcome": "win",
-      "reason": "The iCCA question is narrower and more biologically anchored; the flux proposal depends on identifiable tracer measurements and transport across multiple sampling contexts, platforms, and potentially cancer types.",
-      "target": 163,
-      "timestamp": "2026-12-11T05:57:10.978127+00:00"
-    },
-    {
-      "main_risk": "Enough paired iCCA specimens with treatment and response data may not be accessible.",
-      "next_test": "In available paired iCCA specimens, test for a reproducible patient-level lineage shift beyond composition and sampling variation.",
-      "opponent": 44,
-      "outcome": "win",
-      "reason": "The iCCA proposal asks a more focused biological question, while the CAIX imaging proposal stacks risks in signal specificity, early prediction, and cross-tumor and scanner reproducibility.",
-      "target": 163,
-      "timestamp": "2026-12-11T05:57:10.978149+00:00"
-    },
-    {
-      "main_risk": "Human iCCA tissue may not capture a reproducible pharmacologic lineage shift.",
-      "next_test": "Test a locked lineage program in available paired iCCA samples, controlling for cell composition and sampling region.",
-      "opponent": 125,
-      "outcome": "win",
-      "reason": "The iCCA proposal has a clearer mechanistic anchor and an earlier discriminating test; the osteoarthritis proposal combines a prospective intervention with uncertain tissue relevance and multimodal incremental value.",
-      "target": 163,
-      "timestamp": "2026-12-11T05:57:10.978159+00:00"
-    },
-    {
-      "main_risk": "Co-culture interventions may not identify paracrine effects independently of target depletion or cell survival.",
-      "next_test": "Compare mono-culture, conditioned-medium, transwell, contact, and target-depletion conditions in independent preparations, measuring neighboring-cell state and viability.",
-      "opponent": 94,
-      "outcome": "loss",
-      "reason": "The astrocyte proposal offers experimentally controllable conditions to separate direct, paracrine, and compositional effects, with useful mechanistic outcomes even if model-based extrapolation fails. The iCCA proposal depends on access to rare paired clinical samples.",
-      "target": 163,
-      "timestamp": "2026-12-11T05:57:10.978166+00:00"
-    },
-    {
-      "main_risk": "An independent longitudinal cohort with compatible treatment, immune profiling, and outcome data may not be available.",
-      "next_test": "Inventory independent cohorts, then test repeatability and a locked compact state score against one prespecified outcome and clinical baseline in patient- and site-held-out data.",
-      "opponent": 22,
-      "outcome": "loss",
-      "reason": "The MS proposal builds on an already observed therapy-responsive immune state and targets transportability for a defined clinical use; the iCCA proposal has more preliminary uncertainty about whether drug treatment produces the proposed human tissue state change at all.",
-      "target": 163,
-      "timestamp": "2026-12-11T05:57:10.978173+00:00"
-    },
-    {
       "main_risk": "An independent cohort may not support a reliable, non-circular test of clinically consequential mixed pathology.",
       "next_test": "Audit independent-cohort access and outcome follow-up, then compare clinical-plus-PET with clinical-plus-PET-plus-WMH using a prespecified cognitive endpoint.",
       "opponent": 165,
@@ -2699,6 +2654,51 @@
       "reason": "92 addresses a measurement-transport problem with potential use across tissues and workflows, and can directly test whether perturbation effects survive assay changes. 182 is more clinically anchored but narrower and depends on a difficult-to-secure outcome-linked spatial cohort.",
       "target": 182,
       "timestamp": "2027-01-01T17:33:14.455045+00:00"
+    },
+    {
+      "main_risk": "The chromatin signal may not reproduce across independently processed animals or separate from cell-composition shifts.",
+      "next_test": "Run a small, unpooled pilot across combination and comparator arms; check whether a prespecified state-level accessibility change reproduces across batches and tracks tumor control beyond cell proportions.",
+      "opponent": 185,
+      "outcome": "win",
+      "reason": "Issue 184 asks a broader mechanistic question: whether within-cell chromatin remodeling tracks adaptive-immune-dependent tumor control, beyond composition. Issue 185 additionally depends on reproducible spatial measurement and a blockade response that varies enough to test prediction.",
+      "target": 184,
+      "timestamp": "2027-01-01T23:49:08.075485+00:00"
+    },
+    {
+      "main_risk": "Cytosolic-access measurements may not predict target engagement and response across unseen peptide–cargo pairs.",
+      "next_test": "Blindly measure cytosolic arrival, membrane integrity, target engagement, and response for a small held-out panel; compare delivery-aware predictions with exposure-only and sequence baselines.",
+      "opponent": 140,
+      "outcome": "loss",
+      "reason": "Issue 140 targets a broadly useful observability gap with matched delivery, membrane-integrity, and response measurements; a compact experiment can test whether cytosolic access adds information beyond exposure or sequence. Issue 184 requires a more complex in-vivo treatment, immune-state, and single-cell replication chain.",
+      "target": 184,
+      "timestamp": "2027-01-01T23:49:08.075509+00:00"
+    },
+    {
+      "main_risk": "Issue 184's state-level accessibility effects may be irreproducible at the mouse level.",
+      "next_test": "Pilot unpooled tumor sampling across treatment arms and independent batches, testing a prespecified accessibility signal against tumor-control and composition-only measures.",
+      "opponent": 148,
+      "outcome": "win",
+      "reason": "Issue 184 has a more bounded experimental anchor and a near-term test of whether treatment-associated cell-state changes track immune-dependent control. Issue 148 combines disease-specific perturbations, developmental and inflammatory transfer, multiple contexts, and a RUNX1 mechanism, making its six-month readout less dependable.",
+      "target": 184,
+      "timestamp": "2027-01-01T23:49:08.075518+00:00"
+    },
+    {
+      "main_risk": "Retrospective treatment allocation may confound the score-by-taxane interaction enough to prevent a credible estimate of taxane-specific benefit.",
+      "next_test": "Check regimen overlap and covariate balance in an independent cohort, then estimate the prespecified interaction with the locked score and clinical-only baselines.",
+      "opponent": 181,
+      "outcome": "loss",
+      "reason": "Issue 181 addresses a consequential treatment-selection distinction and builds on an existing score and multi-cohort evidence. Its first feasibility check—whether an independent cohort has adequate regimen overlap and supports a locked score-by-treatment interaction—is comparatively cheap; issue 184 requires new, complex animal experiments.",
+      "target": 184,
+      "timestamp": "2027-01-01T23:49:08.075526+00:00"
+    },
+    {
+      "main_risk": "Photon-counting CT's apparent detection advantage may disappear under matched protocols or fail to change treatment decisions.",
+      "next_test": "Conduct a blinded patient-level reader and treatment-planning study comparing routine CT, MRI, and photon-counting CT under matched protocols; record decision changes and false-positive management changes.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "Issue 133 connects a concrete imaging comparison to patient-level management decisions, including false-positive harm and when MRI may make additional imaging redundant. Issue 184's broader biological question depends on reproducible single-cell signals and multiple in-vivo validation steps.",
+      "target": 184,
+      "timestamp": "2027-01-01T23:49:08.075533+00:00"
     }
   ],
   "k_factor": 24,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 1,
-      "games": 19,
+      "games": 20,
       "losses": 9,
-      "rating": 1496.58,
-      "wins": 9
+      "rating": 1508.67,
+      "wins": 10
     },
     "134": {
       "draws": 0,
@@ -3020,10 +3020,10 @@
     },
     "140": {
       "draws": 0,
-      "games": 32,
+      "games": 33,
       "losses": 16,
-      "rating": 1499.94,
-      "wins": 16
+      "rating": 1512.36,
+      "wins": 17
     },
     "141": {
       "draws": 1,
@@ -3076,9 +3076,9 @@
     },
     "148": {
       "draws": 0,
-      "games": 20,
-      "losses": 10,
-      "rating": 1500.45,
+      "games": 21,
+      "losses": 11,
+      "rating": 1488.42,
       "wins": 10
     },
     "149": {
@@ -3328,10 +3328,10 @@
     },
     "181": {
       "draws": 1,
-      "games": 17,
+      "games": 18,
       "losses": 8,
-      "rating": 1502.19,
-      "wins": 8
+      "rating": 1514.52,
+      "wins": 9
     },
     "182": {
       "draws": 0,
@@ -3346,6 +3346,20 @@
       "losses": 1,
       "rating": 1544.78,
       "wins": 5
+    },
+    "184": {
+      "draws": 0,
+      "games": 5,
+      "losses": 3,
+      "rating": 1487.19,
+      "wins": 2
+    },
+    "185": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "rating": 1488.0,
+      "wins": 0
     },
     "19": {
       "draws": 0,
