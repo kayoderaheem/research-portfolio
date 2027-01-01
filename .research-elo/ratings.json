@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "ctDNA may be detectable in too few patients to add reliable information beyond imaging and histology.",
-      "next_test": "In an available pilot cohort, measure patient-level ctDNA detectability and compare prespecified early changes with resection histology before building a multimodal model.",
-      "opponent": 59,
-      "outcome": "win",
-      "reason": "The osteosarcoma question has a clearer clinical anchor in resection histology and a direct early test of whether circulating signals are measurable. The spatial-access idea could yield broader mechanism insight, but it depends on paired tissue, reliable tracking of therapeutic T cells, and reproducible spatial measurements.",
-      "target": 110,
-      "timestamp": "2026-12-10T09:47:11.783047+00:00"
-    },
-    {
-      "main_risk": "The required serial osteosarcoma blood, imaging, histology, and relapse data may not be available in enough independent patients.",
-      "next_test": "Audit existing cohorts for completeness and assay feasibility, then test ctDNA detectability and its association with resection histology in a small patient-level pilot.",
-      "opponent": 82,
-      "outcome": "win",
-      "reason": "The osteosarcoma proposal ties multimodal response signals to an objective resection endpoint and has a relatively direct feasibility test. The Alexander disease proposal has strong potential clinical value, but depends on reliable age-sensitive outcomes, incremental MRI information, and transport across sites despite therapy directly changing GFAP.",
-      "target": 110,
-      "timestamp": "2026-12-10T09:47:11.783068+00:00"
-    },
-    {
-      "main_risk": "The reported ERK/Fra-1 interface state may be model-specific or reflect pre-existing resistant cells rather than a treatment-induced niche mechanism.",
-      "next_test": "Test matched treated and untreated independent specimens with time-resolved ERK/Fra-1, viability, and pre-existing-state controls.",
-      "opponent": 62,
-      "outcome": "loss",
-      "reason": "The MCL1-resistance question is a more focused discovery project with an 8-week matched experiment and orthogonal routes to test whether a spatial state is induced and linked to residual viability. The osteosarcoma clinical proposal has potential patient value but depends on scarce, complete longitudinal multimodal cohorts and several measurements adding information together.",
-      "target": 110,
-      "timestamp": "2026-12-10T09:47:11.783078+00:00"
-    },
-    {
-      "main_risk": "Endpoint concordance in osteosarcoma may not predict relapse or identify treatment benefit, even if it matches histology.",
-      "next_test": "Compare early imaging and ctDNA signals with blinded resection histology in a small cohort, and check whether any association persists for later relapse.",
-      "opponent": 32,
-      "outcome": "win",
-      "reason": "The osteosarcoma proposal uses resection histology as a concrete response anchor and explicitly distinguishes retrospective prediction from treatment benefit. The myocarditis proposal targets an important decision, but its adjudicated management label may not establish who benefits from treatment, and it requires several high-risk modalities to improve on clinical severity assessment.",
-      "target": 110,
-      "timestamp": "2026-12-10T09:47:11.783085+00:00"
-    },
-    {
-      "main_risk": "Culture history or line-specific effects may make the apparent resistance-state signal non-transferable to independent replicates or held-out conditions.",
-      "next_test": "Run matched independent culture replicates and prospectively evaluate held-out dose and drug-context predictions against additive and nearest-neighbor baselines.",
-      "opponent": 142,
-      "outcome": "loss",
-      "reason": "The Caco-2 resistance project can test prospective predictions against strong simple baselines in a controlled factorial experiment, with informative results even if the favored transfer hypothesis fails. The osteosarcoma proposal has greater direct clinical relevance but requires a difficult multicenter longitudinal dataset and depends on ctDNA detectability.",
-      "target": 110,
-      "timestamp": "2026-12-10T09:47:11.783091+00:00"
-    },
-    {
       "main_risk": "Enough patient-linked paired iCCA samples may not be available to measure treatment-associated state change.",
       "next_test": "Check available paired pretreatment/on-treatment specimens and test whether a prespecified lineage shift remains after accounting for composition and sampling region.",
       "opponent": 107,
@@ -2699,6 +2654,51 @@
       "reason": "The imaging question has meaningful clinical stakes, but requires matched protocols, reliable reference mapping, treatment-decision assessment, and multi-site transportability. A has a more bounded first test using existing records; its result can establish whether spatial localization merits an independent experiment.",
       "target": 183,
       "timestamp": "2027-01-01T07:08:25.851028+00:00"
+    },
+    {
+      "main_risk": "A suitable independent colorectal cancer cohort with linked pretreatment spatial biopsies and response data may not be available.",
+      "next_test": "Audit cohort size, endpoint and covariate completeness, and assay compatibility; verify that CXCR2-associated PMN-MDSC states can be identified spatially before modeling.",
+      "opponent": 10,
+      "outcome": "win",
+      "reason": "182 asks a focused, patient-level question in one treatment and disease context, with a six-week feasibility gate. 10 combines checkpoint and CAR-T settings and depends on showing that spatial lipid measures reflect active signaling, not just lipid abundance.",
+      "target": 182,
+      "timestamp": "2027-01-01T17:33:14.455000+00:00"
+    },
+    {
+      "main_risk": "Autonomic measures may be unreliable or mostly reflect medications, rhythm, and postoperative conditions rather than recovery.",
+      "next_test": "In a held-out patient cohort, test measurement repeatability and incremental calibration or net benefit over standard clinical and functional assessment.",
+      "opponent": 137,
+      "outcome": "loss",
+      "reason": "137 has a clearer path from measurement to a consequential rehabilitation decision and an early test of repeatability and incremental net benefit. 182’s clinical value remains more indirect: retrospective prediction would not establish treatment-selection utility.",
+      "target": 182,
+      "timestamp": "2027-01-01T17:33:14.455024+00:00"
+    },
+    {
+      "main_risk": "Linked patient-level colorectal cancer spatial biopsies and outcomes may be too scarce for independent validation.",
+      "next_test": "Audit cohort and assay feasibility, then test whether the candidate myeloid state is detectable and spatially distinct from overall myeloid abundance.",
+      "opponent": 40,
+      "outcome": "win",
+      "reason": "182 tests a specific biological question against composition and clinical baselines. 40’s broader combination-prediction ambition depends on several linked assumptions about context, dose-response, mechanism, and transfer to independent models; benchmark gains alone would be insufficient.",
+      "target": 182,
+      "timestamp": "2027-01-01T17:33:14.455033+00:00"
+    },
+    {
+      "main_risk": "The needed independent colorectal cancer cohort may not support the prespecified patient-level comparison.",
+      "next_test": "Check linked biopsy and outcome availability, then assess whether the candidate spatial signal is reproducible and adds information beyond abundance.",
+      "opponent": 113,
+      "outcome": "win",
+      "reason": "182 has a tighter early feasibility gate and a defined patient-level comparison. 113 could yield important resistance biology, but requires matched longitudinal samples, a detectable pre-progression transition, and cross-patient replication within six months.",
+      "target": 182,
+      "timestamp": "2027-01-01T17:33:14.455039+00:00"
+    },
+    {
+      "main_risk": "Fixation may distort perturbation-specific effects so substantially that assay correction cannot recover them.",
+      "next_test": "Profile donor-matched aliquots across workflows for one held-out perturbation and compare donor-level effect agreement with simple batch-correction and cell-type baselines.",
+      "opponent": 92,
+      "outcome": "loss",
+      "reason": "92 addresses a measurement-transport problem with potential use across tissues and workflows, and can directly test whether perturbation effects survive assay changes. 182 is more clinically anchored but narrower and depends on a difficult-to-secure outcome-linked spatial cohort.",
+      "target": 182,
+      "timestamp": "2027-01-01T17:33:14.455045+00:00"
     }
   ],
   "k_factor": 24,
@@ -2712,9 +2712,9 @@
     },
     "10": {
       "draws": 0,
-      "games": 33,
-      "losses": 18,
-      "rating": 1467.6,
+      "games": 34,
+      "losses": 19,
+      "rating": 1455.6,
       "wins": 15
     },
     "100": {
@@ -2817,9 +2817,9 @@
     },
     "113": {
       "draws": 0,
-      "games": 19,
-      "losses": 11,
-      "rating": 1469.34,
+      "games": 20,
+      "losses": 12,
+      "rating": 1457.69,
       "wins": 8
     },
     "114": {
@@ -2999,10 +2999,10 @@
     },
     "137": {
       "draws": 0,
-      "games": 15,
+      "games": 16,
       "losses": 9,
-      "rating": 1467.56,
-      "wins": 6
+      "rating": 1479.98,
+      "wins": 7
     },
     "138": {
       "draws": 0,
@@ -3335,10 +3335,10 @@
     },
     "182": {
       "draws": 0,
-      "games": 5,
-      "losses": 4,
-      "rating": 1467.74,
-      "wins": 1
+      "games": 10,
+      "losses": 6,
+      "rating": 1478.29,
+      "wins": 4
     },
     "183": {
       "draws": 0,
@@ -3510,9 +3510,9 @@
     },
     "40": {
       "draws": 1,
-      "games": 40,
-      "losses": 21,
-      "rating": 1468.71,
+      "games": 41,
+      "losses": 22,
+      "rating": 1456.66,
       "wins": 18
     },
     "41": {
@@ -3909,10 +3909,10 @@
     },
     "92": {
       "draws": 0,
-      "games": 18,
+      "games": 19,
       "losses": 10,
-      "rating": 1469.99,
-      "wins": 8
+      "rating": 1482.72,
+      "wins": 9
     },
     "93": {
       "draws": 0,
