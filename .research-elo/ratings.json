@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "Whether endoxifen exposure adds reliable information beyond adherence and treatment context.",
-      "next_test": "Audit an available longitudinal tamoxifen cohort for repeated endoxifen, adherence, genotype, outcomes, and sufficient representation across patient groups; compare exposure-only and CYP2D6 baselines before building an integrated model.",
-      "opponent": 50,
-      "outcome": "loss",
-      "reason": "Tamoxifen has a clearer route to clinically relevant, patient-level evaluation and a retrospective early test. The ASO proposal depends on access to matched spatial, exposure, and response data plus reproducible cell-resolved assays.",
-      "target": 111,
-      "timestamp": "2026-12-09T21:15:37.687210+00:00"
-    },
-    {
-      "main_risk": "Whether cell-resolved engagement is reproducible and adds information beyond exposure, target abundance, and cell composition.",
-      "next_test": "In an available treated-tissue cohort, compare sorted-cell or spatial target-engagement measurements with bulk knockdown using replicate and orthogonal assay controls.",
-      "opponent": 68,
-      "outcome": "win",
-      "reason": "Cell-specific ASO target engagement is a broader, more flexible mechanistic problem with a relatively direct early assay test. The IL-15 proposal is tightly tied to a specific therapy and hard-to-access brain-metastasis samples.",
-      "target": 111,
-      "timestamp": "2026-12-09T21:15:37.687229+00:00"
-    },
-    {
-      "main_risk": "Whether cell-resolved ASO engagement predicts response beyond bulk pharmacodynamics and composition.",
-      "next_test": "Test cell-specific engagement against bulk and composition baselines in a small matched cohort, with patient- or independently treated batch-level separation.",
-      "opponent": 101,
-      "outcome": "win",
-      "reason": "The ASO proposal offers a shorter path to a discriminating measurement and can still yield useful assay or bulk-pharmacodynamic findings if its prediction hypothesis fails. The lymphoma proposal faces difficult causal timing and sampling questions, with salvage-benefit readouts taking longer.",
-      "target": 111,
-      "timestamp": "2026-12-09T21:15:37.687236+00:00"
-    },
-    {
-      "main_risk": "Whether the spatial signal is biologically meaningful rather than a proxy for exposure, target abundance, or tissue composition.",
-      "next_test": "Measure cell-resolved engagement and bulk exposure in a small matched cohort, then test whether the signal persists after accounting for composition and technical recovery.",
-      "opponent": 99,
-      "outcome": "win",
-      "reason": "The ASO question is anchored in a measurable biological mechanism, whereas the abstention project relies on retrospective treatment outcomes that may not establish recommendation correctness or clinical utility. The ASO study also has informative assay and mechanism branches if prediction fails.",
-      "target": 111,
-      "timestamp": "2026-12-09T21:15:37.687241+00:00"
-    },
-    {
-      "main_risk": "Whether structural and copy-number features provide reproducible treatment-response information beyond established exome or panel markers, rather than only adding annotations.",
-      "next_test": "Audit an available matched FFPE genome/exome cohort for usable patient-level treatment outcomes, then assess duplicate-library quality and orthogonally confirm a small prespecified set of structural features before outcome modeling.",
-      "opponent": 109,
-      "outcome": "loss",
-      "reason": "The FFPE genome-versus-exome comparison has a focused, directly testable incremental-value question and strong assay and clinical baselines. The ASO proposal has broader mechanistic potential but requires several matched measurements and reproducibility across cohorts before its response claim can be assessed.",
-      "target": 111,
-      "timestamp": "2026-12-09T21:15:37.687245+00:00"
-    },
-    {
       "main_risk": "ctDNA may be detectable in too few patients to add reliable information beyond imaging and histology.",
       "next_test": "In an available pilot cohort, measure patient-level ctDNA detectability and compare prespecified early changes with resection histology before building a multimodal model.",
       "opponent": 59,
@@ -2699,6 +2654,51 @@
       "reason": "The NGLY1 project has a more direct route to causal testing and measurable functional outcomes. The histone-code project requires a demanding set of coordinated perturbations and chromatin assays before it can establish that the proposed interaction is identifiable rather than correlated.",
       "target": 182,
       "timestamp": "2026-12-31T23:41:48.535456+00:00"
+    },
+    {
+      "main_risk": "The supplied records may not provide enough independent animals—or independent experiments—to establish reproducibility.",
+      "next_test": "Reanalyze the supplied records with mouse as the unit, testing the treatment effect after adjustment for microglial abundance and plaque distance; verify dataset provenance and animal counts first.",
+      "opponent": 148,
+      "outcome": "win",
+      "reason": "The plaque-localization question has a focused, low-cost animal-level reanalysis that can quickly reveal whether the signal survives adjustment for microglial abundance and plaque distance. B has broader potential, but depends on transferring perturbation effects across contexts and donors, with several linked experimental and modeling assumptions.",
+      "target": 183,
+      "timestamp": "2027-01-01T07:08:25.850995+00:00"
+    },
+    {
+      "main_risk": "A positive spatial association may disappear with animal-level analysis or composition adjustment.",
+      "next_test": "Run the animal-level reanalysis, comparing whole-section, composition-only, and plaque-adjacent state effects.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "A tests a specific biological claim using existing spatial records and has an early result that can determine whether new validation is warranted. B addresses a potentially broad measurement bottleneck, but needs matched delivery, target-engagement, and response data across held-out interventions before cytosolic access can support reliable extrapolation.",
+      "target": 183,
+      "timestamp": "2027-01-01T07:08:25.851014+00:00"
+    },
+    {
+      "main_risk": "The supplied spatial records may be too small or insufficiently independent to support an animal-level treatment-by-neighborhood effect.",
+      "next_test": "Check animal-level sample sizes and provenance, then estimate the prespecified spatial effect after accounting for microglial abundance and plaque distance.",
+      "opponent": 181,
+      "outcome": "win",
+      "reason": "B could inform treatment selection, but a taxane-specific biomarker claim requires regimen overlap, adequate power for an interaction, and credible control of treatment-selection confounding. A offers a narrower discovery question with an immediate analysis of existing records and a clear validation path.",
+      "target": 183,
+      "timestamp": "2027-01-01T07:08:25.851020+00:00"
+    },
+    {
+      "main_risk": "HIVEP2 may not be suppressible in the selected islet preparations without compromising viability or cell identity.",
+      "next_test": "In a small donor-blocked pilot, verify suppression and viability, then measure expression of a prespecified occupancy-associated gene set against matched controls.",
+      "opponent": 174,
+      "outcome": "loss",
+      "reason": "HIVEP2 suppression directly tests whether occupancy-associated targets are causally affected in human islets, addressing a consequential gap that a spatial association alone cannot resolve. Its donor-blocked, viability-controlled pilot can produce useful evidence even if the predicted effects are absent.",
+      "target": 183,
+      "timestamp": "2027-01-01T07:08:25.851024+00:00"
+    },
+    {
+      "main_risk": "The apparent plaque-adjacent response may be explained by composition or study-specific effects rather than a reproducible treatment-induced state.",
+      "next_test": "Test the treatment-associated spatial effect in the supplied records at the mouse level, adjusting for microglial abundance and plaque distance.",
+      "opponent": 133,
+      "outcome": "win",
+      "reason": "The imaging question has meaningful clinical stakes, but requires matched protocols, reliable reference mapping, treatment-decision assessment, and multi-site transportability. A has a more bounded first test using existing records; its result can establish whether spatial localization merits an independent experiment.",
+      "target": 183,
+      "timestamp": "2027-01-01T07:08:25.851028+00:00"
     }
   ],
   "k_factor": 24,
@@ -2971,9 +2971,9 @@
     },
     "133": {
       "draws": 1,
-      "games": 18,
-      "losses": 8,
-      "rating": 1507.68,
+      "games": 19,
+      "losses": 9,
+      "rating": 1496.58,
       "wins": 9
     },
     "134": {
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 31,
-      "losses": 15,
-      "rating": 1511.51,
+      "games": 32,
+      "losses": 16,
+      "rating": 1499.94,
       "wins": 16
     },
     "141": {
@@ -3076,9 +3076,9 @@
     },
     "148": {
       "draws": 0,
-      "games": 19,
-      "losses": 9,
-      "rating": 1512.47,
+      "games": 20,
+      "losses": 10,
+      "rating": 1500.45,
       "wins": 10
     },
     "149": {
@@ -3272,10 +3272,10 @@
     },
     "174": {
       "draws": 0,
-      "games": 19,
+      "games": 20,
       "losses": 9,
-      "rating": 1513.46,
-      "wins": 10
+      "rating": 1526.61,
+      "wins": 11
     },
     "175": {
       "draws": 0,
@@ -3328,9 +3328,9 @@
     },
     "181": {
       "draws": 1,
-      "games": 16,
-      "losses": 7,
-      "rating": 1513.43,
+      "games": 17,
+      "losses": 8,
+      "rating": 1502.19,
       "wins": 8
     },
     "182": {
@@ -3342,10 +3342,10 @@
     },
     "183": {
       "draws": 0,
-      "games": 1,
-      "losses": 0,
-      "rating": 1512.0,
-      "wins": 1
+      "games": 6,
+      "losses": 1,
+      "rating": 1544.78,
+      "wins": 5
     },
     "19": {
       "draws": 0,
