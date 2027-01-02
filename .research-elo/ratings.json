@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An eligible independent CT cohort may not exist or radiomic features may not reproduce across scanners and readers.",
-      "next_test": "Audit an independent CT cohort for eligible patients, preoperative scans, clinical predictors, and resection histology; test blinded feature and segmentation reproducibility before model comparison.",
-      "opponent": 168,
-      "outcome": "win",
-      "reason": "The CT study has a focused, bounded decision and a relatively direct external-cohort test against clinical-only and simple imaging baselines. Urine DNA addresses a meaningful burden, but safe cystoscopy deferral depends on assay and cohort harmonization plus a stringent high-grade recurrence sensitivity threshold.",
-      "target": 167,
-      "timestamp": "2026-12-12T14:53:36.529071+00:00"
-    },
-    {
-      "main_risk": "The independent CT cohort may lack sufficient eligible cases or consistent histology labels.",
-      "next_test": "Inventory the independent CT cohort and verify patient-level eligibility, predictor timing, and endpoint coverage before examining model performance.",
-      "opponent": 169,
-      "outcome": "loss",
-      "reason": "The CT proposal is more narrowly anchored and tests a concrete incremental decision value with a shorter, simpler validation chain. The myeloma study requires aligned imaging, cytogenetic, clinical, and progression data at diagnosis, creating more ways for feasibility or missingness to undermine the test.",
-      "target": 167,
-      "timestamp": "2026-12-12T14:53:36.529093+00:00"
-    },
-    {
-      "main_risk": "The CT radiomic signal may be unstable across acquisition protocols or add no value beyond clinical predictors.",
-      "next_test": "Check independent-cohort availability and run blinded segmentation and feature-stability analyses before the locked clinical-only versus clinical-plus-radiomics comparison.",
-      "opponent": 117,
-      "outcome": "loss",
-      "reason": "The gastric-cancer transitions could yield broader biological insight, but the proposal depends on paired patient samples under relevant therapy, valid separation of state change from cell loss or proliferation, and external patient-level replication. The CT question offers a more contained six-month test of whether a defined prediction changes a specific review decision.",
-      "target": 167,
-      "timestamp": "2026-12-12T14:53:36.529101+00:00"
-    },
-    {
-      "main_risk": "Congestion measurements may track illness severity or treatment intensity rather than add reproducible information about drug exposure or response.",
-      "next_test": "Run a one-drug feasibility pilot with repeated, timed drug concentrations and congestion measures; compare the prespecified exposure target against routine clinical, laboratory, dose, and fluid-balance baselines.",
-      "opponent": 130,
-      "outcome": "loss",
-      "reason": "The congestion project could reveal a mechanistically informative, drug-specific exposure relationship and has a prospective pilot that can test it directly. The CT project is more bounded, but its impact is limited to a review decision; the congestion study has greater potential scientific and clinical reach if the association is real, provided it commits to one drug and one decision.",
-      "target": 167,
-      "timestamp": "2026-12-12T14:53:36.529106+00:00"
-    },
-    {
-      "main_risk": "The apparent radiomic contribution may reflect acquisition or segmentation differences rather than transportable information beyond clinical predictors.",
-      "next_test": "Verify an independent eligible CT cohort and assess feature reproducibility across scanners and readers before testing decision value against the locked clinical baseline.",
-      "opponent": 133,
-      "outcome": "win",
-      "reason": "The CT radiomics question has a clearer external-validation path and a less demanding measurement chain. The photon-counting CT proposal requires matched protocols, independent lesion reference, multi-site access, and evidence that added detection changes treatment decisions without harmful false positives.",
-      "target": 167,
-      "timestamp": "2026-12-12T14:53:36.529115+00:00"
-    },
-    {
       "main_risk": "Whether the cardiac cohort has enough independently adjudicated events and usable pre-landmark measurements for a leakage-resistant evaluation.",
       "next_test": "Audit timestamps, endpoint components, event counts, modality completeness, and external-cohort access; only then run patient-level comparisons against clinical-plus-dose baselines.",
       "opponent": 87,
@@ -2699,6 +2654,51 @@
       "reason": "The histone-code project has a more focused mechanistic anchor and a prospective held-out perturbation test with proximal chromatin and biochemical readouts. The DC–Treg project requires both a reproducible spatial measure and a treatment-specific response effect in a new tumor cohort.",
       "target": 185,
       "timestamp": "2027-01-02T06:39:59.496852+00:00"
+    },
+    {
+      "main_risk": "The apparent NGLY1-specific effect may reflect donor, lineage, or batch differences rather than a transferable perturbation effect.",
+      "next_test": "In matched isogenic lines, measure a small prespecified set of developmental, phagocytosis, and inflammatory readouts across basal and stimulated conditions; check consistency across independent lines before fitting a transfer model.",
+      "opponent": 148,
+      "outcome": "loss",
+      "reason": "NGLY1 loss and correction provide a causal anchor in relevant human microglia, with functional readouts that remain informative even if cross-context prediction fails.",
+      "target": 184,
+      "timestamp": "2027-01-02T16:22:53.667636+00:00"
+    },
+    {
+      "main_risk": "The planned measurements may not distinguish direct cooperative chromatin effects from feedback or assay-specific scaling.",
+      "next_test": "Run a small matched single-versus-paired perturbation experiment with proximal mark and COMPASS occupancy measurements, then test one prespecified held-out pair against the additive baseline.",
+      "opponent": 98,
+      "outcome": "loss",
+      "reason": "The histone-code question targets a specific biochemical interaction and proposes a prospective held-out perturbation test against a strong additive baseline, so a negative result can still clarify what is identifiable.",
+      "target": 184,
+      "timestamp": "2027-01-02T16:22:53.667657+00:00"
+    },
+    {
+      "main_risk": "State-abundance changes may be too noisy or annotation-dependent to identify reliably across donors and contexts.",
+      "next_test": "Blindly hold out one perturbation target and donor, test whether state shifts replicate under marker-based and reference-mapped definitions, and compare with a baseline preserving donor composition.",
+      "opponent": 39,
+      "outcome": "loss",
+      "reason": "Predicting perturbation-driven changes in cell-state composition addresses a broadly consequential failure mode, and the proposal specifies target- and donor-held-out testing with compositional baselines and orthogonal validation.",
+      "target": 184,
+      "timestamp": "2027-01-02T16:22:53.667666+00:00"
+    },
+    {
+      "main_risk": "Photon-counting CT may not change decisions beyond routine CT plus MRI once protocols and readers are matched.",
+      "next_test": "Conduct a blinded, patient-level reader crossover on an available paired-imaging cohort and record treatment-plan changes and false-positive changes for each modality combination.",
+      "opponent": 133,
+      "outcome": "loss",
+      "reason": "The imaging question directly tests patient-level treatment-decision value rather than treating improved lesion detection as sufficient, with clear clinical and resource implications if the benefit is absent.",
+      "target": 184,
+      "timestamp": "2027-01-02T16:22:53.667673+00:00"
+    },
+    {
+      "main_risk": "Accessibility signals may track tumor burden or cell composition rather than within-state remodeling linked to adaptive control.",
+      "next_test": "In a small, separately processed pilot, compare prespecified within-state accessibility effects with composition and tumor-control measures across two batches.",
+      "opponent": 140,
+      "outcome": "win",
+      "reason": "The tumor study has a focused biological endpoint—adaptive-immune-dependent durable control—and a short pilot can test whether cell-state chromatin effects are reproducible before larger validation.",
+      "target": 184,
+      "timestamp": "2027-01-02T16:22:53.667680+00:00"
     }
   ],
   "k_factor": 24,
@@ -2971,10 +2971,10 @@
     },
     "133": {
       "draws": 1,
-      "games": 20,
+      "games": 21,
       "losses": 9,
-      "rating": 1508.67,
-      "wins": 10
+      "rating": 1519.14,
+      "wins": 11
     },
     "134": {
       "draws": 0,
@@ -3020,9 +3020,9 @@
     },
     "140": {
       "draws": 0,
-      "games": 33,
-      "losses": 16,
-      "rating": 1512.36,
+      "games": 34,
+      "losses": 17,
+      "rating": 1498.35,
       "wins": 17
     },
     "141": {
@@ -3076,10 +3076,10 @@
     },
     "148": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 11,
-      "rating": 1500.41,
-      "wins": 11
+      "rating": 1512.35,
+      "wins": 12
     },
     "149": {
       "draws": 0,
@@ -3349,10 +3349,10 @@
     },
     "184": {
       "draws": 0,
-      "games": 6,
-      "losses": 3,
-      "rating": 1498.8,
-      "wins": 3
+      "games": 11,
+      "losses": 7,
+      "rating": 1467.69,
+      "wins": 4
     },
     "185": {
       "draws": 0,
@@ -3510,10 +3510,10 @@
     },
     "39": {
       "draws": 0,
-      "games": 37,
+      "games": 38,
       "losses": 18,
-      "rating": 1505.79,
-      "wins": 19
+      "rating": 1516.73,
+      "wins": 20
     },
     "4": {
       "draws": 1,
@@ -3965,10 +3965,10 @@
     },
     "98": {
       "draws": 0,
-      "games": 23,
+      "games": 24,
       "losses": 12,
-      "rating": 1493.43,
-      "wins": 11
+      "rating": 1505.2,
+      "wins": 12
     },
     "99": {
       "draws": 0,
