@@ -1,51 +1,6 @@
 {
   "history": [
     {
-      "main_risk": "An independent cohort may not support a reliable, non-circular test of clinically consequential mixed pathology.",
-      "next_test": "Audit independent-cohort access and outcome follow-up, then compare clinical-plus-PET with clinical-plus-PET-plus-WMH using a prespecified cognitive endpoint.",
-      "opponent": 165,
-      "outcome": "loss",
-      "reason": "The PET-plus-MRI question has a focused incremental-value comparison, a locked external-cohort test, and a defined research-stratification use. The desmoid proposal relies on a small cohort and several blood modalities whose independent contribution is uncertain.",
-      "target": 164,
-      "timestamp": "2026-12-11T23:41:06.233984+00:00"
-    },
-    {
-      "main_risk": "There may be too few independently adjudicable post-landmark events for external evaluation.",
-      "next_test": "Audit timestamps, endpoint components, event counts, and independent-cohort availability before fitting any model.",
-      "opponent": 166,
-      "outcome": "loss",
-      "reason": "The anthracycline project addresses a direct monitoring decision and makes the key timing and incorporation-bias problems testable early. Its existing 150-patient cohort offers a concrete starting point, whereas the desmoid proposal also depends on an unconfirmed independent cohort.",
-      "target": 164,
-      "timestamp": "2026-12-11T23:41:06.234003+00:00"
-    },
-    {
-      "main_risk": "The reported desmoid immune associations may not replicate at the patient level or add value beyond clinical features.",
-      "next_test": "Check independent-cohort availability and assay completeness, then test prespecified patient-level association directions against a clinical-only baseline.",
-      "opponent": 162,
-      "outcome": "win",
-      "reason": "The desmoid proposal has a larger prospective starting cohort and a more accessible blood-based question; the esophageal signal comes from only seven samples and depends on reproducible spatial-state measurements.",
-      "target": 164,
-      "timestamp": "2026-12-11T23:41:06.234017+00:00"
-    },
-    {
-      "main_risk": "The organoid sensitivity score may not reproducibly reflect patient response to the administered regimen.",
-      "next_test": "For the desmoid study, audit independent-cohort eligibility and outcomes; for organoids, first measure blinded within-patient assay repeatability.",
-      "opponent": 155,
-      "outcome": "loss",
-      "reason": "The desmoid project has a nearer-term path to testing its anchor, while the organoid proposal requires regimen-matched assays, attributable patient outcomes, and evidence of transport across population and protocol contexts. The cited population differences do not establish treatment-response differences.",
-      "target": 164,
-      "timestamp": "2026-12-11T23:41:06.234024+00:00"
-    },
-    {
-      "main_risk": "Photon-counting CT’s detection advantage may not improve patient-level decisions without unacceptable false positives.",
-      "next_test": "Run a blinded, patient-level multi-reader comparison under matched protocols, recording treatment-plan changes and false-positive management changes.",
-      "opponent": 133,
-      "outcome": "loss",
-      "reason": "The imaging proposal directly tests whether additional detection changes treatment decisions, with a clear way to avoid routine adoption if it does not. Its negative result could still guide practice; the desmoid proposal has substantial external-validation and assay-transfer uncertainty.",
-      "target": 164,
-      "timestamp": "2026-12-11T23:41:06.234032+00:00"
-    },
-    {
       "main_risk": "An eligible independent CT cohort may not exist or radiomic features may not reproduce across scanners and readers.",
       "next_test": "Audit an independent CT cohort for eligible patients, preoperative scans, clinical predictors, and resection histology; test blinded feature and segmentation reproducibility before model comparison.",
       "opponent": 168,
@@ -2699,6 +2654,51 @@
       "reason": "Issue 133 connects a concrete imaging comparison to patient-level management decisions, including false-positive harm and when MRI may make additional imaging redundant. Issue 184's broader biological question depends on reproducible single-cell signals and multiple in-vivo validation steps.",
       "target": 184,
       "timestamp": "2027-01-01T23:49:08.075533+00:00"
+    },
+    {
+      "main_risk": "NGLY1 effects may not transfer across independent donor lines and inflammatory contexts.",
+      "next_test": "In matched isogenic lines, measure NGLY1 loss and correction effects on phagocytosis and inflammatory readouts across basal and stimulated conditions, holding out an independent donor pair.",
+      "opponent": 148,
+      "outcome": "loss",
+      "reason": "NGLY1 has a clearer genetic counterfactual and existing isogenic-model phenotypes, giving a more direct route to mechanistic insight than testing whether a spatial biomarker modifies response to a complex blockade intervention.",
+      "target": 185,
+      "timestamp": "2027-01-02T06:39:59.496815+00:00"
+    },
+    {
+      "main_risk": "Chromatin accessibility changes may not reproduce across mice or reflect within-state remodeling rather than cell-composition shifts.",
+      "next_test": "Run a small, unpooled per-mouse combination and comparator pilot; check whether a prespecified cell-state accessibility signal recurs across batches alongside tumor-control differences.",
+      "opponent": 184,
+      "outcome": "loss",
+      "reason": "The chromatin project builds on reported treatment arms and B/T-cell-dependent tumor control, and can yield interpretable cell-state biology even if predictive gains fail. The DC–Treg project additionally depends on a spatial feature predicting benefit from pathway blockade.",
+      "target": 185,
+      "timestamp": "2027-01-02T06:39:59.496836+00:00"
+    },
+    {
+      "main_risk": "The blockade may not produce enough variable tumor response to test a spatial treatment interaction.",
+      "next_test": "In a randomized pilot, measure baseline DC–Treg neighborhoods, abundance, and tumor trajectories in blockade and control arms; assess reproducibility and the prespecified interaction.",
+      "opponent": 118,
+      "outcome": "win",
+      "reason": "The DC–Treg question tests a candidate interaction against pathway blockade, allowing a more direct test of whether spatial organization matters beyond abundance. The HEV–TLS proposal relies on response prediction from tissue context and risks reverse causation or confounding by clinical covariates.",
+      "target": 185,
+      "timestamp": "2027-01-02T06:39:59.496843+00:00"
+    },
+    {
+      "main_risk": "Spatial neighborhoods may be irreproducible or add no response information beyond cell abundance and baseline tumor burden.",
+      "next_test": "Use blinded scoring and a randomized pilot to test neighborhood reproducibility and its association with blockade response beyond abundance and baseline burden.",
+      "opponent": 92,
+      "outcome": "win",
+      "reason": "The DC–Treg proposal has a shorter, decision-relevant preclinical test. Assay transportability is broadly useful, but the supplied fixed-tissue evidence is limited and the proposal requires paired samples, unseen perturbations, and orthogonal validation before establishing transport.",
+      "target": 185,
+      "timestamp": "2027-01-02T06:39:59.496848+00:00"
+    },
+    {
+      "main_risk": "The apparent histone-mark interaction may reflect feedback or assay scaling rather than direct COMPASS cooperation.",
+      "next_test": "Test one prespecified held-out perturbation pair, compare interaction-aware and additive baselines, and measure COMPASS occupancy and H3K4 methylation with matched controls.",
+      "opponent": 98,
+      "outcome": "loss",
+      "reason": "The histone-code project has a more focused mechanistic anchor and a prospective held-out perturbation test with proximal chromatin and biochemical readouts. The DC–Treg project requires both a reproducible spatial measure and a treatment-specific response effect in a new tumor cohort.",
+      "target": 185,
+      "timestamp": "2027-01-02T06:39:59.496852+00:00"
     }
   ],
   "k_factor": 24,
@@ -2852,9 +2852,9 @@
     },
     "118": {
       "draws": 0,
-      "games": 21,
-      "losses": 11,
-      "rating": 1490.87,
+      "games": 22,
+      "losses": 12,
+      "rating": 1477.96,
       "wins": 10
     },
     "119": {
@@ -3076,10 +3076,10 @@
     },
     "148": {
       "draws": 0,
-      "games": 21,
+      "games": 22,
       "losses": 11,
-      "rating": 1488.42,
-      "wins": 10
+      "rating": 1500.41,
+      "wins": 11
     },
     "149": {
       "draws": 0,
@@ -3349,17 +3349,17 @@
     },
     "184": {
       "draws": 0,
-      "games": 5,
+      "games": 6,
       "losses": 3,
-      "rating": 1487.19,
-      "wins": 2
+      "rating": 1498.8,
+      "wins": 3
     },
     "185": {
       "draws": 0,
-      "games": 1,
-      "losses": 1,
-      "rating": 1488.0,
-      "wins": 0
+      "games": 6,
+      "losses": 4,
+      "rating": 1477.21,
+      "wins": 2
     },
     "19": {
       "draws": 0,
@@ -3923,9 +3923,9 @@
     },
     "92": {
       "draws": 0,
-      "games": 19,
-      "losses": 10,
-      "rating": 1482.72,
+      "games": 20,
+      "losses": 11,
+      "rating": 1470.53,
       "wins": 9
     },
     "93": {
@@ -3965,10 +3965,10 @@
     },
     "98": {
       "draws": 0,
-      "games": 22,
+      "games": 23,
       "losses": 12,
-      "rating": 1481.14,
-      "wins": 10
+      "rating": 1493.43,
+      "wins": 11
     },
     "99": {
       "draws": 0,
